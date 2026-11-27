@@ -295,27 +295,27 @@ html.has-dialog { overflow: hidden; }
 
 .lineage__statement { grid-column: 2 / span 10; padding-top: clamp(2rem, 1rem + 2.5vw, 3.5rem); border-top: 1px solid var(--line-on-dark); }
 
-.lineage__hands { grid-column: 1 / span 4; align-self: start; margin-top: clamp(0rem, -2rem + 8vw, 7rem); }
-.lineage__hands-frame { aspect-ratio: 1 / 1; }
-.lineage__robert { grid-column: 5 / -1; }
-.lineage__robert-frame { aspect-ratio: 16 / 9; }
-.lineage__robert-frame img { object-position: 60% 35%; }
+/* Κάρολος–Ρομπέρ (≈ τετράγωνη) αριστερά · οικογένεια στη Σόλωνος (landscape) δεξιά. Φυσικές αναλογίες, χωρίς crop. */
+.lineage__founders { grid-column: 1 / span 4; align-self: start; margin-top: clamp(0rem, -2rem + 8vw, 7rem); }
+.lineage__founders-frame { aspect-ratio: 1297 / 1212; }
+.lineage__family { grid-column: 5 / -1; }
+.lineage__family-frame { aspect-ratio: 1500 / 1049; }
 
 @media (max-width: 64rem) {
   .lineage__text { grid-column: 1 / -1; padding-right: 0; }
   .lineage__elders { grid-column: 1 / -1; margin-right: calc(-1 * var(--gutter)); }
   .lineage__elders-frame { aspect-ratio: 16 / 10; }
   .lineage__statement { grid-column: 1 / -1; }
-  .lineage__hands { grid-column: 1 / span 5; margin-top: 0; }
-  .lineage__robert { grid-column: 6 / -1; align-self: end; }
+  .lineage__founders { grid-column: 1 / span 5; margin-top: 0; }
+  .lineage__family { grid-column: 6 / -1; align-self: end; }
 }
 @media (max-width: 47.9375rem) {
   .lineage__grid { row-gap: var(--s-7); }
   .lineage__elders { margin-inline: calc(-1 * var(--gutter)); }
   .lineage__elders-frame { aspect-ratio: 4 / 3; }
   .lineage__elders figcaption { padding-inline: var(--gutter); }
-  .lineage__robert { grid-column: 1 / -1; }
-  .lineage__hands { grid-column: 4 / -1; order: 1; }
+  .lineage__founders { grid-column: 1 / span 9; }
+  .lineage__family { grid-column: 1 / -1; }
 }
 
 /* =========================================================
