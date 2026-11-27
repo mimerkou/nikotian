@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact — Showroom at 105 Solonos Street, Athens | Nikotian Music House</title>
-  <meta name="description" content="Contact the Nikotian music house: showroom at 105 Solonos Street, 106 78 Athens, telephone 210 380 8836 and 210 383 9623, info@nikotian.gr.">
+  <meta name="description" content="Contact the Nikotian music house: showroom at 105 Solonos Street, 106 78 Athens, telephone 210 380 8836 and 210 383 9623, knikotian@gmail.com, info@nikotian.gr.">
   <!-- Open Graph / social sharing (og-image: assets/og/og-image.jpg, 1200 × 630). Absolute URLs: Netlify prototype domain — change to the final domain at launch. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nikotian Music House">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="el_GR">
   <meta property="og:title" content="Contact — Showroom at 105 Solonos Street, Athens | Nikotian Music House">
-  <meta property="og:description" content="Contact the Nikotian music house: showroom at 105 Solonos Street, 106 78 Athens, telephone 210 380 8836 and 210 383 9623, info@nikotian.gr.">
+  <meta property="og:description" content="Contact the Nikotian music house: showroom at 105 Solonos Street, 106 78 Athens, telephone 210 380 8836 and 210 383 9623, knikotian@gmail.com, info@nikotian.gr.">
   <meta property="og:url" content="https://nikotian.netlify.app/en/contact.html">
   <meta property="og:image" content="https://nikotian.netlify.app/assets/og/og-image-en.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -160,7 +160,12 @@
               </div>
               <div class="c-ledger__row">
                 <dt class="t-meta">Email</dt>
-                <dd><a class="t-meta-value" data-contact="email" href="mailto:info@nikotian.gr">info@nikotian.gr</a></dd>
+                <dd>
+                  <ul class="c-ledger__values">
+                    <li><a class="t-meta-value" data-contact="email-gmail" href="mailto:knikotian@gmail.com">knikotian@gmail.com</a></li>
+                    <li><a class="t-meta-value" data-contact="email" href="mailto:info@nikotian.gr">info@nikotian.gr</a></li>
+                  </ul>
+                </dd>
               </div>
               <!-- Opening hours: add one row here once confirmed by the client -->
             </dl>
@@ -168,7 +173,7 @@
         </div>
 
         <!-- Contact form — visual presentation only (no sending in the frontend prototype).
-             Four required fields in one column; labels always visible above the field. -->
+             Three required fields and an optional telephone, in one column; labels always visible above the field. -->
         <form class="c-form cf" id="contact-form" method="post" aria-labelledby="cf-title">
           <h2 class="t-subtitle cf__title" id="cf-title" data-reveal style="--d: 200ms">Send us a message</h2>
 
@@ -182,18 +187,17 @@
               <input class="cf__input" id="cf-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="160" spellcheck="false">
             </div>
             <div class="cf__field">
-              <label class="cf__label" for="cf-phone">Telephone <span class="cf__req" aria-hidden="true">*</span></label>
-              <input class="cf__input" id="cf-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="30">
+              <label class="cf__label" for="cf-phone">Telephone <span class="cf__opt">(optional)</span></label>
+              <input class="cf__input" id="cf-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30">
             </div>
             <div class="cf__field">
               <label class="cf__label" for="cf-message">Message <span class="cf__req" aria-hidden="true">*</span></label>
               <textarea class="cf__input cf__textarea" id="cf-message" name="message" rows="6" required maxlength="4000"></textarea>
             </div>
 
-            <!-- WordPress: privacy notice + link to «Πολιτική Απορρήτου» goes here once that page exists -->
-
             <div class="cf__submit">
               <button class="btn btn--primary" type="submit">Send message</button>
+              <p class="t-caption cf__privacy">Your details are used only to reply to your message. By sending it, you accept the House’s <a href="privacy.html">privacy policy</a>.</p>
             </div>
           </div>
         </form>
@@ -238,6 +242,7 @@
             <li>105 Solonos Street, 106 78 Athens</li>
             <li><a href="tel:+302103808836">210 380 8836</a></li>
             <li><a href="tel:+306972034883">697 203 4883</a></li>
+            <li><a href="mailto:knikotian@gmail.com">knikotian@gmail.com</a></li>
             <li><a href="mailto:info@nikotian.gr">info@nikotian.gr</a></li>
           </ul>
         </address>

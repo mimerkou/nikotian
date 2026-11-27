@@ -36,7 +36,10 @@
       "tel": "+306948873390"
     }
   ],
-  "email": "info@nikotian.gr",
+  "emails": [
+    "knikotian@gmail.com",
+    "info@nikotian.gr"
+  ],
   "form": {
     "recipient": "info@nikotian.gr",
     "fields": [
@@ -44,6 +47,9 @@
       "email",
       "phone",
       "message"
+    ],
+    "optionalFields": [
+      "phone"
     ]
   },
   "openingHours": null

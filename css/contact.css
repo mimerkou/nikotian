@@ -109,6 +109,7 @@
   color: var(--graphite);
 }
 .cf__req { color: var(--red); margin-left: .1em; }
+.cf__opt { color: var(--caption-color); font-weight: 400; margin-left: .15em; }
 
 .cf__input {
   display: block;
@@ -130,6 +131,10 @@
 .cf__textarea { height: auto; min-height: 10.5rem; padding: .85rem 1rem; resize: vertical; }
 
 .cf__submit { margin-top: var(--s-3); }
+/* Privacy notice under the button: informs, no checkbox */
+.cf__privacy { margin-top: var(--s-4); max-width: 30rem; }
+.cf__privacy a { color: inherit; text-decoration: underline; text-decoration-color: rgba(31, 29, 27, .35); text-underline-offset: .2em; transition: text-decoration-color var(--dur) var(--ease-out), color var(--dur) var(--ease-out); }
+.cf__privacy a:hover { color: var(--graphite); text-decoration-color: var(--red); }
 
 @media (max-width: 64rem) {
   .c-form { grid-column: 6 / -1; }
