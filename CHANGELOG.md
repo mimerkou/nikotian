@@ -1,3 +1,15 @@
+# NIKOTIAN — Footer: Instagram, social μόνο με εικονίδια, copyright (2026-11-29)
+
+- **Footer, πρώτη στήλη (όλες οι σελίδες, EL και EN):** Facebook και Instagram μόνο ως εικονίδια, χωρίς λεζάντα.
+  - Instagram: https://www.instagram.com/nikotian_pianos/ (νέα καρτέλα).
+  - Κάθε σύνδεσμος έχει aria-label («Νικοτιάν στο Facebook / Instagram (ανοίγει σε νέα καρτέλα)»), περιοχή 44×44 px, εικονίδιο 20 px ευθυγραμμισμένο με το κείμενο.
+  - Ivory, hover σε `--red-on-dark`. Λίστα `ul.site-footer__social` με aria-label.
+- **Copyright:** «© 2026 Νικοτιάν» στις ελληνικές σελίδες, «© 2026 Nikotian» στις αγγλικές (αντικαθιστά την απόφαση της 17/11).
+- **Πολιτική απορρήτου (5):** «Οι σύνδεσμοι προς το Facebook, το Instagram και τους χάρτες Google…» (και στα αγγλικά).
+- `data/i18n/en-pages.json` ενημερώθηκε· `tools/build-en-pages.py` και `tools/build-css.py` ξανατρέχτηκαν.
+
+---
+
 # NIKOTIAN — Δεύτερο email · φόρμα · πολιτική απορρήτου (2026-11-27)
 
 - **knikotian@gmail.com** πάνω από το info@nikotian.gr: Αρχική (Η έκθεση), Επικοινωνία (ledger και meta description), footer όλων των σελίδων, Πολιτική απορρήτου (ενότητες 1 και 6). `data/contact.json`: `emails` [gmail, info].

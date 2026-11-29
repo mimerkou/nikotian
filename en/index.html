@@ -30,6 +30,9 @@
   <script>document.documentElement.classList.replace('no-js', 'js');</script>
   <script src="../js/main.js" defer></script>
   <script src="../js/i18n.js" defer></script>
+<!-- Live preview on michalismerkouris.com: active only when this page is framed there with ?mm-preview=1.
+     Lime scrollbar, links off (the visitor can only scroll the homepage). Normal visitors are not affected. -->
+<script>(function(){if(window.self===window.top||!/[?&]mm-preview=1(&|$)/.test(location.search))return;var d=document,s=d.createElement('style');s.textContent='html{scrollbar-width:thin!important;scrollbar-color:#C6F432 #131518!important}@supports not (scrollbar-color:red blue){::-webkit-scrollbar{width:8px!important;height:8px!important;background:#131518!important}::-webkit-scrollbar-thumb{background:#C6F432!important;border-radius:8px!important}}a[href]{cursor:default!important}';(d.head||d.documentElement).appendChild(s);d.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(a){e.preventDefault();e.stopImmediatePropagation()}},true);d.addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation()},true)})();</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -326,10 +329,10 @@
       <div class="site-footer__brand">
         <a class="site-footer__logo" href="#top" aria-label="Nikotian, back to the top of the page"><img src="../assets/logo/nikotian-C-heritage-refined-on-dark.svg" alt="" width="170" height="47" loading="lazy"></a>
         <p>Nikotian Music House.<br>Pianos in Athens, since 1929.</p>
-        <a class="site-footer__social" href="https://www.facebook.com/PianaNikotian" target="_blank" rel="noopener noreferrer" aria-label="Nikotian on Facebook (opens in a new tab)">
-          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.5 21.95V14h2.66l.4-3.1H13.5V8.92c0-.9.25-1.5 1.54-1.5h1.64V4.65a22 22 0 0 0-2.4-.12c-2.37 0-4 1.45-4 4.11v2.27H7.6V14h2.68v7.95A10 10 0 1 1 13.5 21.95z"/></svg>
-          <span>Facebook</span>
-        </a>
+        <ul class="site-footer__social" aria-label="Nikotian on social media">
+          <li><a class="site-footer__social-link" href="https://www.facebook.com/PianaNikotian" target="_blank" rel="noopener noreferrer" aria-label="Nikotian on Facebook (opens in a new tab)"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.5 21.95V14h2.66l.4-3.1H13.5V8.92c0-.9.25-1.5 1.54-1.5h1.64V4.65a22 22 0 0 0-2.4-.12c-2.37 0-4 1.45-4 4.11v2.27H7.6V14h2.68v7.95A10 10 0 1 1 13.5 21.95z"/></svg></a></li>
+          <li><a class="site-footer__social-link" href="https://www.instagram.com/nikotian_pianos/" target="_blank" rel="noopener noreferrer" aria-label="Nikotian on Instagram (opens in a new tab)"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5.25"/><circle cx="12" cy="12" r="4.1"/></g><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor"/></svg></a></li>
+        </ul>
       </div>
       <nav class="site-footer__col" aria-labelledby="f-oikos">
         <h2 id="f-oikos">The House</h2>
