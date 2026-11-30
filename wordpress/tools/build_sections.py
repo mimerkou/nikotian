@@ -266,8 +266,8 @@ def build_section(page, idx, title, el_html, en_html):
             if a['name'] == 'form' and da.get('id') == 'contact-form':
                 raw = raw[:-1] + ' action="{{form:action}}">{{form:hidden}}'
         out.append(raw)
-        if a['name'] == 'div' and not a['close'] and 'cf__fields' in dict(a['attrs']).get('class', '').split():
-            out.append('{{form:status}}')  # first item of the fields column (the form is a two-row subgrid)
+        if a['name'] == 'button' and a['close'] and any('cf__submit' in e['class'].split() for e in stack):
+            out.append('{{form:status}}')  # right under the send button, where the visitor is looking
         if not a['void']:
             if a['close']:
                 while stack and stack[-1]['name'] != a['name']:

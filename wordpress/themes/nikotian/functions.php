@@ -13,7 +13,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'NK_VERSION', '0.4.2' );
+define( 'NK_VERSION', '0.4.3' );
 define( 'NK_DIR', get_template_directory() );
 define( 'NK_URI', get_template_directory_uri() );
 
