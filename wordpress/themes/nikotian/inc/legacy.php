@@ -275,7 +275,9 @@ function nk_legacy_item_url( string $slug, string $lang ): string {
 add_action( 'template_redirect', static function (): void {
 	// phpcs:disable WordPress.Security.NonceVerification.Recommended -- reading the address only
 	$has_option = isset( $_GET['option'] ) && 0 === strpos( sanitize_key( wp_unslash( $_GET['option'] ) ), 'com_' );
-	if ( ! is_404() && ! $has_option ) {
+	// Also when WordPress found something for an old address (e.g. …/itemlist/category/… reads as a category).
+	$looks_old = (bool) preg_match( '#^(index\.php|gr(/|$))|itemlist/|(^|/)item/\d|(^|/)component/#', nk_request_path() );
+	if ( ! is_404() && ! $has_option && ! $looks_old ) {
 		return;
 	}
 	$query = array();
