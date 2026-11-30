@@ -30,25 +30,36 @@ add_filter( 'nk_form_token', static function ( string $out, string $token, strin
 			);
 		case 'status':
 			$state = isset( $_GET['sent'] ) ? sanitize_key( wp_unslash( $_GET['sent'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-			if ( '1' === $state ) {
-				return '<p class="t-body cf__status cf__status--ok" id="cf-status" role="status" tabindex="-1">' . esc_html(
-					'en' === $lang
-						? 'Thank you. Your message has been sent and we will reply soon.'
-						: 'Ευχαριστούμε. Το μήνυμά σας στάλθηκε και θα σας απαντήσουμε σύντομα.'
-				) . '</p>';
-			}
-			if ( '0' === $state ) {
-				$phone = nk_phone( 'landline-1' );
-				return '<p class="t-body cf__status cf__status--error" id="cf-status" role="alert" tabindex="-1">' . esc_html(
-					'en' === $lang
-						? 'Your message could not be sent. Please try again, or call us on ' . ( $phone['display'] ?? '' ) . '.'
-						: 'Το μήνυμα δεν στάλθηκε. Δοκιμάστε ξανά ή καλέστε μας στο ' . ( $phone['display'] ?? '' ) . '.'
-				) . '</p>';
+			if ( '1' === $state || '0' === $state ) {
+				return nk_contact_status_html( '1' === $state, $lang );
 			}
 			return '';
 	}
 	return $out;
 }, 10, 3 );
+
+/** The message after sending, in a language. */
+function nk_contact_message( bool $ok, string $lang ): string {
+	if ( $ok ) {
+		return 'en' === $lang
+			? 'Thank you. Your message has been sent and we will reply soon.'
+			: 'Ευχαριστούμε. Το μήνυμά σας στάλθηκε και θα σας απαντήσουμε σύντομα.';
+	}
+	$phone = nk_phone( 'landline-1' );
+	return 'en' === $lang
+		? 'Your message could not be sent. Please try again, or call us on ' . ( $phone['display'] ?? '' ) . '.'
+		: 'Το μήνυμα δεν στάλθηκε. Δοκιμάστε ξανά ή καλέστε μας στο ' . ( $phone['display'] ?? '' ) . '.';
+}
+
+/** The message as the status line under the send button (same markup for the page and the script). */
+function nk_contact_status_html( bool $ok, string $lang ): string {
+	return sprintf(
+		'<p class="t-body cf__status cf__status--%s" id="cf-status" role="%s" tabindex="-1">%s</p>',
+		$ok ? 'ok' : 'error',
+		$ok ? 'status' : 'alert',
+		esc_html( nk_contact_message( $ok, $lang ) )
+	);
+}
 
 /* ---------- Sending ---------- */
 
@@ -67,8 +78,19 @@ function nk_contact_handle(): void {
 	$ts      = isset( $_POST['nk_ts'] ) ? (int) $_POST['nk_ts'] : 0;
 	// phpcs:enable
 
-	$done = static function ( bool $ok ) use ( $back ): void {
-		wp_safe_redirect( add_query_arg( 'sent', $ok ? '1' : '0', $back ) . '#cf-status', 303 ); // the page opens at the message, under the button
+	$ajax = ! empty( $_POST['nk_ajax'] ); // phpcs:ignore WordPress.Security.NonceVerification.Missing
+	$done = static function ( bool $ok ) use ( $back, $ajax, $lang ): void {
+		if ( $ajax ) {
+			// Sent from the page by js/contact-send.js: the page stays where it is.
+			wp_send_json(
+				array(
+					'ok'      => $ok,
+					'message' => nk_contact_message( $ok, $lang ),
+				)
+			);
+		}
+		// Without JavaScript: back to the page, at the message under the button.
+		wp_safe_redirect( add_query_arg( 'sent', $ok ? '1' : '0', $back ) . '#cf-status', 303 );
 		exit;
 	};
 
@@ -146,10 +168,19 @@ add_action( 'wp_head', static function (): void {
 	echo '<style>.cf__status{margin-top:var(--s-4, 1.25rem);padding:.9rem 1.1rem;border-left:2px solid var(--red);background:var(--ivory);max-width:none}.cf__status--ok{border-left-color:var(--graphite)}.cf__status:focus{outline:none}</style>' . "\n";
 }, 20 );
 
-/* After sending, move focus to the status line (screen readers, and the view on mobile). */
-add_action( 'wp_footer', static function (): void {
+/* Sending without leaving the page (js/contact-send.js); without JavaScript the form posts normally. */
+add_action( 'wp_enqueue_scripts', static function (): void {
 	if ( ! is_page( 'contact' ) ) {
 		return;
 	}
-	echo "<script>(()=>{const s=document.querySelector('.cf__status');if(!s)return;const c=()=>s.scrollIntoView({block:'center'});addEventListener('load',c,{once:true});setTimeout(()=>s.focus({preventScroll:true}),900);})();</script>\n"; // message centred under the button, focus after the reveal
-}, 20 );
+	wp_enqueue_script(
+		'nk-contact-send',
+		NK_URI . '/js/contact-send.js',
+		array( 'nk-main' ),
+		nk_asset_version( 'js/contact-send.js' ),
+		array(
+			'strategy'  => 'defer',
+			'in_footer' => false,
+		)
+	);
+} );
