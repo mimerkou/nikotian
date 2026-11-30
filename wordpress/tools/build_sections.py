@@ -351,7 +351,11 @@ for page in PAGES:
     paths |= set(re.findall(r'\{\{A\}\}([^\s",\\]+)', raw))
 copied = 0
 import shutil
+# Photographs edited for the WordPress site only (the demo keeps its own file): never overwritten.
+THEME_ONLY = {'photos/about/founder-portrait-oil.jpg'}
 for p in sorted(paths):
+    if p in THEME_ONLY:
+        continue
     src = os.path.join(DEMO, 'assets', p)
     if not os.path.exists(src):
         raise SystemExit('missing asset ' + src)
