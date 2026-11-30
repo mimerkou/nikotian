@@ -57,8 +57,6 @@ add_action( 'wp_enqueue_scripts', static function (): void {
 		}
 	}
 
-	// Stage-1 placeholder pages (removed when every template exists).
-	wp_enqueue_style( 'nk-wp', NK_URI . '/css/wp.css', array( 'nk-base' ), nk_asset_version( 'css/wp.css' ) );
 } );
 
 /* The demo's first line of JavaScript: html.no-js → html.js before anything paints. */

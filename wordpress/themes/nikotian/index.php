@@ -8,6 +8,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
+nk_page_assets( 'wp' ); // placeholder styles, only here
 get_header();
 ?>
 	<main id="main" class="wp-placeholder">

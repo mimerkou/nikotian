@@ -4,7 +4,7 @@
   {
    "id": "privacy-1",
    "title": "Πολιτική απορρήτου · 01 Πολιτική απορρήτου",
-   "template": "<section class=\"legal\" id=\"top\" aria-labelledby=\"legal-title\">\n      <div class=\"wrap legal__wrap\">\n        <nav class=\"crumbs t-meta\" aria-label=\"{{x:0}}\">\n          <ol>\n            <li><a href=\"{{u:}}\">{{x:1}}</a></li>\n            <li><span aria-current=\"page\">{{x:2}}</span></li>\n          </ol>\n        </nav>\n\n        <header class=\"legal__head\">\n          <p class=\"eyebrow\">{{f:t1}}</p>\n          <h1 class=\"title title--md\" id=\"legal-title\">{{f:t2}}</h1>\n          <p class=\"t-meta legal__updated\">{{f:t3}} <time datetime=\"2026-11-27\">{{f:t4}}</time></p>\n        </header>\n\n\n        <nav class=\"legal__toc\" aria-labelledby=\"legal-toc-title\">\n          <p class=\"t-meta legal__toc-title\" id=\"legal-toc-title\">{{f:t5}}</p>\n          <ol>\n            <li><a href=\"#p1\">{{f:t6}}</a></li>\n            <li><a href=\"#p2\">{{f:t7}}</a></li>\n            <li><a href=\"#p3\">{{f:t8}}</a></li>\n            <li><a href=\"#p4\">{{f:t9}}</a></li>\n            <li><a href=\"#p5\">{{f:t10}}</a></li>\n            <li><a href=\"#p6\">{{f:t11}}</a></li>\n            <li><a href=\"#p7\">{{f:t12}}</a></li>\n            <li><a href=\"#p8\">{{f:t13}}</a></li>\n          </ol>\n        </nav>\n\n        <div class=\"legal__body\">\n          <section class=\"legal__section\" aria-labelledby=\"p1\">\n            <h2 class=\"t-subtitle\" id=\"p1\">{{f:t14}}</h2>\n            <p class=\"t-body\">{{f:t15}} <span class=\"legal__ph\">{{f:t16}}</span> {{f:t17}}</p>\n            <p class=\"t-body\">{{f:t18}} <a href=\"mailto:knikotian@gmail.com\">{{f:t19}}</a> {{f:t20}} <a href=\"mailto:info@nikotian.gr\">{{f:t21}}</a>{{f:t22}} <a href=\"tel:+302103808836\">{{f:t23}}</a>.</p>\n          </section>\n\n          <section class=\"legal__section\" aria-labelledby=\"p2\">\n            <h2 class=\"t-subtitle\" id=\"p2\">{{f:t24}}</h2>\n            <h3>{{f:t25}}</h3>\n            <p class=\"t-body\">{{f:t26}}</p>\n            <h3>{{f:t27}}</h3>\n            <p class=\"t-body\">{{f:t28}}</p>\n            <h3>{{f:t29}}</h3>\n            <p class=\"t-body\">{{f:t30}}</p>\n          </section>\n\n          <section class=\"legal__section\" aria-labelledby=\"p3\">\n            <h2 class=\"t-subtitle\" id=\"p3\">{{f:t31}}</h2>\n            <ul class=\"legal__list\">\n              <li>{{f:t32}}</li>\n              <li>{{f:t33}}</li>\n              <li>{{f:t34}}</li>\n            </ul>\n            <p class=\"t-body\">{{f:t35}}</p>\n          </section>\n\n          <section class=\"legal__section\" aria-labelledby=\"p4\">\n            <h2 class=\"t-subtitle\" id=\"p4\">{{f:t36}}</h2>\n            <p class=\"t-body\">{{f:t37}}</p>\n          </section>\n\n          <section class=\"legal__section\" aria-labelledby=\"p5\">\n            <h2 class=\"t-subtitle\" id=\"p5\">{{f:t38}}</h2>\n            <p class=\"t-body\">{{f:t39}}</p>\n            <p class=\"t-body\">{{f:t40}}</p>\n          </section>\n\n          <section class=\"legal__section\" aria-labelledby=\"p6\">\n            <h2 class=\"t-subtitle\" id=\"p6\">{{f:t41}}</h2>\n            <p class=\"t-body\">{{f:t42}}</p>\n            <p class=\"t-body\">{{f:t43}} <a href=\"mailto:knikotian@gmail.com\">{{f:t44}}</a> {{f:t45}} <a href=\"mailto:info@nikotian.gr\">{{f:t46}}</a>{{f:t47}}<a href=\"https://www.dpa.gr\" target=\"_blank\" rel=\"noopener noreferrer\">{{f:t48}}<span class=\"visually-hidden\"> {{x:3}}</span></a>).</p>\n          </section>\n\n          <section class=\"legal__section\" aria-labelledby=\"p7\">\n            <h2 class=\"t-subtitle\" id=\"p7\">{{f:t49}}</h2>\n            <p class=\"t-body\">{{f:t50}}</p>\n          </section>\n\n          <section class=\"legal__section\" aria-labelledby=\"p8\">\n            <h2 class=\"t-subtitle\" id=\"p8\">{{f:t51}}</h2>\n            <p class=\"t-body\">{{f:t52}}</p>\n          </section>\n        </div>\n      </div>\n    </section>",
+   "template": "<section class=\"legal\" id=\"top\" aria-labelledby=\"legal-title\">\n      <div class=\"wrap legal__wrap\">\n        <nav class=\"crumbs t-meta\" aria-label=\"{{x:0}}\">\n          <ol>\n            <li><a href=\"{{u:}}\">{{x:1}}</a></li>\n            <li><span aria-current=\"page\">{{x:2}}</span></li>\n          </ol>\n        </nav>\n\n        <header class=\"legal__head\">\n          <p class=\"eyebrow\">{{f:t1}}</p>\n          <h1 class=\"title title--md\" id=\"legal-title\">{{f:t2}}</h1>\n          <p class=\"t-meta legal__updated\">{{f:t3}} <time datetime=\"2026-11-30\">{{f:t4}}</time></p>\n        </header>\n\n\n        <nav class=\"legal__toc\" aria-labelledby=\"legal-toc-title\">\n          <p class=\"t-meta legal__toc-title\" id=\"legal-toc-title\">{{f:t5}}</p>\n          <ol>\n            <li><a href=\"#p1\">{{f:t6}}</a></li>\n            <li><a href=\"#p2\">{{f:t7}}</a></li>\n            <li><a href=\"#p3\">{{f:t8}}</a></li>\n            <li><a href=\"#p4\">{{f:t9}}</a></li>\n            <li><a href=\"#p5\">{{f:t10}}</a></li>\n            <li><a href=\"#p6\">{{f:t11}}</a></li>\n            <li><a href=\"#p7\">{{f:t12}}</a></li>\n            <li><a href=\"#p8\">{{f:t13}}</a></li>\n          </ol>\n        </nav>\n\n        <div class=\"legal__body\">\n          <section class=\"legal__section\" aria-labelledby=\"p1\">\n            <h2 class=\"t-subtitle\" id=\"p1\">{{f:t14}}</h2>\n            <p class=\"t-body\">{{f:t15}}</p>\n            <p class=\"t-body\">{{f:t16}} <a href=\"mailto:knikotian@gmail.com\">{{f:t17}}</a> {{f:t18}} <a href=\"mailto:info@nikotian.gr\">{{f:t19}}</a>{{f:t20}} <a href=\"tel:+302103808836\">{{f:t21}}</a>.</p>\n          </section>\n\n          <section class=\"legal__section\" aria-labelledby=\"p2\">\n            <h2 class=\"t-subtitle\" id=\"p2\">{{f:t22}}</h2>\n            <h3>{{f:t23}}</h3>\n            <p class=\"t-body\">{{f:t24}}</p>\n            <h3>{{f:t25}}</h3>\n            <p class=\"t-body\">{{f:t26}}</p>\n            <h3>{{f:t27}}</h3>\n            <p class=\"t-body\">{{f:t28}}</p>\n          </section>\n\n          <section class=\"legal__section\" aria-labelledby=\"p3\">\n            <h2 class=\"t-subtitle\" id=\"p3\">{{f:t29}}</h2>\n            <ul class=\"legal__list\">\n              <li>{{f:t30}}</li>\n              <li>{{f:t31}}</li>\n              <li>{{f:t32}}</li>\n            </ul>\n            <p class=\"t-body\">{{f:t33}}</p>\n          </section>\n\n          <section class=\"legal__section\" aria-labelledby=\"p4\">\n            <h2 class=\"t-subtitle\" id=\"p4\">{{f:t34}}</h2>\n            <p class=\"t-body\">{{f:t35}}</p>\n          </section>\n\n          <section class=\"legal__section\" aria-labelledby=\"p5\">\n            <h2 class=\"t-subtitle\" id=\"p5\">{{f:t36}}</h2>\n            <p class=\"t-body\">{{f:t37}}</p>\n            <p class=\"t-body\">{{f:t38}}</p>\n          </section>\n\n          <section class=\"legal__section\" aria-labelledby=\"p6\">\n            <h2 class=\"t-subtitle\" id=\"p6\">{{f:t39}}</h2>\n            <p class=\"t-body\">{{f:t40}}</p>\n            <p class=\"t-body\">{{f:t41}} <a href=\"mailto:knikotian@gmail.com\">{{f:t42}}</a> {{f:t43}} <a href=\"mailto:info@nikotian.gr\">{{f:t44}}</a>{{f:t45}}<a href=\"https://www.dpa.gr\" target=\"_blank\" rel=\"noopener noreferrer\">{{f:t46}}<span class=\"visually-hidden\"> {{x:3}}</span></a>).</p>\n          </section>\n\n          <section class=\"legal__section\" aria-labelledby=\"p7\">\n            <h2 class=\"t-subtitle\" id=\"p7\">{{f:t47}}</h2>\n            <p class=\"t-body\">{{f:t48}}</p>\n          </section>\n\n          <section class=\"legal__section\" aria-labelledby=\"p8\">\n            <h2 class=\"t-subtitle\" id=\"p8\">{{f:t49}}</h2>\n            <p class=\"t-body\">{{f:t50}}</p>\n          </section>\n        </div>\n      </div>\n    </section>",
    "fields": [
     {
      "k": "t1",
@@ -29,10 +29,10 @@
     },
     {
      "k": "t4",
-     "label": "Χρονιά · 27 Νοεμβρίου 2026",
+     "label": "Χρονιά · 30 Νοεμβρίου 2026",
      "type": "text",
-     "el": "27 Νοεμβρίου 2026",
-     "en": "27 November 2026"
+     "el": "30 Νοεμβρίου 2026",
+     "en": "30 November 2026"
     },
     {
      "k": "t5",
@@ -108,263 +108,249 @@
      "k": "t15",
      "label": "Κείμενο · Υπεύθυνος επεξεργασίας των προσωπικών δε…",
      "type": "textarea",
-     "el": "Υπεύθυνος επεξεργασίας των προσωπικών δεδομένων που συλλέγονται μέσω αυτής της ιστοσελίδας είναι η επιχείρηση",
-     "en": "The controller of the personal data collected through this website is"
+     "el": "Υπεύθυνος επεξεργασίας των προσωπικών δεδομένων που συλλέγονται μέσω αυτής της ιστοσελίδας είναι η επιχείρηση Νικοτιάν Ο.Ε. («Μουσικός Οίκος Νικοτιάν», «εμείς»), με έδρα στη Σόλωνος 105, 106 78 Αθήνα.",
+     "en": "The controller of the personal data collected through this website is Nikotian O.E. (“Nikotian Music House”, “we”), with its registered office at 105 Solonos Street, 106 78 Athens."
     },
     {
      "k": "t16",
-     "label": "Κείμενο · [επωνυμία και νομική μορφή]",
-     "type": "text",
-     "el": "[επωνυμία και νομική μορφή]",
-     "en": "[company name and legal form]"
-    },
-    {
-     "k": "t17",
-     "label": "Κείμενο · («Μουσικός Οίκος Νικοτιάν», «εμείς»), με…",
-     "type": "textarea",
-     "el": "(«Μουσικός Οίκος Νικοτιάν», «εμείς»), με έδρα στη Σόλωνος 105, 106 78 Αθήνα.",
-     "en": "(“Nikotian Music House”, “we”), with its registered office at 105 Solonos Street, 106 78 Athens."
-    },
-    {
-     "k": "t18",
      "label": "Κείμενο · Για κάθε θέμα που αφορά τα δεδομένα σας:",
      "type": "text",
      "el": "Για κάθε θέμα που αφορά τα δεδομένα σας:",
      "en": "For any matter concerning your data:"
     },
     {
-     "k": "t19",
+     "k": "t17",
      "label": "Σύνδεσμος · knikotian@gmail.com",
      "type": "text",
      "shared": true,
      "value": "knikotian@gmail.com"
     },
     {
-     "k": "t20",
+     "k": "t18",
      "label": "Κείμενο · ή",
      "type": "text",
      "el": "ή",
      "en": "or"
     },
     {
-     "k": "t21",
+     "k": "t19",
      "label": "Σύνδεσμος · info@nikotian.gr",
      "type": "text",
      "shared": true,
      "value": "info@nikotian.gr"
     },
     {
-     "k": "t22",
+     "k": "t20",
      "label": "Κείμενο · , τηλ.",
      "type": "text",
      "el": ", τηλ.",
      "en": ", tel."
     },
     {
-     "k": "t23",
+     "k": "t21",
      "label": "Σύνδεσμος · 210 380 8836",
      "type": "text",
      "shared": true,
      "value": "210 380 8836"
     },
     {
-     "k": "t24",
+     "k": "t22",
      "label": "Τίτλος · 2. Ποια δεδομένα συλλέγουμε",
      "type": "text",
      "el": "2. Ποια δεδομένα συλλέγουμε",
      "en": "2. What data we collect"
     },
     {
-     "k": "t25",
+     "k": "t23",
      "label": "Υπότιτλος · Όταν μας στέλνετε μήνυμα από τη φόρμα επ…",
      "type": "text",
      "el": "Όταν μας στέλνετε μήνυμα από τη φόρμα επικοινωνίας",
      "en": "When you send us a message through the contact form"
     },
     {
-     "k": "t26",
+     "k": "t24",
      "label": "Κείμενο · Ονοματεπώνυμο, email, τηλέφωνο (αν το συ…",
      "type": "textarea",
      "el": "Ονοματεπώνυμο, email, τηλέφωνο (αν το συμπληρώσετε) και το περιεχόμενο του μηνύματός σας. Όταν φτάνετε στη φόρμα από τη σελίδα ενός οργάνου, το μήνυμα συμπληρώνεται αρχικά με το όνομα του μοντέλου και μαζί αποστέλλεται ο κωδικός της σελίδας του, ώστε να ξέρουμε για ποιο όργανο ρωτάτε.",
      "en": "Your full name, email, telephone (if you provide it) and the content of your message. When you reach the form from an instrument’s page, the message is pre-filled with the model’s name and the code of its page is sent with it, so that we know which instrument you are asking about."
     },
     {
-     "k": "t27",
+     "k": "t25",
      "label": "Υπότιτλος · Όταν επικοινωνείτε μαζί μας με email ή τ…",
      "type": "text",
      "el": "Όταν επικοινωνείτε μαζί μας με email ή τηλέφωνο",
      "en": "When you contact us by email or telephone"
     },
     {
-     "k": "t28",
+     "k": "t26",
      "label": "Κείμενο · Τα στοιχεία που μας δίνετε εσείς, για να…",
      "type": "text",
      "el": "Τα στοιχεία που μας δίνετε εσείς, για να σας απαντήσουμε.",
      "en": "The details you give us yourself, so that we can reply."
     },
     {
-     "k": "t29",
+     "k": "t27",
      "label": "Υπότιτλος · Όταν επισκέπτεστε την ιστοσελίδα",
      "type": "text",
      "el": "Όταν επισκέπτεστε την ιστοσελίδα",
      "en": "When you visit the website"
     },
     {
-     "k": "t30",
+     "k": "t28",
      "label": "Κείμενο · Ο διακομιστής φιλοξενίας καταγράφει αυτό…",
      "type": "textarea",
      "el": "Ο διακομιστής φιλοξενίας καταγράφει αυτόματα τεχνικά στοιχεία (διεύθυνση IP, τύπο φυλλομετρητή, ημερομηνία και ώρα), για την ασφαλή λειτουργία της ιστοσελίδας.",
      "en": "The hosting server automatically records technical data (IP address, browser type, date and time) for the secure operation of the website."
     },
     {
-     "k": "t31",
+     "k": "t29",
      "label": "Τίτλος · 3. Γιατί τα χρησιμοποιούμε",
      "type": "text",
      "el": "3. Γιατί τα χρησιμοποιούμε",
      "en": "3. Why we use it"
     },
     {
-     "k": "t32",
+     "k": "t30",
      "label": "Στοιχείο λίστας · Για να απαντήσουμε στο αίτημά σας και να…",
      "type": "textarea",
      "el": "Για να απαντήσουμε στο αίτημά σας και να σας ενημερώσουμε για όργανα, υπηρεσίες ή μια επίσκεψη στην έκθεση (άρθρο 6 παρ. 1 στοιχ. β΄ ΓΚΠΔ: ενέργειες πριν από τη σύναψη σύμβασης, κατόπιν αιτήματός σας).",
      "en": "To reply to your request and inform you about instruments, services or a visit to the showroom (Article 6(1)(b) GDPR: steps taken at your request before entering into a contract)."
     },
     {
-     "k": "t33",
+     "k": "t31",
      "label": "Στοιχείο λίστας · Για την ασφάλεια και την ομαλή λειτουργί…",
      "type": "textarea",
      "el": "Για την ασφάλεια και την ομαλή λειτουργία της ιστοσελίδας (άρθρο 6 παρ. 1 στοιχ. στ΄ ΓΚΠΔ: έννομο συμφέρον).",
      "en": "For the security and proper functioning of the website (Article 6(1)(f) GDPR: legitimate interest)."
     },
     {
-     "k": "t34",
+     "k": "t32",
      "label": "Στοιχείο λίστας · Όταν ακολουθεί αγορά ή παροχή υπηρεσίας,…",
      "type": "textarea",
      "el": "Όταν ακολουθεί αγορά ή παροχή υπηρεσίας, για τις λογιστικές και φορολογικές μας υποχρεώσεις (άρθρο 6 παρ. 1 στοιχ. γ΄ ΓΚΠΔ).",
      "en": "Where a purchase or service follows, for our accounting and tax obligations (Article 6(1)(c) GDPR)."
     },
     {
-     "k": "t35",
+     "k": "t33",
      "label": "Κείμενο · Δεν στέλνουμε ενημερωτικά ή διαφημιστικά…",
      "type": "textarea",
      "el": "Δεν στέλνουμε ενημερωτικά ή διαφημιστικά μηνύματα χωρίς τη συγκατάθεσή σας και δεν πουλάμε ούτε παραχωρούμε τα δεδομένα σας σε τρίτους για διαφημιστικούς σκοπούς.",
      "en": "We do not send newsletters or marketing messages without your consent, and we do not sell or pass your data on to third parties for marketing purposes."
     },
     {
-     "k": "t36",
+     "k": "t34",
      "label": "Τίτλος · 4. Πόσο καιρό τα κρατάμε",
      "type": "text",
      "el": "4. Πόσο καιρό τα κρατάμε",
      "en": "4. How long we keep it"
     },
     {
-     "k": "t37",
+     "k": "t35",
      "label": "Κείμενο · Τα μηνύματα και τα στοιχεία επικοινωνίας…",
      "type": "textarea",
      "el": "Τα μηνύματα και τα στοιχεία επικοινωνίας τηρούνται για 12 μήνες από την τελευταία επικοινωνία, εκτός αν ο νόμος απαιτεί μεγαλύτερη διάρκεια (π.χ. για παραστατικά πώλησης). Έπειτα διαγράφονται.",
      "en": "Messages and contact details are kept for 12 months from the last contact, unless the law requires a longer period (e.g. for sales records). They are then deleted."
     },
     {
-     "k": "t38",
+     "k": "t36",
      "label": "Τίτλος · 5. Cookies και εξωτερικές υπηρεσίες",
      "type": "text",
      "el": "5. Cookies και εξωτερικές υπηρεσίες",
      "en": "5. Cookies and external services"
     },
     {
-     "k": "t39",
+     "k": "t37",
      "label": "Κείμενο · Η ιστοσελίδα δεν χρησιμοποιεί cookies ού…",
      "type": "textarea",
      "el": "Η ιστοσελίδα δεν χρησιμοποιεί cookies ούτε εργαλεία στατιστικών ή διαφήμισης, και δεν αποθηκεύει πληροφορίες στη συσκευή σας. Οι γραμματοσειρές φιλοξενούνται στον δικό μας διακομιστή, χωρίς σύνδεση με τρίτους.",
      "en": "The website does not use cookies or any analytics or advertising tools, and does not store information on your device. Our fonts are hosted on our own server, with no connection to third parties."
     },
     {
-     "k": "t40",
+     "k": "t38",
      "label": "Κείμενο · Οι σύνδεσμοι προς το Facebook, το Instag…",
      "type": "textarea",
      "el": "Οι σύνδεσμοι προς το Facebook, το Instagram και τους χάρτες Google ανοίγουν τις υπηρεσίες αυτές μόνο όταν τους επιλέξετε· από εκεί και πέρα ισχύουν οι δικές τους πολιτικές απορρήτου. Αν στο μέλλον προστεθούν εργαλεία που χρησιμοποιούν cookies, θα ζητείται πρώτα η συγκατάθεσή σας.",
      "en": "The links to Facebook, Instagram and Google Maps open those services only when you choose them; from then on, their own privacy policies apply. If tools that use cookies are added in the future, your consent will be asked for first."
     },
     {
-     "k": "t41",
+     "k": "t39",
      "label": "Τίτλος · 6. Τα δικαιώματά σας",
      "type": "text",
      "el": "6. Τα δικαιώματά σας",
      "en": "6. Your rights"
     },
     {
-     "k": "t42",
+     "k": "t40",
      "label": "Κείμενο · Μπορείτε οποτεδήποτε να ζητήσετε πρόσβασ…",
      "type": "textarea",
      "el": "Μπορείτε οποτεδήποτε να ζητήσετε πρόσβαση στα δεδομένα σας, διόρθωση ή διαγραφή τους, περιορισμό της επεξεργασίας, φορητότητα, ή να αντιταχθείτε στην επεξεργασία. Όπου η επεξεργασία βασίζεται σε συγκατάθεση, μπορείτε να την ανακαλέσετε.",
      "en": "You can at any time ask for access to your data, its correction or erasure, restriction of processing or data portability, or object to processing. Where processing is based on consent, you can withdraw it."
     },
     {
-     "k": "t43",
+     "k": "t41",
      "label": "Κείμενο · Στείλτε μας email στο",
      "type": "text",
      "el": "Στείλτε μας email στο",
      "en": "Email us at"
     },
     {
-     "k": "t44",
+     "k": "t42",
      "label": "Σύνδεσμος · knikotian@gmail.com",
      "type": "text",
      "shared": true,
      "value": "knikotian@gmail.com"
     },
     {
-     "k": "t45",
+     "k": "t43",
      "label": "Κείμενο · ή στο",
      "type": "text",
      "el": "ή στο",
      "en": "or"
     },
     {
-     "k": "t46",
+     "k": "t44",
      "label": "Σύνδεσμος · info@nikotian.gr",
      "type": "text",
      "shared": true,
      "value": "info@nikotian.gr"
     },
     {
-     "k": "t47",
+     "k": "t45",
      "label": "Κείμενο · · θα σας απαντήσουμε το αργότερο μέσα σε…",
      "type": "textarea",
      "el": "· θα σας απαντήσουμε το αργότερο μέσα σε έναν μήνα. Έχετε επίσης δικαίωμα να υποβάλετε καταγγελία στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (",
      "en": "; we will reply within one month at the latest. You also have the right to lodge a complaint with the Hellenic Data Protection Authority ("
     },
     {
-     "k": "t48",
+     "k": "t46",
      "label": "Σύνδεσμος · www.dpa.gr",
      "type": "text",
      "shared": true,
      "value": "www.dpa.gr"
     },
     {
-     "k": "t49",
+     "k": "t47",
      "label": "Τίτλος · 7. Ασφάλεια",
      "type": "text",
      "el": "7. Ασφάλεια",
      "en": "7. Security"
     },
     {
-     "k": "t50",
+     "k": "t48",
      "label": "Κείμενο · Η ιστοσελίδα λειτουργεί με κρυπτογραφημέ…",
      "type": "textarea",
      "el": "Η ιστοσελίδα λειτουργεί με κρυπτογραφημένη σύνδεση (HTTPS) και η πρόσβαση στα μηνύματα περιορίζεται στους ανθρώπους που τα χρειάζονται.",
      "en": "The website runs over an encrypted connection (HTTPS), and access to messages is limited to the people who need them."
     },
     {
-     "k": "t51",
+     "k": "t49",
      "label": "Τίτλος · 8. Αλλαγές",
      "type": "text",
      "el": "8. Αλλαγές",
      "en": "8. Changes"
     },
     {
-     "k": "t52",
+     "k": "t50",
      "label": "Κείμενο · Μπορεί να ενημερώνουμε την πολιτική αυτή…",
      "type": "textarea",
      "el": "Μπορεί να ενημερώνουμε την πολιτική αυτή, όταν αλλάζει ο τρόπος λειτουργίας της ιστοσελίδας ή το νομικό πλαίσιο. Η ημερομηνία της τελευταίας ενημέρωσης αναγράφεται στην αρχή της σελίδας.",

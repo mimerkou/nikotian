@@ -136,7 +136,7 @@ function nk_strip_elementor_assets(): void {
 	if ( nk_elementor_editing() ) {
 		return;
 	}
-	$match = static fn( string $h ): bool => (bool) preg_match( '/^(elementor|e-|eicons|swiper|font-awesome|google-fonts|e_|elementor-gf)/', $h );
+	$match = static fn( string $h ): bool => (bool) preg_match( '/^(elementor|e-|eicons|swiper|font-awesome|google-fonts|e_|elementor-gf|base-(desktop|mobile|tablet|laptop|widescreen|mobile_extra|tablet_extra)$)/', $h );
 	foreach ( wp_styles()->queue as $h ) {
 		if ( $match( $h ) ) {
 			wp_dequeue_style( $h );

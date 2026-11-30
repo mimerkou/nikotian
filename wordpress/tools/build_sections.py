@@ -231,7 +231,7 @@ def build_section(page, idx, title, el_html, en_html):
             source = next((t for t in pa if t['t'] == 'tag' and t['name'] == 'source'), None)
             sizes = dict(source['attrs']).get('sizes', '') if source else ''
             markup = ''.join(t['raw'] for t in pa)
-            markup = re.sub(r'(src|srcset)="([^"]*)"', lambda m: f'{m.group(1)}="{asset_value(m.group(2))}"', markup)
+            markup = re.sub(r'(src|srcset|data-full)="([^"]*)"', lambda m: f'{m.group(1)}="{asset_value(m.group(2))}"', markup)
             markup = markup.replace(f'alt="{attrs_a.get("alt", "")}"', 'alt="{{alt}}"', 1)
             img_tag = re.sub(r'(src|srcset|data-full)="([^"]*)"', lambda m: f'{m.group(1)}="{asset_value(m.group(2))}"', img_a['raw'])
             img_tag = img_tag.replace(f'alt="{attrs_a.get("alt", "")}"', 'alt="{{alt}}"', 1)

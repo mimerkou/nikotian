@@ -139,6 +139,7 @@ class NK_Section_Widget extends Widget_Base {
 						'label'       => 'Εναλλακτικό κείμενο (ΕΛ)',
 						'type'        => Controls_Manager::TEXT,
 						'label_block' => true,
+						'ai'          => array( 'active' => false ),
 						'default'     => $f['alt_el'],
 					)
 				);
@@ -148,6 +149,7 @@ class NK_Section_Widget extends Widget_Base {
 						'label'       => 'Εναλλακτικό κείμενο (EN)',
 						'type'        => Controls_Manager::TEXT,
 						'label_block' => true,
+						'ai'          => array( 'active' => false ),
 						'default'     => $f['alt_en'],
 					)
 				);
@@ -164,6 +166,7 @@ class NK_Section_Widget extends Widget_Base {
 			'label_block' => true,
 			'default'     => $default,
 			'dynamic'     => array( 'active' => false ),
+			'ai'          => array( 'active' => false ),
 		);
 	}
 
