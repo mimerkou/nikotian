@@ -36,7 +36,7 @@ $nk_en_url  = nk_alternate_url( 'en' );
 					<li class="nav__item"><a class="nav__link" href="<?php echo esc_url( nk_url( 'about' ) ); ?>"<?php echo nk_current( 'about' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo esc_html( nk_label( 'about' ) ); ?></a></li>
 					<li class="nav__item"><a class="nav__link" href="<?php echo esc_url( nk_url( 'services' ) ); ?>"<?php echo nk_current( 'services' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo esc_html( nk_label( 'services' ) ); ?></a></li>
 					<li class="nav__item nav__item--has-sub">
-						<button class="nav__parent" type="button" aria-expanded="false" aria-controls="sub-pianos">
+						<button class="nav__parent" type="button" aria-expanded="false" aria-controls="sub-pianos"<?php echo nk_current_parent(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
 							<span class="nav__link"><?php echo esc_html( nk_t( 'Πιάνα', 'Pianos' ) ); ?></span>
 							<svg class="nav__chev" width="10" height="6" viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
 						</button>

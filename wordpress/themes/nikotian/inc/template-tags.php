@@ -48,7 +48,28 @@ function nk_current_section(): string {
  * aria-current="page" for the link of the current section.
  */
 function nk_current( string $key ): string {
-	return nk_current_section() === $key ? ' aria-current="page"' : '';
+	if ( nk_current_section() !== $key ) {
+		return '';
+	}
+	// On an instrument page the collection is the current section, not the current page (as in the demo).
+	return is_singular( 'instrument' ) ? ' aria-current="true"' : ' aria-current="page"';
+}
+
+/**
+ * «Πιάνα» (button of the submenu): aria-current="true" inside the piano collections, as in the demo.
+ */
+function nk_current_parent(): string {
+	return in_array( nk_current_section(), array( 'new-pianos', 'used-pianos', 'electric-pianos' ), true ) ? ' aria-current="true"' : '';
+}
+
+/**
+ * Print markup in <head> before the stylesheets of the page (the demo's <link rel="preload"> of a hero image).
+ * The callback receives the URL of the theme's assets/ folder.
+ */
+function nk_preload( callable $print ): void {
+	add_action( 'wp_head', static function () use ( $print ): void {
+		$print( esc_url( NK_URI . '/assets/' ) );
+	}, 6 );
 }
 
 /**

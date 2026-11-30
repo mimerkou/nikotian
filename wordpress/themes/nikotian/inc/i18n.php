@@ -71,7 +71,7 @@ function nk_alternate_url( string $lang ): string {
 	if ( is_404() ) {
 		$p = '';
 	}
-	return nk_url( $p, $lang );
+	return (string) apply_filters( 'nk_alternate_url', nk_url( $p, $lang ), $lang );
 }
 
 /* ---------- Routing for /en/ ---------- */
@@ -171,7 +171,7 @@ add_filter( 'document_title_parts', static function ( array $parts ): array {
 } );
 
 add_action( 'wp_head', static function (): void {
-	if ( is_404() ) {
+	if ( is_404() || ! apply_filters( 'nk_hreflang', true ) ) {
 		return;
 	}
 	$el = nk_alternate_url( 'el' );

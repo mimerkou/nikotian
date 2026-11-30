@@ -29,17 +29,17 @@ $nk_brand    = nk_t( 'Νικοτιάν', 'Nikotian' );
 				<h2 id="f-oikos"><?php echo esc_html( nk_label( 'about' ) ); ?></h2>
 				<ul>
 					<li><a href="<?php echo esc_url( nk_url( 'about' ) ); ?>"><?php echo esc_html( nk_t( 'Η ιστορία μας', 'Our story' ) ); ?></a></li>
-					<li><a href="<?php echo esc_url( nk_url( 'services' ) ); ?>"><?php echo esc_html( nk_label( 'services' ) ); ?></a></li>
-					<li><a href="<?php echo esc_url( nk_url( 'contact' ) ); ?>"><?php echo esc_html( nk_label( 'contact' ) ); ?></a></li>
+					<li><a href="<?php echo esc_url( nk_url( 'services' ) ); ?>"<?php echo nk_current( 'services' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo esc_html( nk_label( 'services' ) ); ?></a></li>
+					<li><a href="<?php echo esc_url( nk_url( 'contact' ) ); ?>"<?php echo nk_current( 'contact' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo esc_html( nk_label( 'contact' ) ); ?></a></li>
 				</ul>
 			</nav>
 			<nav class="site-footer__col" aria-labelledby="f-organa">
 				<h2 id="f-organa"><?php echo esc_html( nk_t( 'Όργανα', 'Instruments' ) ); ?></h2>
 				<ul>
-					<li><a href="<?php echo esc_url( nk_url( 'new-pianos' ) ); ?>"><?php echo esc_html( nk_t( 'Καινούργια πιάνα', 'New pianos' ) ); ?></a></li>
-					<li><a href="<?php echo esc_url( nk_url( 'used-pianos' ) ); ?>"><?php echo esc_html( nk_t( 'Μεταχειρισμένα πιάνα', 'Pre-owned pianos' ) ); ?></a></li>
-					<li><a href="<?php echo esc_url( nk_url( 'electric-pianos' ) ); ?>"><?php echo esc_html( nk_t( 'Ηλεκτρικά πιάνα', 'Electric pianos' ) ); ?></a></li>
-					<li><a href="<?php echo esc_url( nk_url( 'guitars' ) ); ?>"><?php echo esc_html( nk_t( 'Κλασικές κιθάρες', 'Classical guitars' ) ); ?></a></li>
+					<li><a href="<?php echo esc_url( nk_url( 'new-pianos' ) ); ?>"<?php echo nk_current( 'new-pianos' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo esc_html( nk_t( 'Καινούργια πιάνα', 'New pianos' ) ); ?></a></li>
+					<li><a href="<?php echo esc_url( nk_url( 'used-pianos' ) ); ?>"<?php echo nk_current( 'used-pianos' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo esc_html( nk_t( 'Μεταχειρισμένα πιάνα', 'Pre-owned pianos' ) ); ?></a></li>
+					<li><a href="<?php echo esc_url( nk_url( 'electric-pianos' ) ); ?>"<?php echo nk_current( 'electric-pianos' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo esc_html( nk_t( 'Ηλεκτρικά πιάνα', 'Electric pianos' ) ); ?></a></li>
+					<li><a href="<?php echo esc_url( nk_url( 'guitars' ) ); ?>"<?php echo nk_current( 'guitars' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo esc_html( nk_t( 'Κλασικές κιθάρες', 'Classical guitars' ) ); ?></a></li>
 				</ul>
 			</nav>
 			<div class="site-footer__col">

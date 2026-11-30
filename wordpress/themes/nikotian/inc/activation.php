@@ -92,13 +92,29 @@ function nk_activate(): void {
 		}
 	}
 
+	nk_ensure_collection_terms();
+
 	global $wp_rewrite;
 	$wp_rewrite->set_permalink_structure( '/%postname%/' );
 	nk_add_rewrite_rules();
 	flush_rewrite_rules();
+	update_option( 'nk_theme_version', NK_VERSION, true );
 }
 add_action( 'after_switch_theme', 'nk_activate' );
 
 add_action( 'switch_theme', static function (): void {
 	flush_rewrite_rules();
 } );
+
+/**
+ * Theme updates (a new zip uploaded over the old one does not fire after_switch_theme):
+ * once per version, create what the new version needs and refresh the URL rules.
+ */
+add_action( 'init', static function (): void {
+	if ( get_option( 'nk_theme_version' ) === NK_VERSION ) {
+		return;
+	}
+	nk_ensure_collection_terms();
+	flush_rewrite_rules( false );
+	update_option( 'nk_theme_version', NK_VERSION, true );
+}, 99 );
