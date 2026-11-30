@@ -1,0 +1,723 @@
+{
+ "page": "about",
+ "sections": [
+  {
+   "id": "about-1",
+   "title": "Ο Οίκος · 01 Εισαγωγή",
+   "template": "<section class=\"a-hero\" id=\"top\" aria-labelledby=\"a-hero-title\">\n      <div class=\"wrap\">\n        <nav class=\"crumbs t-meta\" aria-label=\"{{x:0}}\">\n          <ol>\n            <li><a href=\"{{u:}}\">{{x:1}}</a></li>\n            <li><span aria-current=\"page\">{{x:2}}</span></li>\n          </ol>\n        </nav>\n\n        <div class=\"a-hero__grid\">\n          <div class=\"a-hero__text\">\n            <p class=\"eyebrow\">{{f:t1}}</p>\n            <h1 class=\"title title--stack\" id=\"a-hero-title\">{{f:t2}}</h1>\n            <p class=\"t-body a-hero__lead\">{{f:t3}}</p>\n\n            <dl class=\"a-facts\">\n              <div class=\"a-facts__item\"><dt class=\"t-meta\">{{f:t4}}</dt><dd class=\"t-meta-value\">{{f:t5}}</dd></div>\n              <div class=\"a-facts__item\"><dt class=\"t-meta\">{{f:t6}}</dt><dd class=\"t-meta-value\">{{f:t7}}</dd></div>\n              <div class=\"a-facts__item\"><dt class=\"t-meta\">{{f:t8}}</dt><dd class=\"t-meta-value\">{{f:t9}}</dd></div>\n            </dl>\n          </div>\n\n          <figure class=\"a-hero__media\">\n            {{img:i1}}\n          </figure>\n        </div>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Ο Οίκος",
+     "type": "text",
+     "el": "Ο Οίκος",
+     "en": "The House"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος σελίδας · Μια διαδρομή γεμάτη μουσική.",
+     "type": "text",
+     "el": "Μια διαδρομή *γεμάτη μουσική.*",
+     "en": "A journey *full of music.*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Ο Κάρλο Νικοτιάν ίδρυσε τον μουσικό οίκο…",
+     "type": "textarea",
+     "el": "Ο Κάρλο Νικοτιάν ίδρυσε τον μουσικό οίκο στην Αθήνα το 1929. Σχεδόν έναν αιώνα αργότερα, ο Οίκος παραμένει οικογενειακός και το πιάνο παραμένει το κέντρο του: το ακούμε, το φροντίζουμε και το συστήνουμε σε όσους θα το παίξουν.",
+     "en": "Carlo Nikotian founded the music house in Athens in 1929. Almost a century later, the House is still a family business and the piano is still at its heart: we listen to it, we care for it and we introduce it to those who will play it."
+    },
+    {
+     "k": "t4",
+     "label": "Ετικέτα · Ίδρυση",
+     "type": "text",
+     "el": "Ίδρυση",
+     "en": "Founded"
+    },
+    {
+     "k": "t5",
+     "label": "Στοιχείο · 1929",
+     "type": "text",
+     "shared": true,
+     "value": "1929"
+    },
+    {
+     "k": "t6",
+     "label": "Ετικέτα · Πρώτο κατάστημα",
+     "type": "text",
+     "el": "Πρώτο κατάστημα",
+     "en": "First shop"
+    },
+    {
+     "k": "t7",
+     "label": "Στοιχείο · Ακαδημίας 63",
+     "type": "text",
+     "el": "Ακαδημίας 63",
+     "en": "63 Akadimias Street"
+    },
+    {
+     "k": "t8",
+     "label": "Ετικέτα · Σήμερα",
+     "type": "text",
+     "el": "Σήμερα",
+     "en": "Today"
+    },
+    {
+     "k": "t9",
+     "label": "Στοιχείο · Σόλωνος 105",
+     "type": "text",
+     "el": "Σόλωνος 105",
+     "en": "105 Solonos Street"
+    },
+    {
+     "k": "i1",
+     "type": "image",
+     "label": "Φωτογραφία · about-hero-keys.jpg",
+     "src": "photos/about/about-hero-keys.jpg",
+     "alt_el": "Κοντινό στα πλήκτρα ενός μαύρου γυαλιστερού πιάνου με ουρά, με τον ορειχάλκινο μεντεσέ του καπακιού, σε ζεστό φως",
+     "alt_en": "Close-up of the keys of a black high-gloss grand piano, with the brass hinge of the lid, in warm light",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/about/about-hero-keys-480.webp 480w, {{A}}photos/about/about-hero-keys-800.webp 800w, {{A}}photos/about/about-hero-keys-1200.webp 1200w, {{A}}photos/about/about-hero-keys-1600.webp 1600w, {{A}}photos/about/about-hero-keys-1672.webp 1672w\" sizes=\"(max-width: 47.9375rem) 134vw, (max-width: 67.5rem) 92vw, 1049px\"><img src=\"{{A}}photos/about/about-hero-keys.jpg\" alt=\"{{alt}}\" width=\"1672\" height=\"941\" fetchpriority=\"high\"></picture>",
+     "img": "<img src=\"{{A}}photos/about/about-hero-keys.jpg\" alt=\"{{alt}}\" width=\"1672\" height=\"941\" fetchpriority=\"high\">",
+     "sizes": "(max-width: 47.9375rem) 134vw, (max-width: 67.5rem) 92vw, 1049px",
+     "width": 1672,
+     "height": 941
+    }
+   ],
+   "fixed": [
+    [
+     "Διαδρομή πλοήγησης",
+     "Breadcrumb"
+    ],
+    [
+     "Αρχική",
+     "Home"
+    ],
+    [
+     "Ο Οίκος",
+     "The House"
+    ]
+   ]
+  },
+  {
+   "id": "about-2",
+   "title": "Ο Οίκος · 02 Η αρχή",
+   "template": "<section class=\"origin section\" id=\"arxi\" aria-labelledby=\"origin-title\">\n      <div class=\"wrap origin__grid\">\n        <figure class=\"origin__portrait\" data-reveal>\n          <div class=\"painting\">\n\n            {{img:i1}}\n          </div>\n          <figcaption class=\"t-caption\">{{f:t1}}</figcaption>\n        </figure>\n\n        <div class=\"origin__text\" data-reveal style=\"--d: 120ms\">\n          <p class=\"eyebrow\">{{f:t2}}</p>\n          <h2 class=\"title title--stack\" id=\"origin-title\">{{f:t3}}</h2>\n          <p class=\"t-meta origin__date\">{{f:t4}}</p>\n\n          <div class=\"prose\">\n            <p>{{f:t5}}</p>\n            <p>{{f:t6}}</p>\n            <p>{{f:t7}}</p>\n          </div>\n        </div>\n\n\n        <figure class=\"place\" data-reveal>\n          <div class=\"place__media\">\n            {{img:i2}}\n          </div>\n          <figcaption class=\"place__caption\">\n            <p class=\"t-meta place__label\">{{f:t8}}</p>\n            <p class=\"t-subtitle place__title\">{{f:t9}}</p>\n            <p class=\"t-caption\">{{f:t10}}</p>\n          </figcaption>\n        </figure>\n\n\n        <div class=\"archive\" data-reveal>\n          <p class=\"t-meta archive__label\">{{f:t11}}</p>\n          <ul class=\"archive__list\">\n            <li class=\"archive__item\">\n              <button class=\"archive__open\" type=\"button\" data-letter=\"letter-rubinstein\" aria-haspopup=\"dialog\">\n                <span class=\"letter-sheet\">\n                  {{img:i3}}\n                </span>\n                <span class=\"visually-hidden\">{{x:0}}</span>\n              </button>\n              <p class=\"t-caption archive__caption\">{{f:t12}}</p>\n              <p class=\"t-caption archive__quote\">{{f:t13}}</p>\n            </li>\n            <li class=\"archive__item\">\n              <button class=\"archive__open\" type=\"button\" data-letter=\"letter-schnabel\" aria-haspopup=\"dialog\">\n                <span class=\"letter-sheet\">\n                  {{img:i4}}\n                </span>\n                <span class=\"visually-hidden\">{{x:1}}</span>\n              </button>\n              <p class=\"t-caption archive__caption\">{{f:t14}}</p>\n              <p class=\"t-caption archive__quote\">{{f:t15}}</p>\n            </li>\n          </ul>\n        </div>\n      </div>\n\n\n      <dialog class=\"letter-reader\" id=\"letter-rubinstein\" aria-labelledby=\"letter-rubinstein-title\">\n        <div class=\"letter-reader__inner\">\n          <figure class=\"letter-reader__media\">\n            {{img:i5}}\n          </figure>\n          <div class=\"letter-reader__text\">\n            <p class=\"t-meta\">{{f:t16}}</p>\n            <h2 class=\"title title--md\" id=\"letter-rubinstein-title\">{{f:t17}}</h2>\n            <p class=\"t-meta letter-reader__date\">{{f:t18}}</p>\n            <blockquote class=\"letter-reader__quote\">\n              <p>{{f:t19}}</p>\n            </blockquote>\n            <p class=\"t-caption\">{{f:t20}}</p>\n          </div>\n          <button class=\"letter-reader__close link-arrow\" type=\"button\" data-close>{{f:t21}} <span aria-hidden=\"true\">×</span></button>\n        </div>\n      </dialog>\n      <dialog class=\"letter-reader\" id=\"letter-schnabel\" aria-labelledby=\"letter-schnabel-title\">\n        <div class=\"letter-reader__inner\">\n          <figure class=\"letter-reader__media\">\n            {{img:i6}}\n          </figure>\n          <div class=\"letter-reader__text\">\n            <p class=\"t-meta\">{{f:t22}}</p>\n            <h2 class=\"title title--md\" id=\"letter-schnabel-title\">{{f:t23}}</h2>\n            <p class=\"t-meta letter-reader__date\">{{f:t24}}</p>\n            <blockquote class=\"letter-reader__quote\">\n              <p>{{f:t25}}</p>\n            </blockquote>\n            <p class=\"t-caption\">{{f:t26}}</p>\n          </div>\n          <button class=\"letter-reader__close link-arrow\" type=\"button\" data-close>{{f:t27}} <span aria-hidden=\"true\">×</span></button>\n        </div>\n      </dialog>\n    </section>",
+   "fields": [
+    {
+     "k": "i1",
+     "type": "image",
+     "label": "Φωτογραφία · founder-portrait-oil.jpg",
+     "src": "photos/about/founder-portrait-oil.jpg",
+     "alt_el": "Προσωπογραφία του Κάρλο Νικοτιάν σε λάδι: ηλικιωμένος άνδρας με γκρίζα μαλλιά, καφέ σακάκι και ριγέ γραβάτα, σε σκούρο πράσινο φόντο",
+     "alt_en": "Oil portrait of Carlo Nikotian: an older man with grey hair, a brown jacket and a striped tie, against a dark green background",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/about/founder-portrait-oil-480.webp 480w, {{A}}photos/about/founder-portrait-oil-800.webp 800w, {{A}}photos/about/founder-portrait-oil-1200.webp 1200w\" sizes=\"(max-width: 47.9375rem) 39vw, (max-width: 67.5rem) 33vw, 341px\"><img src=\"{{A}}photos/about/founder-portrait-oil.jpg\" alt=\"{{alt}}\" width=\"1200\" height=\"1627\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/about/founder-portrait-oil.jpg\" alt=\"{{alt}}\" width=\"1200\" height=\"1627\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 39vw, (max-width: 67.5rem) 33vw, 341px",
+     "width": 1200,
+     "height": 1627
+    },
+    {
+     "k": "t1",
+     "label": "Λεζάντα · Κάρλο Νικοτιάν, ιδρυτής του Οίκου. Η προ…",
+     "type": "textarea",
+     "el": "**Κάρλο Νικοτιάν**, ιδρυτής του Οίκου. Η προσωπογραφία του, σε λάδι, κρέμεται σήμερα στην έκθεση της Σόλωνος.",
+     "en": "**Carlo Nikotian**, founder of the House. His oil portrait hangs today in the showroom on Solonos Street."
+    },
+    {
+     "k": "t2",
+     "label": "Μικρή επικεφαλίδα · Η αρχή",
+     "type": "text",
+     "el": "Η αρχή",
+     "en": "The beginning"
+    },
+    {
+     "k": "t3",
+     "label": "Τίτλος · Όλα ξεκίνησαν από τον ήχο.",
+     "type": "text",
+     "el": "Όλα ξεκίνησαν *από τον ήχο.*",
+     "en": "It all began *with sound.*"
+    },
+    {
+     "k": "t4",
+     "label": "Κείμενο · Μάρτιος 1929 · Ακαδημίας 63, Αθήνα",
+     "type": "text",
+     "el": "Μάρτιος 1929 · Ακαδημίας 63, Αθήνα",
+     "en": "March 1929 · 63 Akadimias Street, Athens"
+    },
+    {
+     "k": "t5",
+     "label": "Κείμενο · Ο Κάρλο Νικοτιάν ήταν τεχνικός και χορδι…",
+     "type": "textarea",
+     "el": "Ο Κάρλο Νικοτιάν ήταν τεχνικός και χορδιστής πιάνων. Η δουλειά του ξεκινούσε από το αυτί: να ακούσει ένα όργανο, να καταλάβει τι χρειάζεται και να του επιστρέψει τη σωστή του φωνή.",
+     "en": "Carlo Nikotian was a piano technician and tuner. His work began with the ear: to listen to an instrument, understand what it needs and give it back its true voice."
+    },
+    {
+     "k": "t6",
+     "label": "Κείμενο · Τον Μάρτιο του 1929 ίδρυσε τον μουσικό ο…",
+     "type": "textarea",
+     "el": "Τον Μάρτιο του 1929 ίδρυσε τον μουσικό οίκο στην οδό Ακαδημίας 63. Η εξειδίκευσή του στη συντήρηση και στο χόρδισμα τον έφερε κοντά σε μουσικούς της εποχής, και ο Οίκος συνδέθηκε με ρεσιτάλ σημαντικών καλλιτεχνών στην Αθήνα.",
+     "en": "In March 1929 he founded the music house at 63 Akadimias Street. His expertise in maintenance and tuning brought him close to the musicians of the time, and the House became associated with recitals by leading artists in Athens."
+    },
+    {
+     "k": "t7",
+     "label": "Κείμενο · Από εκείνα τα χρόνια σώζονται δύο επιστο…",
+     "type": "textarea",
+     "el": "Από εκείνα τα χρόνια σώζονται δύο επιστολές του 1931, γραμμένες στο ξενοδοχείο Μεγάλη Βρεταννία από τον Άρτουρ Ρουμπινστάιν και τον Άρτουρ Σνάμπελ. Και οι δύο επαινούν τη δουλειά του Κάρλο σε ένα πιάνο Bechstein.",
+     "en": "Two letters survive from those years, written in 1931 at the Hotel Grande Bretagne by Arthur Rubinstein and Artur Schnabel. Both praise Carlo’s work on a Bechstein piano."
+    },
+    {
+     "k": "i2",
+     "type": "image",
+     "label": "Φωτογραφία · akadimias-63-archive.jpg",
+     "src": "photos/about/akadimias-63-archive.jpg",
+     "alt_el": "Ασπρόμαυρη φωτογραφία: διώροφο νεοκλασικό κτίριο σε γωνία της Ακαδημίας. Στο ισόγειο, ανάμεσα σε δύο βιβλιοπωλεία, η επιγραφή «Κ. Νικοτιάν — Πιάνα»· περαστικοί με παλτά στο πεζοδρόμιο",
+     "alt_en": "Black-and-white photograph: a two-storey neoclassical building on a corner of Akadimias Street. On the ground floor, between two bookshops, the sign «Κ. Νικοτιάν — Πιάνα» (K. Nikotian — Pianos); passers-by in overcoats on the pavement",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/about/akadimias-63-archive-480.webp 480w, {{A}}photos/about/akadimias-63-archive-800.webp 800w, {{A}}photos/about/akadimias-63-archive-1200.webp 1200w, {{A}}photos/about/akadimias-63-archive-1360.webp 1360w\" sizes=\"(max-width: 47.9375rem) 85vw, (max-width: 67.5rem) 48vw, 350px\"><img src=\"{{A}}photos/about/akadimias-63-archive.jpg\" alt=\"{{alt}}\" width=\"1360\" height=\"1440\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/about/akadimias-63-archive.jpg\" alt=\"{{alt}}\" width=\"1360\" height=\"1440\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 85vw, (max-width: 67.5rem) 48vw, 350px",
+     "width": 1360,
+     "height": 1440
+    },
+    {
+     "k": "t8",
+     "label": "Κείμενο · Από το αρχείο του Οίκου",
+     "type": "text",
+     "el": "Από το αρχείο του Οίκου",
+     "en": "From the House archive"
+    },
+    {
+     "k": "t9",
+     "label": "Τίτλος · Ακαδημίας 63",
+     "type": "text",
+     "el": "Ακαδημίας 63",
+     "en": "63 Akadimias Street"
+    },
+    {
+     "k": "t10",
+     "label": "Λεζάντα · Το πρώτο κατάστημα, εκεί που άρχισαν όλα…",
+     "type": "textarea",
+     "el": "Το πρώτο κατάστημα, εκεί που άρχισαν όλα. Στο ισόγειο του νεοκλασικού, ανάμεσα σε δύο βιβλιοπωλεία, η επιγραφή «Κ. Νικοτιάν — Πιάνα».",
+     "en": "The first shop, where it all began. On the ground floor of the neoclassical building, between two bookshops, the sign «K. Nikotian — Pianos»."
+    },
+    {
+     "k": "t11",
+     "label": "Κείμενο · Δύο επιστολές, 1931",
+     "type": "text",
+     "el": "Δύο επιστολές, 1931",
+     "en": "Two letters, 1931"
+    },
+    {
+     "k": "i3",
+     "type": "image",
+     "label": "Φωτογραφία · letter-rubinstein-1931.jpg",
+     "src": "photos/about/letter-rubinstein-1931.jpg",
+     "alt_el": "",
+     "alt_en": "",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/about/letter-rubinstein-1931-480.webp 480w, {{A}}photos/about/letter-rubinstein-1931-800.webp 800w, {{A}}photos/about/letter-rubinstein-1931-900.webp 900w\" sizes=\"(max-width: 47.9375rem) 42vw, (max-width: 67.5rem) 24vw, 298px\"><img src=\"{{A}}photos/about/letter-rubinstein-1931.jpg\" alt=\"{{alt}}\" width=\"900\" height=\"1360\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/about/letter-rubinstein-1931.jpg\" alt=\"{{alt}}\" width=\"900\" height=\"1360\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 42vw, (max-width: 67.5rem) 24vw, 298px",
+     "width": 900,
+     "height": 1360
+    },
+    {
+     "k": "t12",
+     "label": "Λεζάντα · Άρτουρ Ρουμπινστάιν Αθήνα, 9 Φεβρουαρίου…",
+     "type": "textarea",
+     "el": "**Άρτουρ Ρουμπινστάιν**\nΑθήνα, 9 Φεβρουαρίου 1931 · στα γαλλικά",
+     "en": "**Arthur Rubinstein**\nAthens, 9 February 1931 · in French"
+    },
+    {
+     "k": "t13",
+     "label": "Λεζάντα · «…το έκανε ξανά ηχηρό και λαμπερό.»",
+     "type": "text",
+     "el": "«…το έκανε ξανά ηχηρό και λαμπερό.»",
+     "en": "“…and made it sonorous and brilliant once more.”"
+    },
+    {
+     "k": "i4",
+     "type": "image",
+     "label": "Φωτογραφία · letter-schnabel-1931.jpg",
+     "src": "photos/about/letter-schnabel-1931.jpg",
+     "alt_el": "",
+     "alt_en": "",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/about/letter-schnabel-1931-480.webp 480w, {{A}}photos/about/letter-schnabel-1931-800.webp 800w, {{A}}photos/about/letter-schnabel-1931-900.webp 900w\" sizes=\"(max-width: 47.9375rem) 42vw, (max-width: 67.5rem) 24vw, 298px\"><img src=\"{{A}}photos/about/letter-schnabel-1931.jpg\" alt=\"{{alt}}\" width=\"900\" height=\"1369\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/about/letter-schnabel-1931.jpg\" alt=\"{{alt}}\" width=\"900\" height=\"1369\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 42vw, (max-width: 67.5rem) 24vw, 298px",
+     "width": 900,
+     "height": 1369
+    },
+    {
+     "k": "t14",
+     "label": "Λεζάντα · Άρτουρ Σνάμπελ Αθήνα, 1931 · στα γερμανικά",
+     "type": "textarea",
+     "el": "**Άρτουρ Σνάμπελ**\nΑθήνα, 1931 · στα γερμανικά",
+     "en": "**Artur Schnabel**\nAthens, 1931 · in German"
+    },
+    {
+     "k": "t15",
+     "label": "Λεζάντα · «…ένας προικισμένος τεχνικός πιάνων.»",
+     "type": "text",
+     "el": "«…ένας προικισμένος τεχνικός πιάνων.»",
+     "en": "“…a gifted piano technician.”"
+    },
+    {
+     "k": "i5",
+     "type": "image",
+     "label": "Φωτογραφία · letter-rubinstein-1931-800.webp",
+     "src": "photos/about/letter-rubinstein-1931-800.webp",
+     "alt_el": "Χειρόγραφη επιστολή του Άρτουρ Ρουμπινστάιν στα γαλλικά, σε επιστολόχαρτο του ξενοδοχείου Μεγάλη Βρεταννία, Αθήνα, 9 Φεβρουαρίου 1931",
+     "alt_en": "Handwritten letter from Arthur Rubinstein in French, on Hotel Grande Bretagne letterhead, Athens, 9 February 1931",
+     "markup": "<img src=\"{{A}}photos/about/letter-rubinstein-1931-800.webp\" data-full=\"assets/photos/about/letter-rubinstein-1931-large-1400.webp\" alt=\"{{alt}}\" width=\"900\" height=\"1360\" loading=\"lazy\" decoding=\"async\">",
+     "img": "<img src=\"{{A}}photos/about/letter-rubinstein-1931-800.webp\" data-full=\"{{A}}photos/about/letter-rubinstein-1931-large-1400.webp\" alt=\"{{alt}}\" width=\"900\" height=\"1360\" loading=\"lazy\" decoding=\"async\">",
+     "sizes": "",
+     "width": 900,
+     "height": 1360
+    },
+    {
+     "k": "t16",
+     "label": "Κείμενο · Από το αρχείο του Οίκου",
+     "type": "text",
+     "el": "Από το αρχείο του Οίκου",
+     "en": "From the House archive"
+    },
+    {
+     "k": "t17",
+     "label": "Τίτλος · Άρτουρ Ρουμπινστάιν",
+     "type": "text",
+     "el": "Άρτουρ *Ρουμπινστάιν*",
+     "en": "Arthur *Rubinstein*"
+    },
+    {
+     "k": "t18",
+     "label": "Κείμενο · Ξενοδοχείο Μεγάλη Βρεταννία · Αθήνα, 9 Φ…",
+     "type": "text",
+     "el": "Ξενοδοχείο Μεγάλη Βρεταννία · Αθήνα, 9 Φεβρουαρίου 1931",
+     "en": "Hotel Grande Bretagne · Athens, 9 February 1931"
+    },
+    {
+     "k": "t19",
+     "label": "Κείμενο · «Με πραγματική χαρά εκφράζω την πλήρη ικ…",
+     "type": "textarea",
+     "el": "«Με πραγματική χαρά εκφράζω την πλήρη ικανοποίησή μου για τον τρόπο με τον οποίο ο κ. Karl Nicotian κούρδισε και επισκεύασε το ωραίο πιάνο Bechstein. Κατάφερε να αξιοποιήσει στο έπακρο ένα πιάνο λίγο κουρασμένο και φθαρμένο από την υγρασία, και το έκανε ξανά ηχηρό και λαμπερό.»",
+     "en": "“It is with real pleasure that I express my full satisfaction with the way the beautiful Bechstein piano was tuned and repaired by Mr Karl Nicotian. He knew how to draw everything from a piano that was a little tired and worn by humidity, and he made it sonorous and brilliant once more.”"
+    },
+    {
+     "k": "t20",
+     "label": "Λεζάντα · Ελεύθερη μετάφραση από τα γαλλικά.",
+     "type": "text",
+     "el": "Ελεύθερη μετάφραση από τα γαλλικά.",
+     "en": "Free translation from the French."
+    },
+    {
+     "k": "t21",
+     "label": "Κουμπί · Κλείσιμο",
+     "type": "text",
+     "el": "Κλείσιμο",
+     "en": "Close"
+    },
+    {
+     "k": "i6",
+     "type": "image",
+     "label": "Φωτογραφία · letter-schnabel-1931-800.webp",
+     "src": "photos/about/letter-schnabel-1931-800.webp",
+     "alt_el": "Χειρόγραφη επιστολή του Άρτουρ Σνάμπελ στα γερμανικά, σε επιστολόχαρτο του ξενοδοχείου Μεγάλη Βρεταννία, Αθήνα, 1931",
+     "alt_en": "Handwritten letter from Artur Schnabel in German, on Hotel Grande Bretagne letterhead, Athens, 1931",
+     "markup": "<img src=\"{{A}}photos/about/letter-schnabel-1931-800.webp\" data-full=\"assets/photos/about/letter-schnabel-1931-large-1400.webp\" alt=\"{{alt}}\" width=\"900\" height=\"1368\" loading=\"lazy\" decoding=\"async\">",
+     "img": "<img src=\"{{A}}photos/about/letter-schnabel-1931-800.webp\" data-full=\"{{A}}photos/about/letter-schnabel-1931-large-1400.webp\" alt=\"{{alt}}\" width=\"900\" height=\"1368\" loading=\"lazy\" decoding=\"async\">",
+     "sizes": "",
+     "width": 900,
+     "height": 1368
+    },
+    {
+     "k": "t22",
+     "label": "Κείμενο · Από το αρχείο του Οίκου",
+     "type": "text",
+     "el": "Από το αρχείο του Οίκου",
+     "en": "From the House archive"
+    },
+    {
+     "k": "t23",
+     "label": "Τίτλος · Άρτουρ Σνάμπελ",
+     "type": "text",
+     "el": "Άρτουρ *Σνάμπελ*",
+     "en": "Arthur *Schnabel*"
+    },
+    {
+     "k": "t24",
+     "label": "Κείμενο · Ξενοδοχείο Μεγάλη Βρεταννία · Αθήνα, 1931",
+     "type": "text",
+     "el": "Ξενοδοχείο Μεγάλη Βρεταννία · Αθήνα, 1931",
+     "en": "Hotel Grande Bretagne · Athens, 1931"
+    },
+    {
+     "k": "t25",
+     "label": "Κείμενο · «Με ευχαρίστηση βεβαιώνω ότι ο κ. Carl N…",
+     "type": "textarea",
+     "el": "«Με ευχαρίστηση βεβαιώνω ότι ο κ. Carl Nicotian, κάτω από δύσκολες συνθήκες, κούρδισε, ρύθμισε τη χροιά και εξισορρόπησε με μεγάλη φροντίδα και με επιτυχία το πιάνο με ουρά Bechstein που χρησιμοποίησα στις συναυλίες μου στην Αθήνα. Είναι ένας προικισμένος τεχνικός πιάνων, στον οποίο εύχομαι καλό μέλλον.»",
+     "en": "“I am pleased to confirm that Mr Carl Nicotian, under difficult circumstances, tuned, voiced and regulated the Bechstein grand I used at my Athens concerts with great care and good success. He is a gifted piano technician, to whom I wish a good future.”"
+    },
+    {
+     "k": "t26",
+     "label": "Λεζάντα · Ελεύθερη μετάφραση από τα γερμανικά.",
+     "type": "text",
+     "el": "Ελεύθερη μετάφραση από τα γερμανικά.",
+     "en": "Free translation from the German."
+    },
+    {
+     "k": "t27",
+     "label": "Κουμπί · Κλείσιμο",
+     "type": "text",
+     "el": "Κλείσιμο",
+     "en": "Close"
+    }
+   ],
+   "fixed": [
+    [
+     "Ανάγνωση της επιστολής του Άρτουρ Ρουμπινστάιν",
+     "Read the letter from Arthur Rubinstein"
+    ],
+    [
+     "Ανάγνωση της επιστολής του Άρτουρ Σνάμπελ",
+     "Read the letter from Artur Schnabel"
+    ]
+   ]
+  },
+  {
+   "id": "about-3",
+   "title": "Ο Οίκος · 03 Η διαδρομή μας",
+   "template": "<section class=\"route section\" id=\"diadromi\" aria-labelledby=\"route-title\">\n      <div class=\"wrap route__grid\">\n        <header class=\"route__head\" data-reveal>\n          <p class=\"eyebrow\">{{f:t1}}</p>\n          <h2 class=\"title title--stack\" id=\"route-title\">{{f:t2}}</h2>\n          <p class=\"t-body route__intro\">{{f:t3}}</p>\n        </header>\n\n        <ol class=\"chronicle\" data-route aria-label=\"{{x:0}}\">\n          <li class=\"chronicle__item\" data-reveal>\n            <p class=\"t-year chronicle__year\"><time datetime=\"1929\">{{f:t4}}</time></p>\n            <div class=\"chronicle__body\">\n              <h3 class=\"t-event\">{{f:t5}}</h3>\n              <p class=\"t-event-text\">{{f:t6}}</p>\n            </div>\n          </li>\n          <li class=\"chronicle__item\" data-reveal>\n            <p class=\"t-year chronicle__year\"><time datetime=\"1978\">{{f:t7}}</time></p>\n            <div class=\"chronicle__body\">\n              <h3 class=\"t-event\">{{f:t8}}</h3>\n              <p class=\"t-event-text\">{{f:t9}}</p>\n            </div>\n          </li>\n          <li class=\"chronicle__item\" data-reveal>\n            <p class=\"t-year chronicle__year\"><time datetime=\"1981\">{{f:t10}}</time></p>\n            <div class=\"chronicle__body\">\n              <h3 class=\"t-event\">{{f:t11}}</h3>\n              <p class=\"t-event-text\">{{f:t12}}</p>\n            </div>\n          </li>\n          <li class=\"chronicle__item\" data-reveal>\n            <p class=\"t-year chronicle__year\"><time datetime=\"2000\">{{f:t13}}</time>–<time datetime=\"2008\">{{f:t14}}</time></p>\n            <div class=\"chronicle__body\">\n              <h3 class=\"t-event\">{{f:t15}}</h3>\n              <p class=\"t-event-text\">{{f:t16}}</p>\n            </div>\n          </li>\n          <li class=\"chronicle__item chronicle__item--now\" data-reveal>\n            <p class=\"t-year chronicle__year\">{{f:t17}}</p>\n            <div class=\"chronicle__body\">\n              <h3 class=\"t-event\">{{f:t18}}</h3>\n              <p class=\"t-event-text\">{{f:t19}}</p>\n            </div>\n          </li>\n        </ol>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Η διαδρομή μας",
+     "type": "text",
+     "el": "Η διαδρομή μας",
+     "en": "Our journey"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος · Σχεδόν ένας αιώνας διαδρομής.",
+     "type": "text",
+     "el": "Σχεδόν ένας αιώνας *διαδρομής.*",
+     "en": "Almost a century *of history.*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Από την Ακαδημίας στη Σόλωνος: πέντε στι…",
+     "type": "textarea",
+     "el": "Από την Ακαδημίας στη Σόλωνος: πέντε στιγμές που σημάδεψαν τον Οίκο και τους ανθρώπους του.",
+     "en": "From Akadimias Street to Solonos Street: five moments that shaped the House and its people."
+    },
+    {
+     "k": "t4",
+     "label": "Χρονιά · 1929",
+     "type": "text",
+     "shared": true,
+     "value": "1929"
+    },
+    {
+     "k": "t5",
+     "label": "Υπότιτλος · Η ίδρυση",
+     "type": "text",
+     "el": "Η ίδρυση",
+     "en": "The founding"
+    },
+    {
+     "k": "t6",
+     "label": "Κείμενο · Ο Κάρλο Νικοτιάν ιδρύει τον μουσικό οίκο…",
+     "type": "textarea",
+     "el": "Ο Κάρλο Νικοτιάν ιδρύει τον μουσικό οίκο στην οδό Ακαδημίας 63, στην Αθήνα.",
+     "en": "Carlo Nikotian founds the music house at 63 Akadimias Street, Athens."
+    },
+    {
+     "k": "t7",
+     "label": "Χρονιά · 1978",
+     "type": "text",
+     "shared": true,
+     "value": "1978"
+    },
+    {
+     "k": "t8",
+     "label": "Υπότιτλος · Η συνεργασία με τη Young Chang",
+     "type": "text",
+     "el": "Η συνεργασία με τη Young Chang",
+     "en": "The partnership with Young Chang"
+    },
+    {
+     "k": "t9",
+     "label": "Κείμενο · Ο Κάρλο και ο γιος του, Στεπάν, ξεκινούν…",
+     "type": "textarea",
+     "el": "Ο Κάρλο και ο γιος του, Στεπάν, ξεκινούν τη συνεργασία με τον κατασκευαστή πιάνων της Νότιας Κορέας.",
+     "en": "Carlo and his son Stepan begin working with the South Korean piano maker."
+    },
+    {
+     "k": "t10",
+     "label": "Χρονιά · 1981",
+     "type": "text",
+     "shared": true,
+     "value": "1981"
+    },
+    {
+     "k": "t11",
+     "label": "Υπότιτλος · Η οικογενειακή συνέχεια",
+     "type": "text",
+     "el": "Η οικογενειακή συνέχεια",
+     "en": "A family continuity"
+    },
+    {
+     "k": "t12",
+     "label": "Κείμενο · Μετά τον θάνατο του Κάρλο, τη δραστηριότ…",
+     "type": "textarea",
+     "el": "Μετά τον θάνατο του Κάρλο, τη δραστηριότητα του Οίκου συνεχίζουν τα παιδιά του, ο Στεπάν και η Αρούς.",
+     "en": "After Carlo's death, the House is carried on by his children, Stepan and Arous."
+    },
+    {
+     "k": "t13",
+     "label": "Χρονιά · 2000",
+     "type": "text",
+     "shared": true,
+     "value": "2000"
+    },
+    {
+     "k": "t14",
+     "label": "Χρονιά · 2008",
+     "type": "text",
+     "shared": true,
+     "value": "2008"
+    },
+    {
+     "k": "t15",
+     "label": "Υπότιτλος · Η επόμενη γενιά",
+     "type": "text",
+     "el": "Η επόμενη γενιά",
+     "en": "The next generation"
+    },
+    {
+     "k": "t16",
+     "label": "Κείμενο · Ο Κάρολος εντάσσεται στον Οίκο το 2000,…",
+     "type": "textarea",
+     "el": "Ο Κάρολος εντάσσεται στον Οίκο το 2000, έχοντας εκπαιδευτεί στην τεχνική των πιάνων στη Grotrian Steinweg. Το 2008 ακολουθεί ο Ρομπέρ.",
+     "en": "Karolos joins the House in 2000, after training in piano technology at Grotrian Steinweg. Robert follows in 2008."
+    },
+    {
+     "k": "t17",
+     "label": "Χρονιά · Σήμερα",
+     "type": "text",
+     "el": "Σήμερα",
+     "en": "Today"
+    },
+    {
+     "k": "t18",
+     "label": "Υπότιτλος · Σόλωνος 105",
+     "type": "text",
+     "el": "Σόλωνος 105",
+     "en": "105 Solonos Street"
+    },
+    {
+     "k": "t19",
+     "label": "Κείμενο · Ο Οίκος συνεχίζει τη δραστηριότητά του σ…",
+     "type": "text",
+     "el": "Ο Οίκος συνεχίζει τη δραστηριότητά του στο κέντρο της Αθήνας.",
+     "en": "The House continues its work in the centre of Athens."
+    }
+   ],
+   "fixed": [
+    [
+     "Χρονολόγιο του Οίκου",
+     "Timeline of the House"
+    ]
+   ]
+  },
+  {
+   "id": "about-4",
+   "title": "Ο Οίκος · 04 Η επόμενη γενιά",
+   "template": "<section class=\"lineage surface-dark\" id=\"gnosi-synexeia\" aria-labelledby=\"lineage-title\">\n      <div class=\"wrap lineage__grid\">\n        <div class=\"lineage__text\" data-reveal>\n          <p class=\"eyebrow eyebrow--light\">{{f:t1}}</p>\n          <h2 class=\"title title--stack title--light\" id=\"lineage-title\">{{f:t2}}</h2>\n          <div class=\"prose\">\n            <p>{{f:t3}}</p>\n            <p>{{f:t4}}</p>\n          </div>\n        </div>\n\n        <figure class=\"lineage__elders\" data-reveal style=\"--d: 120ms\">\n          <div class=\"frame lineage__elders-frame\">\n            {{img:i1}}\n          </div>\n          <figcaption class=\"t-caption\">{{f:t5}}</figcaption>\n        </figure>\n\n        <p class=\"t-statement lineage__statement\" data-reveal>{{f:t6}}</p>\n\n        <figure class=\"lineage__founders\" data-reveal>\n          <div class=\"frame lineage__founders-frame\">\n            {{img:i2}}\n          </div>\n          <figcaption class=\"t-caption\">{{f:t7}}</figcaption>\n        </figure>\n\n        <figure class=\"lineage__family\" data-reveal style=\"--d: 120ms\">\n          <div class=\"frame lineage__family-frame\">\n            {{img:i3}}\n          </div>\n          <figcaption class=\"t-caption\">{{f:t8}}</figcaption>\n        </figure>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Η επόμενη γενιά",
+     "type": "text",
+     "el": "Η επόμενη γενιά",
+     "en": "The next generation"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος · Η γνώση περνά από χέρι σε χέρι.",
+     "type": "text",
+     "el": "Η γνώση περνά *από χέρι σε χέρι.*",
+     "en": "Knowledge passes *from hand to hand.*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Η τεχνική του πιάνου δεν μαθαίνεται μόνο…",
+     "type": "textarea",
+     "el": "Η τεχνική του πιάνου δεν μαθαίνεται μόνο από βιβλία. Μαθαίνεται δίπλα σε κάποιον που ξέρει, πάνω στο ίδιο το όργανο, με τα χρόνια.",
+     "en": "Piano technology is not learned from books alone. It is learned beside someone who knows, on the instrument itself, over the years."
+    },
+    {
+     "k": "t4",
+     "label": "Κείμενο · Έτσι πέρασε η γνώση στον Οίκο: από τον Κ…",
+     "type": "textarea",
+     "el": "Έτσι πέρασε η γνώση στον Οίκο: από τον Κάρλο στα παιδιά του, τον Στεπάν και την Αρούς, και από εκεί στην επόμενη γενιά. Ο Κάρολος συμπλήρωσε την οικογενειακή εμπειρία με εκπαίδευση στην τεχνική των πιάνων στη Grotrian Steinweg· ο Ρομπέρ Καραμπετιάν εντάχθηκε στη δουλειά του Οίκου το 2008.",
+     "en": "This is how knowledge passed through the House: from Carlo to his children, Stepan and Arous, and from them to the next generation. Karolos added training in piano technology at Grotrian Steinweg to the family's experience; Robert Karabetian joined the work of the House in 2008."
+    },
+    {
+     "k": "i1",
+     "type": "image",
+     "label": "Φωτογραφία · about-02-arous-stefanos.jpg",
+     "src": "photos/about/about-02-arous-stefanos.jpg",
+     "alt_el": "Η Αρούς Νικοτιάν στο γραφείο της έκθεσης και ο Στέφανος Νικοτιάν όρθιος, δίπλα σε πιάνα",
+     "alt_en": "Arous Nikotian at the showroom desk and Stefanos Nikotian standing beside pianos",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/about/about-02-arous-stefanos-480.webp 480w, {{A}}photos/about/about-02-arous-stefanos-800.webp 800w, {{A}}photos/about/about-02-arous-stefanos-1200.webp 1200w, {{A}}photos/about/about-02-arous-stefanos-1600.webp 1600w, {{A}}photos/about/about-02-arous-stefanos-2000.webp 2000w\" sizes=\"(max-width: 47.9375rem) 100vw, (max-width: 67.5rem) 96vw, 853px\"><img src=\"{{A}}photos/about/about-02-arous-stefanos.jpg\" alt=\"{{alt}}\" width=\"2000\" height=\"1500\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/about/about-02-arous-stefanos.jpg\" alt=\"{{alt}}\" width=\"2000\" height=\"1500\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 100vw, (max-width: 67.5rem) 96vw, 853px",
+     "width": 2000,
+     "height": 1500
+    },
+    {
+     "k": "t5",
+     "label": "Λεζάντα · Αρούς και Στέφανος Νικοτιάν στην έκθεση.",
+     "type": "text",
+     "el": "**Αρούς και Στέφανος Νικοτιάν** στην έκθεση.",
+     "en": "**Arous and Stefanos Nikotian** in the showroom."
+    },
+    {
+     "k": "t6",
+     "label": "Κείμενο · Ό,τι ξεκίνησε ως γνώση ενός ανθρώπου έγι…",
+     "type": "text",
+     "el": "Ό,τι ξεκίνησε ως γνώση ενός ανθρώπου *έγινε δουλειά μιας οικογένειας.*",
+     "en": "What began as one person's knowledge *became the work of a family.*"
+    },
+    {
+     "k": "i2",
+     "type": "image",
+     "label": "Φωτογραφία · about-06-karolos-robert.jpg",
+     "src": "photos/about/about-06-karolos-robert.jpg",
+     "alt_el": "Ο Κάρολος Νικοτιάν και ο Ρομπέρ Καραμπετιάν, όρθιοι μπροστά σε ξύλινο τοίχο με πορτραίτο σε επιχρυσωμένη κορνίζα",
+     "alt_en": "Karolos Nikotian and Robert Karabetian standing in front of a wooden wall with a portrait in a gilded frame",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/about/about-06-karolos-robert-480.webp 480w, {{A}}photos/about/about-06-karolos-robert-800.webp 800w, {{A}}photos/about/about-06-karolos-robert-1200.webp 1200w, {{A}}photos/about/about-06-karolos-robert-1297.webp 1297w\" sizes=\"(max-width: 47.9375rem) 66vw, (max-width: 67.5rem) 37vw, 385px\"><img src=\"{{A}}photos/about/about-06-karolos-robert.jpg\" alt=\"{{alt}}\" width=\"1297\" height=\"1212\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/about/about-06-karolos-robert.jpg\" alt=\"{{alt}}\" width=\"1297\" height=\"1212\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 66vw, (max-width: 67.5rem) 37vw, 385px",
+     "width": 1297,
+     "height": 1212
+    },
+    {
+     "k": "t7",
+     "label": "Λεζάντα · Κάρολος Νικοτιάν με τον Ρομπέρ Καραμπετι…",
+     "type": "text",
+     "el": "**Κάρολος Νικοτιάν** με τον **Ρομπέρ Καραμπετιάν**.",
+     "en": "**Karolos Nikotian** with **Robert Karabetian**."
+    },
+    {
+     "k": "i3",
+     "type": "image",
+     "label": "Φωτογραφία · about-07-family-solonos.jpg",
+     "src": "photos/about/about-07-family-solonos.jpg",
+     "alt_el": "Η οικογένεια Νικοτιάν γύρω από ένα πιάνο με ουρά Blüthner στην έκθεση της Σόλωνος",
+     "alt_en": "The Nikotian family around a Blüthner grand piano in the Solonos Street showroom",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/about/about-07-family-solonos-480.webp 480w, {{A}}photos/about/about-07-family-solonos-800.webp 800w, {{A}}photos/about/about-07-family-solonos-1200.webp 1200w, {{A}}photos/about/about-07-family-solonos-1500.webp 1500w\" sizes=\"(max-width: 47.9375rem) 89vw, (max-width: 67.5rem) 53vw, 796px\"><img src=\"{{A}}photos/about/about-07-family-solonos.jpg\" alt=\"{{alt}}\" width=\"1500\" height=\"1049\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/about/about-07-family-solonos.jpg\" alt=\"{{alt}}\" width=\"1500\" height=\"1049\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 89vw, (max-width: 67.5rem) 53vw, 796px",
+     "width": 1500,
+     "height": 1049
+    },
+    {
+     "k": "t8",
+     "label": "Λεζάντα · Η οικογένεια Νικοτιάν στην έκθεση της Σό…",
+     "type": "text",
+     "el": "**Η οικογένεια Νικοτιάν** στην έκθεση της Σόλωνος.",
+     "en": "**The Nikotian family** in the Solonos Street showroom."
+    }
+   ],
+   "fixed": []
+  },
+  {
+   "id": "about-5",
+   "title": "Ο Οίκος · 05 Σήμερα",
+   "template": "<section class=\"today\" id=\"simera\" aria-labelledby=\"today-title\">\n      <figure class=\"today__street\" data-reveal>\n\n        {{img:i1}}\n      </figure>\n\n      <div class=\"wrap today__grid\">\n        <div class=\"today__text\" data-reveal>\n          <p class=\"eyebrow\">{{f:t1}}</p>\n          <h2 class=\"title title--stack\" id=\"today-title\">{{f:t2}}</h2>\n          <div class=\"prose\">\n            <p>{{f:t3}}</p>\n          </div>\n          <p class=\"t-coda today__coda\">{{f:t4}}</p>\n          <div class=\"actions today__actions\">\n\n            <a class=\"btn btn--primary\" href=\"{{u:contact}}\">{{f:t5}}</a>\n            <a class=\"link-arrow\" href=\"tel:+302103808836\">{{f:t6}} <span class=\"link-arrow__icon\" aria-hidden=\"true\">→</span></a>\n          </div>\n        </div>\n\n        <figure class=\"today__room\" data-reveal style=\"--d: 120ms\">\n          <div class=\"frame today__room-frame\">\n            {{img:i2}}\n          </div>\n          <figcaption class=\"t-caption\">{{f:t7}}</figcaption>\n        </figure>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "i1",
+     "type": "image",
+     "label": "Φωτογραφία · about-01-sign-solonos.jpg",
+     "src": "photos/about/about-01-sign-solonos.jpg",
+     "alt_el": "Η επιγραφή «Πιάνα Nikotian» στον τοίχο της εισόδου, με τον δρόμο της Σόλωνος στο σούρουπο",
+     "alt_en": "The “Πιάνα Nikotian” sign on the entrance wall, with Solonos Street at dusk",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/about/about-01-sign-solonos-480.webp 480w, {{A}}photos/about/about-01-sign-solonos-800.webp 800w, {{A}}photos/about/about-01-sign-solonos-1200.webp 1200w, {{A}}photos/about/about-01-sign-solonos-1600.webp 1600w, {{A}}photos/about/about-01-sign-solonos-2000.webp 2000w\" sizes=\"(max-width: 47.9375rem) 111vw, (max-width: 67.5rem) 100vw, 100vw\"><img src=\"{{A}}photos/about/about-01-sign-solonos.jpg\" alt=\"{{alt}}\" width=\"2000\" height=\"1123\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/about/about-01-sign-solonos.jpg\" alt=\"{{alt}}\" width=\"2000\" height=\"1123\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 111vw, (max-width: 67.5rem) 100vw, 100vw",
+     "width": 2000,
+     "height": 1123
+    },
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Σήμερα",
+     "type": "text",
+     "el": "Σήμερα",
+     "en": "Today"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος · Η ιστορία συνεχίζεται στη Σόλωνος.",
+     "type": "text",
+     "el": "Η ιστορία συνεχίζεται *στη Σόλωνος.*",
+     "en": "The story continues *on Solonos Street.*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Η έκθεση του Οίκου βρίσκεται στη Σόλωνος…",
+     "type": "textarea",
+     "el": "Η έκθεση του Οίκου βρίσκεται στη Σόλωνος 105, στο κέντρο της Αθήνας. Εκεί θα βρείτε πιάνα καινούργια και μεταχειρισμένα, όρθια και με ουρά, και ανθρώπους που μπορούν να σας μιλήσουν για καθένα από αυτά.",
+     "en": "The House's showroom is at 105 Solonos Street, in the centre of Athens. There you will find new and pre-owned pianos, upright and grand, and people who can tell you about each one of them."
+    },
+    {
+     "k": "t4",
+     "label": "Κείμενο · Η καλύτερη συνέχεια αυτής της ιστορίας γ…",
+     "type": "text",
+     "el": "Η καλύτερη συνέχεια αυτής της ιστορίας γράφεται από κοντά.",
+     "en": "The best continuation of this story is written in person."
+    },
+    {
+     "k": "t5",
+     "label": "Κουμπί · Επισκεφθείτε την έκθεση",
+     "type": "text",
+     "el": "Επισκεφθείτε την έκθεση",
+     "en": "Visit the showroom"
+    },
+    {
+     "k": "t6",
+     "label": "Σύνδεσμος · Καλέστε μας στο 210 380 8836",
+     "type": "text",
+     "el": "Καλέστε μας στο 210 380 8836",
+     "en": "Call us on 210 380 8836"
+    },
+    {
+     "k": "i2",
+     "type": "image",
+     "label": "Φωτογραφία · visit-showroom.jpg",
+     "src": "photos/visit-showroom.jpg",
+     "alt_el": "Η έκθεση της Νικοτιάν από ψηλά: πιάνα, κιθάρες και η βιτρίνα προς τη Σόλωνος",
+     "alt_en": "The Nikotian showroom from above: pianos, guitars and the shop window onto Solonos Street",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/visit-showroom-480.webp 480w, {{A}}photos/visit-showroom-800.webp 800w, {{A}}photos/visit-showroom-960.webp 960w\" sizes=\"(max-width: 47.9375rem) 101vw, (max-width: 67.5rem) 41vw, 549px\"><img src=\"{{A}}photos/visit-showroom.jpg\" alt=\"{{alt}}\" width=\"960\" height=\"640\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/visit-showroom.jpg\" alt=\"{{alt}}\" width=\"960\" height=\"640\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 101vw, (max-width: 67.5rem) 41vw, 549px",
+     "width": 960,
+     "height": 640
+    },
+    {
+     "k": "t7",
+     "label": "Λεζάντα · Η έκθεση, με τη βιτρίνα προς τη Σόλωνος.",
+     "type": "text",
+     "el": "Η έκθεση, με τη βιτρίνα προς τη Σόλωνος.",
+     "en": "The showroom, with its window onto Solonos Street."
+    }
+   ],
+   "fixed": []
+  }
+ ],
+ "preload": {
+  "html": "<link rel=\"preload\" as=\"image\" type=\"image/webp\" imagesrcset=\"{{A}}photos/about/about-hero-keys-480.webp 480w, {{A}}photos/about/about-hero-keys-800.webp 800w, {{A}}photos/about/about-hero-keys-1200.webp 1200w, {{A}}photos/about/about-hero-keys-1600.webp 1600w, {{A}}photos/about/about-hero-keys-1672.webp 1672w\" imagesizes=\"(max-width: 47.9375rem) 134vw, (max-width: 67.5rem) 92vw, 1049px\" fetchpriority=\"high\">",
+  "section": "about-1",
+  "field": "i1"
+ }
+}

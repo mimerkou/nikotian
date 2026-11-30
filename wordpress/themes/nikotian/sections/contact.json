@@ -1,0 +1,246 @@
+{
+ "page": "contact",
+ "sections": [
+  {
+   "id": "contact-1",
+   "title": "Επικοινωνία · 01 Εισαγωγή",
+   "template": "<section class=\"c-hero\" id=\"top\" aria-labelledby=\"c-hero-title\">\n      <div class=\"wrap\">\n        <nav class=\"crumbs t-meta\" aria-label=\"{{x:0}}\">\n          <ol>\n            <li><a href=\"{{u:}}\">{{x:1}}</a></li>\n            <li><span aria-current=\"page\">{{x:2}}</span></li>\n          </ol>\n        </nav>\n\n        <div class=\"c-hero__grid\">\n          <div class=\"c-hero__text\">\n            <p class=\"eyebrow\">{{f:t1}}</p>\n            <h1 class=\"title title--stack\" id=\"c-hero-title\">{{f:t2}}</h1>\n            <p class=\"t-body c-hero__lead\">{{f:t3}}</p>\n          </div>\n\n          <figure class=\"c-hero__media\">\n            {{img:i1}}\n          </figure>\n        </div>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Επικοινωνία",
+     "type": "text",
+     "el": "Επικοινωνία",
+     "en": "Contact"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος σελίδας · Ελάτε να γνωριστούμε.",
+     "type": "text",
+     "el": "Ελάτε *να γνωριστούμε.*",
+     "en": "Come and *meet us.*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Για πληροφορίες σχετικά με τα μουσικά όρ…",
+     "type": "textarea",
+     "el": "Για πληροφορίες σχετικά με τα μουσικά όργανα, τις υπηρεσίες μας ή για να προγραμματίσετε μια επίσκεψη στην έκθεση, μπορείτε να επικοινωνήσετε μαζί μας με όποιον τρόπο σας εξυπηρετεί.",
+     "en": "For information about our instruments and services, or to arrange a visit to the showroom, you can contact us in whichever way suits you."
+    },
+    {
+     "k": "i1",
+     "type": "image",
+     "label": "Φωτογραφία · contact-hero-keys.jpg",
+     "src": "photos/contact/contact-hero-keys.jpg",
+     "alt_el": "Τα πλήκτρα ενός πιάνου με ουρά από ξύλο καρυδιάς με χρυσή λύρα, δίπλα σε παράθυρο με απογευματινό φως και λευκά λουλούδια",
+     "alt_en": "The keys of a walnut grand piano with a gold lyre, by a window with afternoon light and white flowers",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/contact/contact-hero-keys-480.webp 480w, {{A}}photos/contact/contact-hero-keys-800.webp 800w, {{A}}photos/contact/contact-hero-keys-1200.webp 1200w, {{A}}photos/contact/contact-hero-keys-1600.webp 1600w, {{A}}photos/contact/contact-hero-keys-1672.webp 1672w\" sizes=\"(max-width: 47.9375rem) 118vw, (max-width: 67.5rem) 92vw, 1049px\"><img src=\"{{A}}photos/contact/contact-hero-keys.jpg\" alt=\"{{alt}}\" width=\"1672\" height=\"941\" fetchpriority=\"high\"></picture>",
+     "img": "<img src=\"{{A}}photos/contact/contact-hero-keys.jpg\" alt=\"{{alt}}\" width=\"1672\" height=\"941\" fetchpriority=\"high\">",
+     "sizes": "(max-width: 47.9375rem) 118vw, (max-width: 67.5rem) 92vw, 1049px",
+     "width": 1672,
+     "height": 941
+    }
+   ],
+   "fixed": [
+    [
+     "Διαδρομή πλοήγησης",
+     "Breadcrumb"
+    ],
+    [
+     "Αρχική",
+     "Home"
+    ],
+    [
+     "Επικοινωνία",
+     "Contact"
+    ]
+   ]
+  },
+  {
+   "id": "contact-2",
+   "title": "Επικοινωνία · 02 Στοιχεία επικοινωνίας και φόρμα",
+   "template": "<section class=\"c-main section\" id=\"stoixeia\" aria-labelledby=\"c-info-title\">\n      <div class=\"wrap c-main__grid\">\n\n        <div class=\"c-info\">\n          <header class=\"c-info__head\" data-reveal>\n            <p class=\"eyebrow\">{{f:t1}}</p>\n            <h2 class=\"title title--md\" id=\"c-info-title\">{{f:t2}}</h2>\n          </header>\n\n          <address class=\"c-ledger\" data-reveal style=\"--d: 120ms\">\n            <dl>\n              <div class=\"c-ledger__row\" id=\"ekthesi\">\n                <dt class=\"t-meta\">{{f:t3}}</dt>\n                <dd>\n                  <p class=\"t-meta-value\" data-contact=\"address\">{{f:t4}}</p>\n                  <a class=\"link-arrow c-ledger__directions\" data-contact=\"directions\" href=\"https://www.google.com/maps/dir/?api=1&amp;destination=Nikotian%2C%20%CE%A3%CF%8C%CE%BB%CF%89%CE%BD%CE%BF%CF%82%20105%2C%20%CE%91%CE%B8%CE%AE%CE%BD%CE%B1\" target=\"_blank\" rel=\"noopener noreferrer\">{{f:t5}}<span class=\"visually-hidden\"> {{x:0}}</span> <span class=\"link-arrow__icon\" aria-hidden=\"true\">→</span></a>\n                </dd>\n              </div>\n              <div class=\"c-ledger__row\">\n                <dt class=\"t-meta\">{{f:t6}}</dt>\n                <dd>\n                  <ul class=\"c-ledger__values\">\n                    <li><a class=\"t-meta-value\" data-contact=\"landline-1\" href=\"tel:+302103808836\">{{f:t7}}</a></li>\n                    <li><a class=\"t-meta-value\" data-contact=\"landline-2\" href=\"tel:+302103839623\">{{f:t8}}</a></li>\n                  </ul>\n                </dd>\n              </div>\n              <div class=\"c-ledger__row\">\n                <dt class=\"t-meta\">{{f:t9}}</dt>\n                <dd><a class=\"t-meta-value\" data-contact=\"mobile-karolos\" href=\"tel:+306972034883\">{{f:t10}}</a></dd>\n              </div>\n              <div class=\"c-ledger__row\">\n                <dt class=\"t-meta\">{{f:t11}}</dt>\n                <dd><a class=\"t-meta-value\" data-contact=\"mobile-rober\" href=\"tel:+306948873390\">{{f:t12}}</a></dd>\n              </div>\n              <div class=\"c-ledger__row\">\n                <dt class=\"t-meta\">{{f:t13}}</dt>\n                <dd>\n                  <ul class=\"c-ledger__values\">\n                    <li><a class=\"t-meta-value\" data-contact=\"email-gmail\" href=\"mailto:knikotian@gmail.com\">{{f:t14}}</a></li>\n                    <li><a class=\"t-meta-value\" data-contact=\"email\" href=\"mailto:info@nikotian.gr\">{{f:t15}}</a></li>\n                  </ul>\n                </dd>\n              </div>\n\n            </dl>\n          </address>\n        </div>\n\n\n        <form class=\"c-form cf\" id=\"contact-form\" method=\"post\" aria-labelledby=\"cf-title\" action=\"{{form:action}}\">{{form:hidden}}\n          <h2 class=\"t-subtitle cf__title\" id=\"cf-title\" data-reveal style=\"--d: 200ms\">{{f:t16}}</h2>\n\n          <div class=\"cf__fields\" data-reveal style=\"--d: 260ms\">{{form:status}}\n            <div class=\"cf__field\">\n              <label class=\"cf__label\" for=\"cf-name\">{{f:t17}} <span class=\"cf__req\" aria-hidden=\"true\">*</span></label>\n              <input class=\"cf__input\" id=\"cf-name\" name=\"name\" type=\"text\" autocomplete=\"name\" required maxlength=\"120\">\n            </div>\n            <div class=\"cf__field\">\n              <label class=\"cf__label\" for=\"cf-email\">{{f:t18}} <span class=\"cf__req\" aria-hidden=\"true\">*</span></label>\n              <input class=\"cf__input\" id=\"cf-email\" name=\"email\" type=\"email\" autocomplete=\"email\" inputmode=\"email\" required maxlength=\"160\" spellcheck=\"false\">\n            </div>\n            <div class=\"cf__field\">\n              <label class=\"cf__label\" for=\"cf-phone\">{{f:t19}} <span class=\"cf__opt\">{{f:t20}}</span></label>\n              <input class=\"cf__input\" id=\"cf-phone\" name=\"phone\" type=\"tel\" autocomplete=\"tel\" inputmode=\"tel\" maxlength=\"30\">\n            </div>\n            <div class=\"cf__field\">\n              <label class=\"cf__label\" for=\"cf-message\">{{f:t21}} <span class=\"cf__req\" aria-hidden=\"true\">*</span></label>\n              <textarea class=\"cf__input cf__textarea\" id=\"cf-message\" name=\"message\" rows=\"6\" required maxlength=\"4000\"></textarea>\n            </div>\n\n            <div class=\"cf__submit\">\n              <button class=\"btn btn--primary\" type=\"submit\">{{f:t22}}</button>\n              <p class=\"t-caption cf__privacy\">{{f:t23}} <a href=\"{{u:privacy}}\">{{f:t24}}</a>.</p>\n            </div>\n          </div>\n        </form>\n\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Βρείτε μας",
+     "type": "text",
+     "el": "Βρείτε μας",
+     "en": "Find us"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος · Ας μιλήσουμε.",
+     "type": "text",
+     "el": "Ας μιλήσουμε.",
+     "en": "Let’s talk."
+    },
+    {
+     "k": "t3",
+     "label": "Ετικέτα · Η έκθεση",
+     "type": "text",
+     "el": "Η έκθεση",
+     "en": "The showroom"
+    },
+    {
+     "k": "t4",
+     "label": "Στοιχείο · Σόλωνος 105 106 78 Αθήνα",
+     "type": "textarea",
+     "el": "Σόλωνος 105\n106 78 Αθήνα",
+     "en": "105 Solonos Street\n106 78 Athens"
+    },
+    {
+     "k": "t5",
+     "label": "Σύνδεσμος · Οδηγίες πρόσβασης",
+     "type": "text",
+     "el": "Οδηγίες πρόσβασης",
+     "en": "Directions"
+    },
+    {
+     "k": "t6",
+     "label": "Ετικέτα · Σταθερά τηλέφωνα",
+     "type": "text",
+     "el": "Σταθερά τηλέφωνα",
+     "en": "Landlines"
+    },
+    {
+     "k": "t7",
+     "label": "Σύνδεσμος · 210 380 8836",
+     "type": "text",
+     "shared": true,
+     "value": "210 380 8836"
+    },
+    {
+     "k": "t8",
+     "label": "Σύνδεσμος · 210 383 9623",
+     "type": "text",
+     "shared": true,
+     "value": "210 383 9623"
+    },
+    {
+     "k": "t9",
+     "label": "Ετικέτα · Κάρολος Νικοτιάν",
+     "type": "text",
+     "el": "Κάρολος Νικοτιάν",
+     "en": "Karolos Nikotian"
+    },
+    {
+     "k": "t10",
+     "label": "Σύνδεσμος · 697 203 4883",
+     "type": "text",
+     "shared": true,
+     "value": "697 203 4883"
+    },
+    {
+     "k": "t11",
+     "label": "Ετικέτα · Ρομπέρ Καραμπετιάν",
+     "type": "text",
+     "el": "Ρομπέρ Καραμπετιάν",
+     "en": "Robert Karabetian"
+    },
+    {
+     "k": "t12",
+     "label": "Σύνδεσμος · 694 887 3390",
+     "type": "text",
+     "shared": true,
+     "value": "694 887 3390"
+    },
+    {
+     "k": "t13",
+     "label": "Ετικέτα · Email",
+     "type": "text",
+     "shared": true,
+     "value": "Email"
+    },
+    {
+     "k": "t14",
+     "label": "Σύνδεσμος · knikotian@gmail.com",
+     "type": "text",
+     "shared": true,
+     "value": "knikotian@gmail.com"
+    },
+    {
+     "k": "t15",
+     "label": "Σύνδεσμος · info@nikotian.gr",
+     "type": "text",
+     "shared": true,
+     "value": "info@nikotian.gr"
+    },
+    {
+     "k": "t16",
+     "label": "Τίτλος · Στείλτε μας μήνυμα",
+     "type": "text",
+     "el": "Στείλτε μας μήνυμα",
+     "en": "Send us a message"
+    },
+    {
+     "k": "t17",
+     "label": "Πεδίο φόρμας · Ονοματεπώνυμο",
+     "type": "text",
+     "el": "Ονοματεπώνυμο",
+     "en": "Full name"
+    },
+    {
+     "k": "t18",
+     "label": "Πεδίο φόρμας · Email",
+     "type": "text",
+     "shared": true,
+     "value": "Email"
+    },
+    {
+     "k": "t19",
+     "label": "Πεδίο φόρμας · Τηλέφωνο",
+     "type": "text",
+     "el": "Τηλέφωνο",
+     "en": "Telephone"
+    },
+    {
+     "k": "t20",
+     "label": "Κείμενο · (προαιρετικό)",
+     "type": "text",
+     "el": "(προαιρετικό)",
+     "en": "(optional)"
+    },
+    {
+     "k": "t21",
+     "label": "Πεδίο φόρμας · Μήνυμα",
+     "type": "text",
+     "el": "Μήνυμα",
+     "en": "Message"
+    },
+    {
+     "k": "t22",
+     "label": "Κουμπί · Αποστολή μηνύματος",
+     "type": "text",
+     "el": "Αποστολή μηνύματος",
+     "en": "Send message"
+    },
+    {
+     "k": "t23",
+     "label": "Λεζάντα · Τα στοιχεία σας χρησιμοποιούνται μόνο γι…",
+     "type": "textarea",
+     "el": "Τα στοιχεία σας χρησιμοποιούνται μόνο για να απαντήσουμε στο μήνυμά σας. Με την αποστολή αποδέχεστε την",
+     "en": "Your details are used only to reply to your message. By sending it, you accept the House’s"
+    },
+    {
+     "k": "t24",
+     "label": "Σύνδεσμος · πολιτική απορρήτου του Οίκου",
+     "type": "text",
+     "el": "πολιτική απορρήτου του Οίκου",
+     "en": "privacy policy"
+    }
+   ],
+   "fixed": [
+    [
+     "στο Google Maps (ανοίγει σε νέα καρτέλα)",
+     "on Google Maps (opens in a new tab)"
+    ]
+   ]
+  }
+ ],
+ "preload": {
+  "html": "<link rel=\"preload\" as=\"image\" type=\"image/webp\" imagesrcset=\"{{A}}photos/contact/contact-hero-keys-480.webp 480w, {{A}}photos/contact/contact-hero-keys-800.webp 800w, {{A}}photos/contact/contact-hero-keys-1200.webp 1200w, {{A}}photos/contact/contact-hero-keys-1600.webp 1600w, {{A}}photos/contact/contact-hero-keys-1672.webp 1672w\" imagesizes=\"(max-width: 47.9375rem) 118vw, (max-width: 67.5rem) 92vw, 1049px\" fetchpriority=\"high\">",
+  "section": "contact-1",
+  "field": "i1"
+ }
+}

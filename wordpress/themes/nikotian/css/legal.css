@@ -1,0 +1,57 @@
+/* Nikotian — legal pages (Πολιτική απορρήτου / Privacy policy)
+   A quiet reading page on Ivory: crumbs, eyebrow, title, then a sticky table of contents (left) beside the text in one readable column.
+   Shared type roles only (.eyebrow, .title, .t-subtitle, .t-body, .t-meta); this file sets layout. */
+.legal {
+  padding-top: calc(var(--header-h) + var(--s-6));
+  padding-bottom: var(--section-y);
+}
+.legal__wrap { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gap, var(--s-6)); }
+.legal__wrap > * { grid-column: 1 / -1; }
+.legal__head { margin-top: var(--s-8); }
+.legal__head .title { margin-top: var(--s-3); }
+.legal__updated { margin-top: var(--s-4); }
+.legal__body { margin-top: var(--s-8); max-width: 44rem; }
+.legal__section + .legal__section { margin-top: var(--s-8); padding-top: var(--s-7); border-top: 1px solid var(--line); }
+.legal__section h2 { margin-bottom: var(--s-4); scroll-margin-top: var(--s-6); }
+.legal__section h3 { margin: var(--s-5) 0 var(--s-2); font-weight: 600; font-size: var(--body-size); color: var(--strong-color); }
+.legal__section .t-body { max-width: none; }
+.legal__section .t-body + .t-body { margin-top: var(--s-3); }
+.legal__list { margin: var(--s-3) 0 0; padding-left: 1.25em; list-style: disc; display: grid; gap: var(--s-2); }
+.legal__list li { font-size: var(--body-size); line-height: var(--body-lh); color: var(--body-color); padding-left: .25em; }
+.legal__list li::marker { color: var(--red); }
+.legal__ph { background: rgba(163, 38, 42, .08); color: var(--red); padding: 0 .25em; border-radius: 2px; }   /* [to be completed] */
+.legal__body a { color: inherit; text-decoration: underline; text-decoration-color: rgba(32, 32, 32, .35); text-underline-offset: .25em; transition: text-decoration-color var(--dur) var(--ease-out); }
+.legal__body a:hover { text-decoration-color: var(--red); }
+
+/* ---- Table of contents: the 8 sections; sticky in the left column on wide screens ---- */
+.legal__toc { margin-top: var(--s-8); }
+.legal__toc-title { color: var(--caption-color); padding-bottom: var(--s-3); border-bottom: 1px solid var(--line); }
+.legal__toc ol { list-style: none; margin: 0; padding: 0; }
+.legal__toc li { border-bottom: 1px solid var(--line); }
+.legal__toc a {
+  display: block;
+  padding: .7rem 0 .7rem .9rem;
+  border-left: 2px solid transparent;
+  font-size: var(--caption-size);
+  line-height: 1.45;
+  color: var(--caption-color);
+  text-decoration: none;
+  transition: color var(--dur) var(--ease-out), border-color var(--dur) var(--ease-out);
+}
+.legal__toc a:hover { color: var(--graphite); }
+.legal__toc a[aria-current="true"] { color: var(--graphite); border-left-color: var(--red); font-weight: 500; }
+
+@media (min-width: 64rem) {
+  .legal .crumbs, .legal__head { grid-column: 1 / span 9; }
+  .legal__toc {
+    grid-column: 1 / span 3;
+    align-self: start;
+    position: sticky;
+    top: calc(var(--header-h) + var(--s-6));
+  }
+  .legal__body { grid-column: 5 / span 7; }
+}
+@media (max-width: 63.9375rem) {
+  .legal__toc { max-width: 44rem; }
+  .legal__body { margin-top: var(--s-7); }
+}

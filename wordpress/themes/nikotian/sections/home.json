@@ -1,0 +1,658 @@
+{
+ "page": "home",
+ "sections": [
+  {
+   "id": "home-1",
+   "title": "Αρχική · 01 Εισαγωγή",
+   "template": "<section class=\"hero\" id=\"top\" aria-labelledby=\"hero-title\">\n      <figure class=\"hero__media\">\n        {{img:i1}}\n      </figure>\n      <div class=\"hero__content wrap\">\n        <div class=\"hero__text\">\n          <p class=\"eyebrow eyebrow--plain hero__eyebrow\">{{f:t1}}</p>\n          <h1 class=\"title title--hero\" id=\"hero-title\">{{f:t2}}</h1>\n          <p class=\"hero__lead\">{{f:t3}}</p>\n          <div class=\"actions hero__actions\">\n            <a class=\"btn btn--primary\" href=\"#oikos\">{{f:t4}}</a>\n            <a class=\"link-arrow link-arrow--light\" href=\"#pianos\">{{f:t5}} <span class=\"link-arrow__icon\" aria-hidden=\"true\">→</span></a>\n          </div>\n        </div>\n      </div>\n\n      <div class=\"staff staff--hero\" aria-hidden=\"true\"><span></span><span></span><span></span><span></span><span></span></div>\n    </section>",
+   "fields": [
+    {
+     "k": "i1",
+     "type": "image",
+     "label": "Φωτογραφία · hero-piano.jpg",
+     "src": "photos/hero-piano.jpg",
+     "alt_el": "Πιάνο με ουρά με ανοιχτό καπάκι, σε χαμηλό φως",
+     "alt_en": "A grand piano with its lid open, in low light",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/hero-piano-480.webp 480w, {{A}}photos/hero-piano-800.webp 800w, {{A}}photos/hero-piano-1200.webp 1200w\" sizes=\"(max-width: 47.9375rem) 145vw, (max-width: 67.5rem) 182vw, 1636px\"><img src=\"{{A}}photos/hero-piano.jpg\" alt=\"{{alt}}\" width=\"1200\" height=\"660\" fetchpriority=\"high\"></picture>",
+     "img": "<img src=\"{{A}}photos/hero-piano.jpg\" alt=\"{{alt}}\" width=\"1200\" height=\"660\" fetchpriority=\"high\">",
+     "sizes": "(max-width: 47.9375rem) 145vw, (max-width: 67.5rem) 182vw, 1636px",
+     "width": 1200,
+     "height": 660
+    },
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Μουσικός Οίκος Νικοτιάν · Από το 1929",
+     "type": "text",
+     "el": "Μουσικός Οίκος Νικοτιάν · Από το 1929",
+     "en": "Nikotian Music House · Since 1929"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος σελίδας · Μια ζωή αφιερωμένη στο πιάνο.",
+     "type": "text",
+     "el": "Μια ζωή αφιερωμένη *στο πιάνο.*",
+     "en": "A life devoted *to the piano.*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Μια οικογενειακή ιστορία σχεδόν ενός αιώ…",
+     "type": "textarea",
+     "el": "Μια οικογενειακή ιστορία σχεδόν ενός αιώνα, με το πιάνο πάντα στο επίκεντρο. Με γνώση, φροντίδα και αγάπη για κάθε όργανο.",
+     "en": "A family story of almost a century, with the piano always at its heart. With knowledge, care and love for every instrument."
+    },
+    {
+     "k": "t4",
+     "label": "Κουμπί · Γνωρίστε τον Οίκο",
+     "type": "text",
+     "el": "Γνωρίστε τον Οίκο",
+     "en": "Meet the House"
+    },
+    {
+     "k": "t5",
+     "label": "Σύνδεσμος · Ανακαλύψτε τα πιάνα",
+     "type": "text",
+     "el": "Ανακαλύψτε τα πιάνα",
+     "en": "Discover the pianos"
+    }
+   ],
+   "fixed": []
+  },
+  {
+   "id": "home-2",
+   "title": "Αρχική · 02 Ο Οίκος και χρονολόγιο",
+   "template": "<section class=\"oikos section\" id=\"oikos\" aria-labelledby=\"oikos-title\">\n      <div class=\"wrap\">\n        <div class=\"oikos__grid\">\n          <div class=\"oikos__text\" data-reveal>\n            <p class=\"eyebrow\">{{f:t1}}</p>\n            <h2 class=\"title title--stack\" id=\"oikos-title\">{{f:t2}}</h2>\n            <div class=\"prose\">\n              <p>{{f:t3}}</p>\n              <p>{{f:t4}}</p>\n              <p>{{f:t5}}</p>\n            </div>\n\n            <a class=\"link-arrow\" href=\"{{u:about}}\">{{f:t6}} <span class=\"link-arrow__icon\" aria-hidden=\"true\">→</span></a>\n          </div>\n\n          <figure class=\"oikos__figure\" data-reveal style=\"--d: 120ms\">\n            <div class=\"frame\">\n              {{img:i1}}\n            </div>\n            <figcaption>{{f:t7}}</figcaption>\n          </figure>\n        </div>\n\n\n        <div class=\"timeline\" id=\"timeline\" data-timeline>\n          <ol class=\"timeline__list\" aria-label=\"{{x:0}}\">\n            <li class=\"timeline__item timeline__item--accent\" style=\"--pitch: 8; --i: 0\">\n              <span class=\"timeline__staff\" aria-hidden=\"true\"><span class=\"timeline__note\"></span></span>\n              <span class=\"timeline__year\">{{f:t8}}</span>\n              <span class=\"timeline__title\">{{f:t9}}</span>\n              <span class=\"timeline__text\">{{f:t10}}</span>\n            </li>\n            <li class=\"timeline__item\" style=\"--pitch: 5; --i: 1\">\n              <span class=\"timeline__staff\" aria-hidden=\"true\"><span class=\"timeline__note\"></span></span>\n              <span class=\"timeline__year\">{{f:t11}}</span>\n              <span class=\"timeline__title\">{{f:t12}}</span>\n              <span class=\"timeline__text\">{{f:t13}}</span>\n            </li>\n            <li class=\"timeline__item timeline__item--tied\" style=\"--pitch: 3; --i: 2\">\n              <span class=\"timeline__staff\" aria-hidden=\"true\">\n                <span class=\"timeline__note\"></span><span class=\"timeline__note timeline__note--second\"></span>\n                <svg class=\"timeline__tie\" viewBox=\"0 0 40 10\" preserveAspectRatio=\"none\" focusable=\"false\"><path d=\"M2 2 Q20 11 38 2\"/></svg>\n              </span>\n              <span class=\"timeline__year\">{{f:t14}}</span>\n              <span class=\"timeline__title\">{{f:t15}}</span>\n              <span class=\"timeline__text\">{{f:t16}}</span>\n            </li>\n            <li class=\"timeline__item timeline__item--accent\" style=\"--pitch: 1; --i: 3\">\n              <span class=\"timeline__staff\" aria-hidden=\"true\"><span class=\"timeline__note\"></span></span>\n              <span class=\"timeline__year\">{{f:t17}}</span>\n              <span class=\"timeline__title\">{{f:t18}}</span>\n              <span class=\"timeline__text\">{{f:t19}}</span>\n            </li>\n          </ol>\n        </div>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Ο Οίκος",
+     "type": "text",
+     "el": "Ο Οίκος",
+     "en": "The House"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος · Μια ιστορία που συνεχίζεται",
+     "type": "text",
+     "el": "Μια ιστορία *που συνεχίζεται*",
+     "en": "A story *that continues*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Η Νικοτιάν ξεκίνησε στην Αθήνα το 1929 κ…",
+     "type": "textarea",
+     "el": "Η Νικοτιάν ξεκίνησε στην Αθήνα το 1929 και μένει από τότε στην ίδια οικογένεια.",
+     "en": "Nikotian began in Athens in 1929 and has stayed in the same family ever since."
+    },
+    {
+     "k": "t4",
+     "label": "Κείμενο · Κάθε γενιά παραδίδει στην επόμενη ό,τι ξ…",
+     "type": "textarea",
+     "el": "Κάθε γενιά παραδίδει στην επόμενη ό,τι ξέρει για το πιάνο: πώς ακούγεται, πώς φτιάχνεται, πώς κρατά τη φωνή του με τα χρόνια.",
+     "en": "Each generation hands on to the next what it knows about the piano: how it sounds, how it is made, how it keeps its voice over the years."
+    },
+    {
+     "k": "t5",
+     "label": "Κείμενο · Αυτή η γνώση παραμένει ζωντανή μέχρι σήμ…",
+     "type": "textarea",
+     "el": "Αυτή η γνώση παραμένει ζωντανή μέχρι σήμερα, περνώντας από γενιά σε γενιά και διαμορφώνοντας τη σχέση του Οίκου με κάθε πιάνο.",
+     "en": "This knowledge is still alive today, passed from generation to generation and shaping the House’s relationship with every piano."
+    },
+    {
+     "k": "t6",
+     "label": "Σύνδεσμος · Η διαδρομή μας",
+     "type": "text",
+     "el": "Η διαδρομή μας",
+     "en": "Our journey"
+    },
+    {
+     "k": "i1",
+     "type": "image",
+     "label": "Φωτογραφία · oikos-portrait-wall.jpg",
+     "src": "photos/oikos-portrait-wall.jpg",
+     "alt_el": "Τοίχος της έκθεσης με το πορτραίτο του Κάρλο Νικοτιάν, οικογενειακές φωτογραφίες και δύο όρθια πιάνα",
+     "alt_en": "A wall of the showroom with the portrait of Carlo Nikotian, family photographs and two upright pianos",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/oikos-portrait-wall-480.webp 480w, {{A}}photos/oikos-portrait-wall-800.webp 800w, {{A}}photos/oikos-portrait-wall-960.webp 960w\" sizes=\"(max-width: 47.9375rem) 96vw, (max-width: 67.5rem) 48vw, 632px\"><img src=\"{{A}}photos/oikos-portrait-wall.jpg\" alt=\"{{alt}}\" width=\"960\" height=\"640\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/oikos-portrait-wall.jpg\" alt=\"{{alt}}\" width=\"960\" height=\"640\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 96vw, (max-width: 67.5rem) 48vw, 632px",
+     "width": 960,
+     "height": 640
+    },
+    {
+     "k": "t7",
+     "label": "Λεζάντα · Στην έκθεση σήμερα: το πορτραίτο του Κάρ…",
+     "type": "textarea",
+     "el": "Στην έκθεση σήμερα: το πορτραίτο του Κάρλο Νικοτιάν, ιδρυτή του μουσικού μας οίκου, δίπλα στα πιάνα.",
+     "en": "In the showroom today: the portrait of Carlo Nikotian, founder of our music house, beside the pianos."
+    },
+    {
+     "k": "t8",
+     "label": "Χρονιά · 1929",
+     "type": "text",
+     "shared": true,
+     "value": "1929"
+    },
+    {
+     "k": "t9",
+     "label": "Τίτλος · Η αρχή",
+     "type": "text",
+     "el": "Η αρχή",
+     "en": "The beginning"
+    },
+    {
+     "k": "t10",
+     "label": "Στοιχείο λίστας · Ο Κάρλο Νικοτιάν ιδρύει τον Οίκο στην οδ…",
+     "type": "text",
+     "el": "Ο Κάρλο Νικοτιάν ιδρύει τον Οίκο στην οδό Ακαδημίας 63.",
+     "en": "Carlo Nikotian founds the House at 63 Akadimias Street."
+    },
+    {
+     "k": "t11",
+     "label": "Χρονιά · 1978",
+     "type": "text",
+     "shared": true,
+     "value": "1978"
+    },
+    {
+     "k": "t12",
+     "label": "Τίτλος · Μεγάλη συνεργασία",
+     "type": "text",
+     "el": "Μεγάλη συνεργασία",
+     "en": "A major partnership"
+    },
+    {
+     "k": "t13",
+     "label": "Στοιχείο λίστας · Ξεκινά η συνεργασία με τον κατασκευαστή…",
+     "type": "text",
+     "el": "Ξεκινά η συνεργασία με τον κατασκευαστή πιάνων Young Chang.",
+     "en": "The partnership with the piano maker Young Chang begins."
+    },
+    {
+     "k": "t14",
+     "label": "Χρονιά · 2000–2008",
+     "type": "text",
+     "shared": true,
+     "value": "2000–2008"
+    },
+    {
+     "k": "t15",
+     "label": "Τίτλος · Η επόμενη γενιά",
+     "type": "text",
+     "el": "Η επόμενη γενιά",
+     "en": "The next generation"
+    },
+    {
+     "k": "t16",
+     "label": "Στοιχείο λίστας · Ο Κάρολος και ο Ρομπέρ εντάσσονται σταδι…",
+     "type": "text",
+     "el": "Ο Κάρολος και ο Ρομπέρ εντάσσονται σταδιακά στον Οίκο.",
+     "en": "Karolos and Robert gradually join the House."
+    },
+    {
+     "k": "t17",
+     "label": "Χρονιά · Σήμερα",
+     "type": "text",
+     "el": "Σήμερα",
+     "en": "Today"
+    },
+    {
+     "k": "t18",
+     "label": "Τίτλος · Η ιστορία συνεχίζεται",
+     "type": "text",
+     "el": "Η ιστορία συνεχίζεται",
+     "en": "The story continues"
+    },
+    {
+     "k": "t19",
+     "label": "Στοιχείο λίστας · Η έκθεση της Νικοτιάν βρίσκεται στη Σόλω…",
+     "type": "text",
+     "el": "Η έκθεση της Νικοτιάν βρίσκεται στη Σόλωνος 105, στην Αθήνα.",
+     "en": "The Nikotian showroom is at 105 Solonos Street, Athens."
+    }
+   ],
+   "fixed": [
+    [
+     "Χρονολόγιο του Οίκου",
+     "Timeline of the House"
+    ]
+   ]
+  },
+  {
+   "id": "home-3",
+   "title": "Αρχική · 03 Τεχνογνωσία",
+   "template": "<section class=\"gnosi\" id=\"gnosi\" aria-labelledby=\"gnosi-title\">\n      <figure class=\"gnosi__media\">\n        {{img:i1}}\n      </figure>\n      <div class=\"gnosi__panel\">\n        <div class=\"gnosi__content\" data-reveal>\n          <p class=\"eyebrow eyebrow--light\">{{f:t1}}</p>\n          <h2 class=\"title title--stack title--light\" id=\"gnosi-title\">{{f:t2}}</h2>\n          <p class=\"gnosi__lead\">{{f:t3}}</p>\n\n          <ol class=\"services\">\n            <li class=\"services__item\">\n              <span class=\"services__num\" aria-hidden=\"true\">i.</span>\n              <h3 class=\"services__title\">{{f:t4}}</h3>\n              <p class=\"services__text\">{{f:t5}}</p>\n            </li>\n            <li class=\"services__item\">\n              <span class=\"services__num\" aria-hidden=\"true\">ii.</span>\n              <h3 class=\"services__title\">{{f:t6}}</h3>\n              <p class=\"services__text\">{{f:t7}}</p>\n            </li>\n            <li class=\"services__item\">\n              <span class=\"services__num\" aria-hidden=\"true\">iii.</span>\n              <h3 class=\"services__title\">{{f:t8}}</h3>\n              <p class=\"services__text\">{{f:t9}}</p>\n            </li>\n          </ol>\n\n          <div class=\"actions\">\n            <a class=\"link-arrow link-arrow--light\" href=\"{{u:services}}\">{{f:t10}} <span class=\"link-arrow__icon\" aria-hidden=\"true\">→</span></a>\n          </div>\n        </div>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "i1",
+     "type": "image",
+     "label": "Φωτογραφία · craft-hammers.jpg",
+     "src": "photos/craft-hammers.jpg",
+     "alt_el": "Κοντινό στον μηχανισμό πιάνου: σφυράκια, χορδές και κόκκινη τσόχα",
+     "alt_en": "Close-up of a piano action: hammers, strings and red felt",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/craft-hammers-480.webp 480w, {{A}}photos/craft-hammers-800.webp 800w, {{A}}photos/craft-hammers-1200.webp 1200w, {{A}}photos/craft-hammers-1600.webp 1600w, {{A}}photos/craft-hammers-1700.webp 1700w\" sizes=\"(max-width: 47.9375rem) 133vw, (max-width: 67.5rem) 186vw, 1630px\"><img src=\"{{A}}photos/craft-hammers.jpg\" alt=\"{{alt}}\" width=\"1700\" height=\"800\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/craft-hammers.jpg\" alt=\"{{alt}}\" width=\"1700\" height=\"800\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 133vw, (max-width: 67.5rem) 186vw, 1630px",
+     "width": 1700,
+     "height": 800
+    },
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Τεχνογνωσία",
+     "type": "text",
+     "el": "Τεχνογνωσία",
+     "en": "Expertise"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος · Η γνώση πίσω από κάθε πιάνο",
+     "type": "text",
+     "el": "Η γνώση πίσω από *κάθε πιάνο*",
+     "en": "The knowledge behind *every piano*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Ένα πιάνο δεν τελειώνει τη μέρα που φτάν…",
+     "type": "textarea",
+     "el": "Ένα πιάνο δεν τελειώνει τη μέρα που φτάνει στο σπίτι σας. Αλλάζει με τον χρόνο, την υγρασία και τη χρήση. Γι’ αυτό το φροντίζουμε και μετά.",
+     "en": "A piano isn’t finished the day it arrives in your home. It changes with time, humidity and use. That is why we keep caring for it afterwards."
+    },
+    {
+     "k": "t4",
+     "label": "Υπότιτλος · Χόρδισμα & συντήρηση",
+     "type": "text",
+     "el": "Χόρδισμα & συντήρηση",
+     "en": "Tuning & maintenance"
+    },
+    {
+     "k": "t5",
+     "label": "Στοιχείο λίστας · Τακτική φροντίδα, ώστε το πιάνο να κρατά…",
+     "type": "text",
+     "el": "Τακτική φροντίδα, ώστε το πιάνο να κρατά τον ήχο του.",
+     "en": "Regular care, so that the piano keeps its sound."
+    },
+    {
+     "k": "t6",
+     "label": "Υπότιτλος · Επισκευές & τεχνική φροντίδα",
+     "type": "text",
+     "el": "Επισκευές & τεχνική φροντίδα",
+     "en": "Repairs & technical care"
+    },
+    {
+     "k": "t7",
+     "label": "Στοιχείο λίστας · Επισκευές και ρυθμίσεις του μηχανισμού.",
+     "type": "text",
+     "el": "Επισκευές και ρυθμίσεις του μηχανισμού.",
+     "en": "Repairs and regulation of the action."
+    },
+    {
+     "k": "t8",
+     "label": "Υπότιτλος · Ενοικίαση, μεταφορά & εκτίμηση",
+     "type": "text",
+     "el": "Ενοικίαση, μεταφορά & εκτίμηση",
+     "en": "Rental, transport & appraisal"
+    },
+    {
+     "k": "t9",
+     "label": "Στοιχείο λίστας · Ενοικίαση πιάνου, μεταφορά και εκτίμηση,…",
+     "type": "text",
+     "el": "Ενοικίαση πιάνου, μεταφορά και εκτίμηση, κατόπιν συνεννόησης.",
+     "en": "Piano rental, transport and appraisal, by arrangement."
+    },
+    {
+     "k": "t10",
+     "label": "Σύνδεσμος · Όλες οι υπηρεσίες",
+     "type": "text",
+     "el": "Όλες οι υπηρεσίες",
+     "en": "All services"
+    }
+   ],
+   "fixed": []
+  },
+  {
+   "id": "home-4",
+   "title": "Αρχική · 04 Το πιάνο που σας ταιριάζει",
+   "template": "<section class=\"choice section\" id=\"epilogi\" aria-labelledby=\"choice-title\">\n      <div class=\"wrap choice__grid\">\n        <div class=\"choice__text\" data-reveal>\n          <p class=\"eyebrow\">{{f:t1}}</p>\n          <h2 class=\"title title--stack\" id=\"choice-title\">{{f:t2}}</h2>\n          <p class=\"choice__body\">{{f:t3}}</p>\n          <p class=\"choice__coda\">{{f:t4}}</p>\n        </div>\n        <figure class=\"choice__media frame\" data-reveal style=\"--d: 120ms\">\n          {{img:i1}}\n        </figure>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Μια επιλογή προσωπική",
+     "type": "text",
+     "el": "Μια επιλογή προσωπική",
+     "en": "A personal choice"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος · Το πιάνο που σας ταιριάζει.",
+     "type": "text",
+     "el": "Το πιάνο που *σας ταιριάζει.*",
+     "en": "The piano *that suits you.*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Κάθε πιάνο έχει τον δικό του χαρακτήρα.…",
+     "type": "textarea",
+     "el": "Κάθε πιάνο έχει τον δικό του χαρακτήρα. Ο χώρος, η εμπειρία και ο τρόπος που παίζει κανείς είναι μερικά μόνο από όσα αξίζει να σκεφτεί πριν επιλέξει. Στη Νικοτιάν, η επιλογή ξεκινά με την προσωπική επαφή με το όργανο.",
+     "en": "Every piano has its own character. The space, your experience and the way you play are just some of the things worth considering before you choose. At Nikotian, the choice begins with personal contact with the instrument."
+    },
+    {
+     "k": "t4",
+     "label": "Κείμενο · Ακούστε το. Παίξτε το. Νιώστε το.",
+     "type": "text",
+     "el": "Ακούστε το. Παίξτε το. Νιώστε το.",
+     "en": "Hear it. Play it. Feel it."
+    },
+    {
+     "k": "i1",
+     "type": "image",
+     "label": "Φωτογραφία · choice-grand.jpg",
+     "src": "photos/choice-grand.jpg",
+     "alt_el": "Πιάνο με ουρά σε φωτεινό, σύγχρονο σαλόνι",
+     "alt_en": "A grand piano in a bright, modern living room",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/choice-grand-480.webp 480w, {{A}}photos/choice-grand-800.webp 800w, {{A}}photos/choice-grand-1080.webp 1080w\" sizes=\"(max-width: 47.9375rem) 89vw, (max-width: 67.5rem) 56vw, 692px\"><img src=\"{{A}}photos/choice-grand.jpg\" alt=\"{{alt}}\" width=\"1080\" height=\"1080\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/choice-grand.jpg\" alt=\"{{alt}}\" width=\"1080\" height=\"1080\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 89vw, (max-width: 67.5rem) 56vw, 692px",
+     "width": 1080,
+     "height": 1080
+    }
+   ],
+   "fixed": []
+  },
+  {
+   "id": "home-5",
+   "title": "Αρχική · 05 Οι συλλογές",
+   "template": "<section class=\"collections section\" id=\"pianos\" aria-labelledby=\"pianos-title\">\n      <div class=\"wrap\">\n        <header class=\"collections__head\" data-reveal>\n          <div>\n            <p class=\"eyebrow\">{{f:t1}}</p>\n            <h2 class=\"title\" id=\"pianos-title\">{{f:t2}}</h2>\n          </div>\n          <p class=\"collections__intro\">{{f:t3}}</p>\n        </header>\n\n        <div class=\"collections__grid\">\n          <article class=\"collection\" aria-labelledby=\"col-new\" data-reveal>\n\n            <a class=\"collection__frame frame\" href=\"{{u:new-pianos}}\" tabindex=\"-1\" aria-hidden=\"true\">\n              {{img:i1}}\n            </a>\n            <div class=\"collection__caption\">\n              <h3 class=\"collection__title\" id=\"col-new\">{{f:t4}}</h3>\n              <p class=\"collection__text\">{{f:t5}}</p>\n              <a class=\"link-arrow collection__more\" href=\"{{u:new-pianos}}\">{{f:t6}}<span class=\"visually-hidden\">{{x:0}}</span> <span class=\"link-arrow__icon\" aria-hidden=\"true\">→</span></a>\n            </div>\n          </article>\n\n          <article class=\"collection\" aria-labelledby=\"col-used\" data-reveal style=\"--d: 120ms\">\n\n            <a class=\"collection__frame frame\" href=\"{{u:used-pianos}}\" tabindex=\"-1\" aria-hidden=\"true\">\n              {{img:i2}}\n            </a>\n            <div class=\"collection__caption\">\n              <h3 class=\"collection__title\" id=\"col-used\">{{f:t7}}</h3>\n              <p class=\"collection__text\">{{f:t8}}</p>\n              <a class=\"link-arrow collection__more\" href=\"{{u:used-pianos}}\">{{f:t9}}<span class=\"visually-hidden\">{{x:1}}</span> <span class=\"link-arrow__icon\" aria-hidden=\"true\">→</span></a>\n            </div>\n          </article>\n        </div>\n\n        <div class=\"collections__foot\">\n\n          <p>{{f:t10}} <a class=\"link-inline\" href=\"{{u:electric-pianos}}\">{{f:t11}} <span class=\"link-arrow__icon\" aria-hidden=\"true\">→</span></a></p>\n        </div>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Οι συλλογές μας",
+     "type": "text",
+     "el": "Οι συλλογές μας",
+     "en": "Our collections"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος · Κάθε πιάνο, ένας δικός του κόσμος.",
+     "type": "text",
+     "el": "Κάθε πιάνο, ένας *δικός του κόσμος.*",
+     "en": "Every piano, a world *of its own.*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Όρθια και με ουρά, καινούργια και μεταχε…",
+     "type": "textarea",
+     "el": "Όρθια και με ουρά, καινούργια και μεταχειρισμένα. Όποιο σας ενδιαφέρει, μπορείτε να το ακούσετε και να το παίξετε στην έκθεση.",
+     "en": "Upright and grand, new and pre-owned. Whichever interests you, you can hear it and play it at the showroom."
+    },
+    {
+     "k": "i1",
+     "type": "image",
+     "label": "Φωτογραφία · collection-new.jpg",
+     "src": "photos/collection-new.jpg",
+     "alt_el": "",
+     "alt_en": "",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/collection-new-480.webp 480w, {{A}}photos/collection-new-710.webp 710w\" sizes=\"(max-width: 47.9375rem) 94vw, (max-width: 67.5rem) 45vw, 590px\"><img src=\"{{A}}photos/collection-new.jpg\" alt=\"{{alt}}\" width=\"710\" height=\"509\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/collection-new.jpg\" alt=\"{{alt}}\" width=\"710\" height=\"509\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 94vw, (max-width: 67.5rem) 45vw, 590px",
+     "width": 710,
+     "height": 509
+    },
+    {
+     "k": "t4",
+     "label": "Υπότιτλος · Καινούργια πιάνα",
+     "type": "text",
+     "el": "Καινούργια πιάνα",
+     "en": "New pianos"
+    },
+    {
+     "k": "t5",
+     "label": "Κείμενο · Η αρχή της δικής σας διαδρομής.",
+     "type": "text",
+     "el": "Η αρχή της δικής σας διαδρομής.",
+     "en": "The beginning of your own journey."
+    },
+    {
+     "k": "t6",
+     "label": "Σύνδεσμος · Δείτε τη συλλογή",
+     "type": "text",
+     "el": "Δείτε τη συλλογή",
+     "en": "See the collection"
+    },
+    {
+     "k": "i2",
+     "type": "image",
+     "label": "Φωτογραφία · collection-used.jpg",
+     "src": "photos/collection-used.jpg",
+     "alt_el": "",
+     "alt_en": "",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/collection-used-480.webp 480w, {{A}}photos/collection-used-736.webp 736w\" sizes=\"(max-width: 47.9375rem) 89vw, (max-width: 67.5rem) 45vw, 590px\"><img src=\"{{A}}photos/collection-used.jpg\" alt=\"{{alt}}\" width=\"736\" height=\"736\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/collection-used.jpg\" alt=\"{{alt}}\" width=\"736\" height=\"736\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 89vw, (max-width: 67.5rem) 45vw, 590px",
+     "width": 736,
+     "height": 736
+    },
+    {
+     "k": "t7",
+     "label": "Υπότιτλος · Μεταχειρισμένα πιάνα",
+     "type": "text",
+     "el": "Μεταχειρισμένα πιάνα",
+     "en": "Pre-owned pianos"
+    },
+    {
+     "k": "t8",
+     "label": "Κείμενο · Όργανα με τη δική τους διαδρομή.",
+     "type": "text",
+     "el": "Όργανα με τη δική τους διαδρομή.",
+     "en": "Instruments with a story of their own."
+    },
+    {
+     "k": "t9",
+     "label": "Σύνδεσμος · Δείτε τη συλλογή",
+     "type": "text",
+     "el": "Δείτε τη συλλογή",
+     "en": "See the collection"
+    },
+    {
+     "k": "t10",
+     "label": "Κείμενο · Διαθέτουμε και",
+     "type": "text",
+     "el": "Διαθέτουμε και",
+     "en": "We also have"
+    },
+    {
+     "k": "t11",
+     "label": "Σύνδεσμος · ηλεκτρικά πιάνα",
+     "type": "text",
+     "el": "ηλεκτρικά πιάνα",
+     "en": "electric pianos"
+    }
+   ],
+   "fixed": [
+    [
+     ": Καινούργια πιάνα",
+     ": New pianos"
+    ],
+    [
+     ": Μεταχειρισμένα πιάνα",
+     ": Pre-owned pianos"
+    ]
+   ]
+  },
+  {
+   "id": "home-6",
+   "title": "Αρχική · 06 Κλασικές κιθάρες",
+   "template": "<section class=\"guitars\" id=\"guitars\" aria-labelledby=\"guitars-title\">\n      <div class=\"guitars__art\" aria-hidden=\"true\">\n        <svg class=\"guitars__staff\" viewBox=\"-8 -101.44 1600 293.12\" preserveAspectRatio=\"xMidYMid meet\" focusable=\"false\"><g class=\"guitars__lines\"><line x1=\"0\" x2=\"1584\" y1=\"0\" y2=\"0\"/><line x1=\"0\" x2=\"1584\" y1=\"40\" y2=\"40\"/><line x1=\"0\" x2=\"1584\" y1=\"80\" y2=\"80\"/><line x1=\"0\" x2=\"1584\" y1=\"120\" y2=\"120\"/><line x1=\"0\" x2=\"1584\" y1=\"160\" y2=\"160\"/></g><path class=\"guitars__clef\" transform=\"translate(12.81,120.00) scale(0.14400,-0.16000)\" d=\"M314 801Q300 854 291.0 906.0Q282 958 282 1012Q282 1059 288.5 1100.5Q295 1142 307 1177Q320 1217 341.0 1252.5Q362 1288 385.5 1311.0Q409 1334 427 1334Q451 1334 493 1249Q514 1206 524.0 1156.0Q534 1106 534 1049Q534 978 515.0 907.5Q496 837 459.5 775.0Q423 713 372 666L407 498Q422 500 432.0 501.0Q442 502 447 502Q508 502 556.0 467.5Q604 433 632.5 377.0Q661 321 661 254Q661 177 621.5 115.5Q582 54 503 25Q508 8 532 -117Q538 -147 541.0 -164.5Q544 -182 545.0 -195.0Q546 -208 546 -225Q546 -275 521.5 -314.5Q497 -354 455.5 -376.0Q414 -398 363 -398Q311 -398 271.0 -378.5Q231 -359 208.0 -324.5Q185 -290 185 -245Q185 -197 211.5 -165.0Q238 -133 287 -133Q329 -133 355.5 -163.5Q382 -194 382 -236Q382 -272 357.0 -299.0Q332 -326 292 -326H282Q308 -365 364 -365Q433 -365 472.0 -320.0Q511 -275 511 -205Q511 -188 507.0 -159.5Q503 -131 493.0 -91.0Q483 -51 477.5 -25.0Q472 1 470 12Q436 2 390 2Q304 2 222 52Q142 102 96.0 184.0Q50 266 50 361Q50 451 91.0 530.0Q132 609 192.5 675.0Q253 741 314 801ZM341 826Q364 838 390.0 870.5Q416 903 440.0 945.0Q464 987 479.0 1029.5Q494 1072 494 1106Q494 1142 483.0 1163.0Q472 1184 445 1184Q421 1184 398.5 1162.0Q376 1140 358.5 1103.5Q341 1067 331.0 1022.0Q321 977 321 930Q321 898 327.5 872.0Q334 846 341 826ZM495 55Q593 97 593 227Q593 270 571.0 305.5Q549 341 512.0 362.0Q475 383 429 383ZM398 379Q371 373 347.0 353.5Q323 334 308.5 306.5Q294 279 294 248Q294 223 307.0 196.5Q320 170 339 154Q352 142 365 136Q380 129 380 123Q380 120 370 117Q332 126 301.5 151.0Q271 176 253.5 211.5Q236 247 236 287Q236 330 253.5 370.0Q271 410 302.5 442.0Q334 474 374 490L345 641Q229 547 174.5 456.5Q120 366 120 277Q120 212 154.0 156.0Q188 100 247.0 65.5Q306 31 380 31Q400 31 420.5 35.0Q441 39 464 45Z\"/></svg>\n      </div>\n      <div class=\"guitars__panel\">\n        <div class=\"guitars__content\" data-reveal>\n          <p class=\"eyebrow\">{{f:t1}}</p>\n          <h2 class=\"title title--md\" id=\"guitars-title\">{{f:t2}}</h2>\n          <p class=\"guitars__text\">{{f:t3}}</p>\n\n          <a class=\"link-arrow\" href=\"{{u:guitars}}\">{{f:t4}} <span class=\"link-arrow__icon\" aria-hidden=\"true\">→</span></a>\n        </div>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Μια άλλη μουσική φωνή",
+     "type": "text",
+     "el": "Μια άλλη μουσική φωνή",
+     "en": "Another musical voice"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος · Κλασικές κιθάρες",
+     "type": "text",
+     "el": "Κλασικές *κιθάρες*",
+     "en": "Classical *guitars*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Δίπλα στα πιάνα, μια μικρή επιλογή κλασι…",
+     "type": "textarea",
+     "el": "Δίπλα στα πιάνα, μια μικρή επιλογή κλασικών κιθάρων Juan Hernandez και Azahar.",
+     "en": "Alongside the pianos, a small selection of Juan Hernandez and Azahar classical guitars."
+    },
+    {
+     "k": "t4",
+     "label": "Σύνδεσμος · Δείτε τις κιθάρες",
+     "type": "text",
+     "el": "Δείτε τις κιθάρες",
+     "en": "See the guitars"
+    }
+   ],
+   "fixed": []
+  },
+  {
+   "id": "home-7",
+   "title": "Αρχική · 07 Επισκεφθείτε την έκθεση",
+   "template": "<section class=\"visit section\" id=\"ekthesi\" aria-labelledby=\"ekthesi-title\">\n      <div class=\"wrap visit__grid\">\n        <div class=\"visit__text\" data-reveal>\n          <p class=\"eyebrow\">{{f:t1}}</p>\n          <h2 class=\"title title--stack\" id=\"ekthesi-title\">{{f:t2}}</h2>\n          <p class=\"visit__lead\">{{f:t3}}</p>\n\n\n          <address class=\"contact\">\n            <dl class=\"contact__list\">\n\n              <div class=\"contact__item\"><dt>{{f:t4}}</dt><dd>{{f:t5}}</dd></div>\n              <div class=\"contact__item\"><dt>{{f:t6}}</dt><dd><a href=\"tel:+302103808836\">{{f:t7}}</a></dd></div>\n              <div class=\"contact__item\"><dt>{{f:t8}}</dt><dd><a href=\"mailto:knikotian@gmail.com\">{{f:t9}}</a><br><a href=\"mailto:info@nikotian.gr\">{{f:t10}}</a></dd></div>\n              <div class=\"contact__item\"><dt>{{f:t11}}</dt><dd><a href=\"tel:+306972034883\">{{f:t12}}</a></dd></div>\n            </dl>\n          </address>\n\n          <div class=\"actions\">\n            <a class=\"btn btn--primary\" href=\"https://www.google.com/maps/dir/?api=1&amp;destination=%CE%A3%CF%8C%CE%BB%CF%89%CE%BD%CE%BF%CF%82%20105%2C%20106%2078%20%CE%91%CE%B8%CE%AE%CE%BD%CE%B1\" target=\"_blank\" rel=\"noopener noreferrer\">{{f:t13}}<span class=\"visually-hidden\"> {{x:0}}</span></a>\n            <a class=\"btn btn--outline\" href=\"{{u:contact}}\">{{f:t14}}</a>\n          </div>\n        </div>\n\n        <div class=\"visit__media\">\n          <figure class=\"visit__room frame\" data-reveal style=\"--d: 120ms\">\n            {{img:i1}}\n          </figure>\n          <figure class=\"visit__facade frame\" data-reveal style=\"--d: 240ms\">\n            {{img:i2}}\n          </figure>\n        </div>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Η έκθεση",
+     "type": "text",
+     "el": "Η έκθεση",
+     "en": "The showroom"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος · Η μουσική από κοντά.",
+     "type": "text",
+     "el": "Η μουσική *από κοντά.*",
+     "en": "Music, *up close.*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Η επιλογή ενός πιάνου είναι μια εμπειρία…",
+     "type": "textarea",
+     "el": "Η επιλογή ενός πιάνου είναι μια εμπειρία που αξίζει να ζήσει κανείς από κοντά. Στην έκθεση της Νικοτιάν, κάθε όργανο μπορεί να ακουστεί, να δοκιμαστεί και να ανακαλυφθεί με τον δικό του ρυθμό.",
+     "en": "Choosing a piano is an experience worth having in person. At the Nikotian showroom, every instrument can be heard, tried and discovered at your own pace."
+    },
+    {
+     "k": "t4",
+     "label": "Ετικέτα · Διεύθυνση",
+     "type": "text",
+     "el": "Διεύθυνση",
+     "en": "Address"
+    },
+    {
+     "k": "t5",
+     "label": "Στοιχείο · Σόλωνος 105, 106 78 Αθήνα",
+     "type": "textarea",
+     "el": "Σόλωνος 105,\n106 78 Αθήνα",
+     "en": "105 Solonos Street,\n106 78 Athens"
+    },
+    {
+     "k": "t6",
+     "label": "Ετικέτα · Σταθερό τηλέφωνο",
+     "type": "text",
+     "el": "Σταθερό τηλέφωνο",
+     "en": "Landline"
+    },
+    {
+     "k": "t7",
+     "label": "Σύνδεσμος · 210 380 8836",
+     "type": "text",
+     "shared": true,
+     "value": "210 380 8836"
+    },
+    {
+     "k": "t8",
+     "label": "Ετικέτα · Email",
+     "type": "text",
+     "shared": true,
+     "value": "Email"
+    },
+    {
+     "k": "t9",
+     "label": "Σύνδεσμος · knikotian@gmail.com",
+     "type": "text",
+     "shared": true,
+     "value": "knikotian@gmail.com"
+    },
+    {
+     "k": "t10",
+     "label": "Σύνδεσμος · info@nikotian.gr",
+     "type": "text",
+     "shared": true,
+     "value": "info@nikotian.gr"
+    },
+    {
+     "k": "t11",
+     "label": "Ετικέτα · Κινητό τηλέφωνο",
+     "type": "text",
+     "el": "Κινητό τηλέφωνο",
+     "en": "Mobile"
+    },
+    {
+     "k": "t12",
+     "label": "Σύνδεσμος · 697 203 4883",
+     "type": "text",
+     "shared": true,
+     "value": "697 203 4883"
+    },
+    {
+     "k": "t13",
+     "label": "Κουμπί · Οδηγίες στον χάρτη",
+     "type": "text",
+     "el": "Οδηγίες στον χάρτη",
+     "en": "Directions on the map"
+    },
+    {
+     "k": "t14",
+     "label": "Κουμπί · Επικοινωνήστε μαζί μας",
+     "type": "text",
+     "el": "Επικοινωνήστε μαζί μας",
+     "en": "Contact us"
+    },
+    {
+     "k": "i1",
+     "type": "image",
+     "label": "Φωτογραφία · visit-showroom.jpg",
+     "src": "photos/visit-showroom.jpg",
+     "alt_el": "Η έκθεση της Νικοτιάν: πιάνα, κιθάρες στη βιτρίνα και ο δρόμος έξω",
+     "alt_en": "The Nikotian showroom: pianos, guitars in the window and the street outside",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/visit-showroom-480.webp 480w, {{A}}photos/visit-showroom-800.webp 800w, {{A}}photos/visit-showroom-960.webp 960w\" sizes=\"(max-width: 47.9375rem) 97vw, (max-width: 67.5rem) 68vw, 605px\"><img src=\"{{A}}photos/visit-showroom.jpg\" alt=\"{{alt}}\" width=\"960\" height=\"640\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/visit-showroom.jpg\" alt=\"{{alt}}\" width=\"960\" height=\"640\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 97vw, (max-width: 67.5rem) 68vw, 605px",
+     "width": 960,
+     "height": 640
+    },
+    {
+     "k": "i2",
+     "type": "image",
+     "label": "Φωτογραφία · visit-facade.jpg",
+     "src": "photos/visit-facade.jpg",
+     "alt_el": "Η γυάλινη πρόσοψη του κτιρίου της Νικοτιάν στην οδό Σόλωνος",
+     "alt_en": "The glass façade of the Nikotian building on Solonos Street",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/visit-facade-480.webp 480w, {{A}}photos/visit-facade-720.webp 720w\" sizes=\"(max-width: 47.9375rem) 43vw, (max-width: 67.5rem) 30vw, 191px\"><img src=\"{{A}}photos/visit-facade.jpg\" alt=\"{{alt}}\" width=\"720\" height=\"1080\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/visit-facade.jpg\" alt=\"{{alt}}\" width=\"720\" height=\"1080\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 43vw, (max-width: 67.5rem) 30vw, 191px",
+     "width": 720,
+     "height": 1080
+    }
+   ],
+   "fixed": [
+    [
+     "(ανοίγει σε νέα καρτέλα)",
+     "(opens in a new tab)"
+    ]
+   ]
+  }
+ ],
+ "preload": {
+  "html": "<link rel=\"preload\" as=\"image\" type=\"image/webp\" imagesrcset=\"{{A}}photos/hero-piano-480.webp 480w, {{A}}photos/hero-piano-800.webp 800w, {{A}}photos/hero-piano-1200.webp 1200w\" imagesizes=\"(max-width: 47.9375rem) 145vw, (max-width: 67.5rem) 182vw, 1636px\" fetchpriority=\"high\">",
+  "section": "home-1",
+  "field": "i1"
+ }
+}

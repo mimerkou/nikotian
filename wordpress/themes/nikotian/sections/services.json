@@ -1,0 +1,348 @@
+{
+ "page": "services",
+ "sections": [
+  {
+   "id": "services-1",
+   "title": "Υπηρεσίες · 01 Εισαγωγή",
+   "template": "<section class=\"s-hero\" id=\"top\" aria-labelledby=\"s-hero-title\">\n      <div class=\"wrap\">\n        <nav class=\"crumbs t-meta\" aria-label=\"{{x:0}}\">\n          <ol>\n            <li><a href=\"{{u:}}\">{{x:1}}</a></li>\n            <li><span aria-current=\"page\">{{x:2}}</span></li>\n          </ol>\n        </nav>\n\n        <div class=\"s-hero__grid\">\n          <div class=\"s-hero__text\">\n            <p class=\"eyebrow\">{{f:t1}}</p>\n            <h1 class=\"title title--stack\" id=\"s-hero-title\">{{f:t2}}</h1>\n            <p class=\"t-body s-hero__lead\">{{f:t3}}</p>\n          </div>\n\n          <figure class=\"s-hero__media\">\n            {{img:i1}}\n          </figure>\n        </div>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Οι υπηρεσίες μας",
+     "type": "text",
+     "el": "Οι υπηρεσίες μας",
+     "en": "Our services"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος σελίδας · Η φροντίδα πίσω από κάθε ήχο.",
+     "type": "text",
+     "el": "Η φροντίδα πίσω από *κάθε ήχο.*",
+     "en": "The care behind *every sound.*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Η γνώση και η εμπειρία που συνοδεύουν κά…",
+     "type": "textarea",
+     "el": "Η γνώση και η εμπειρία που συνοδεύουν κάθε πιάνο, από το πρώτο χόρδισμα μέχρι την εξειδικευμένη τεχνική φροντίδα.",
+     "en": "The knowledge and experience that accompany every piano, from the first tuning to specialised technical care."
+    },
+    {
+     "k": "i1",
+     "type": "image",
+     "label": "Φωτογραφία · services-hero.jpg",
+     "src": "photos/services/services-hero.jpg",
+     "alt_el": "Το εσωτερικό ενός πιάνου με ουρά σε θερμό φως: χορδές, γέφυρα και ηχείο",
+     "alt_en": "The inside of a grand piano in warm light: strings, bridge and soundboard",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/services/services-hero-480.webp 480w, {{A}}photos/services/services-hero-800.webp 800w, {{A}}photos/services/services-hero-1200.webp 1200w, {{A}}photos/services/services-hero-1600.webp 1600w, {{A}}photos/services/services-hero-1700.webp 1700w\" sizes=\"(max-width: 47.9375rem) 160vw, (max-width: 67.5rem) 111vw, 1224px\"><img src=\"{{A}}photos/services/services-hero.jpg\" alt=\"{{alt}}\" width=\"1700\" height=\"800\" fetchpriority=\"high\"></picture>",
+     "img": "<img src=\"{{A}}photos/services/services-hero.jpg\" alt=\"{{alt}}\" width=\"1700\" height=\"800\" fetchpriority=\"high\">",
+     "sizes": "(max-width: 47.9375rem) 160vw, (max-width: 67.5rem) 111vw, 1224px",
+     "width": 1700,
+     "height": 800
+    }
+   ],
+   "fixed": [
+    [
+     "Διαδρομή πλοήγησης",
+     "Breadcrumb"
+    ],
+    [
+     "Αρχική",
+     "Home"
+    ],
+    [
+     "Υπηρεσίες",
+     "Services"
+    ]
+   ]
+  },
+  {
+   "id": "services-2",
+   "title": "Υπηρεσίες · 02 Οι υπηρεσίες",
+   "template": "<section class=\"svc section\" id=\"ypiresies\" aria-labelledby=\"svc-title\">\n      <div class=\"wrap\">\n        <header class=\"svc__head\" data-reveal>\n          <p class=\"eyebrow\">{{f:t1}}</p>\n          <h2 class=\"title title--stack\" id=\"svc-title\">{{f:t2}}</h2>\n        </header>\n\n        <div class=\"svc__group svc__group--columns\" aria-labelledby=\"svc-g1\">\n          <p class=\"t-meta t-label-rule svc__label\" data-reveal><span id=\"svc-g1\">{{f:t3}}</span><span aria-hidden=\"true\">01 — 03</span></p>\n          <ol class=\"svc__list\">\n            <li class=\"svc-item\" id=\"xordisma\" data-reveal>\n              <figure class=\"frame svc-item__media\">\n                {{img:i1}}\n              </figure>\n              <div class=\"svc-item__text\">\n                <p class=\"t-index svc-item__num\" aria-hidden=\"true\">01</p>\n                <h3 class=\"t-subtitle\">{{f:t4}}</h3>\n                <p class=\"t-body svc-item__body\">{{f:t5}}</p>\n              </div>\n            </li>\n            <li class=\"svc-item\" id=\"syntirisi\" data-reveal style=\"--d: 120ms\">\n              <figure class=\"frame svc-item__media\">\n                {{img:i2}}\n              </figure>\n              <div class=\"svc-item__text\">\n                <p class=\"t-index svc-item__num\" aria-hidden=\"true\">02</p>\n                <h3 class=\"t-subtitle\">{{f:t6}}</h3>\n                <p class=\"t-body svc-item__body\">{{f:t7}}</p>\n              </div>\n            </li>\n            <li class=\"svc-item\" id=\"episkeves\" data-reveal style=\"--d: 240ms\">\n              <figure class=\"frame svc-item__media\">\n                {{img:i3}}\n              </figure>\n              <div class=\"svc-item__text\">\n                <p class=\"t-index svc-item__num\" aria-hidden=\"true\">03</p>\n                <h3 class=\"t-subtitle\">{{f:t8}}</h3>\n                <p class=\"t-body svc-item__body\">{{f:t9}}</p>\n              </div>\n            </li>\n          </ol>\n        </div>\n\n        <div class=\"svc__group svc__group--rows\" aria-labelledby=\"svc-g2\">\n          <p class=\"t-meta t-label-rule svc__label\" data-reveal><span id=\"svc-g2\">{{f:t10}}</span><span aria-hidden=\"true\">04 — 06</span></p>\n          <ol class=\"svc__list\" start=\"4\">\n            <li class=\"svc-item\" id=\"enoikiasi\" data-reveal>\n              <div class=\"svc-item__text\">\n                <p class=\"t-index svc-item__num\" aria-hidden=\"true\">04</p>\n                <h3 class=\"t-subtitle\">{{f:t11}}</h3>\n              </div>\n              <p class=\"t-body svc-item__body\">{{f:t12}}</p>\n              <figure class=\"frame svc-item__media\">\n                {{img:i4}}\n              </figure>\n            </li>\n            <li class=\"svc-item\" id=\"metafora\" data-reveal>\n              <div class=\"svc-item__text\">\n                <p class=\"t-index svc-item__num\" aria-hidden=\"true\">05</p>\n                <h3 class=\"t-subtitle\">{{f:t13}}</h3>\n              </div>\n              <p class=\"t-body svc-item__body\">{{f:t14}}</p>\n              <figure class=\"frame svc-item__media\">\n                {{img:i5}}\n              </figure>\n            </li>\n            <li class=\"svc-item\" id=\"ektimisi\" data-reveal>\n              <div class=\"svc-item__text\">\n                <p class=\"t-index svc-item__num\" aria-hidden=\"true\">06</p>\n                <h3 class=\"t-subtitle\">{{f:t15}}</h3>\n              </div>\n              <p class=\"t-body svc-item__body\">{{f:t16}}</p>\n              <figure class=\"frame svc-item__media\">\n                {{img:i6}}\n              </figure>\n            </li>\n          </ol>\n        </div>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Εξειδικευμένη φροντίδα",
+     "type": "text",
+     "el": "Εξειδικευμένη φροντίδα",
+     "en": "Specialised care"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος · Κάθε πιάνο αξίζει την κατάλληλη φροντίδα.",
+     "type": "text",
+     "el": "Κάθε πιάνο αξίζει την *κατάλληλη φροντίδα.*",
+     "en": "Every piano deserves *the right care.*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Τεχνική φροντίδα",
+     "type": "text",
+     "el": "Τεχνική φροντίδα",
+     "en": "Technical care"
+    },
+    {
+     "k": "i1",
+     "type": "image",
+     "label": "Φωτογραφία · services-01-xordisma.jpg",
+     "src": "photos/services/services-01-xordisma.jpg",
+     "alt_el": "Χέρι με κλειδί χορδίσματος πάνω στα κλειδιά τάσης ενός όρθιου πιάνου, πάνω από τα σφυράκια",
+     "alt_en": "A hand with a tuning hammer on the tuning pins of an upright piano, above the hammers",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/services/services-01-xordisma-480.webp 480w, {{A}}photos/services/services-01-xordisma-538.webp 538w\" sizes=\"(max-width: 47.9375rem) 89vw, (max-width: 67.5rem) 37vw, 468px\"><img src=\"{{A}}photos/services/services-01-xordisma.jpg\" alt=\"{{alt}}\" width=\"538\" height=\"538\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/services/services-01-xordisma.jpg\" alt=\"{{alt}}\" width=\"538\" height=\"538\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 89vw, (max-width: 67.5rem) 37vw, 468px",
+     "width": 538,
+     "height": 538
+    },
+    {
+     "k": "t4",
+     "label": "Υπότιτλος · Χόρδισμα πιάνου",
+     "type": "text",
+     "el": "Χόρδισμα πιάνου",
+     "en": "Piano tuning"
+    },
+    {
+     "k": "t5",
+     "label": "Κείμενο · Το σωστό χόρδισμα αποτελεί τη βάση για τ…",
+     "type": "textarea",
+     "el": "Το σωστό χόρδισμα αποτελεί τη βάση για την ποιότητα και την ισορροπία του ήχου. Με γνώση της κατασκευής και των ιδιαίτερων χαρακτηριστικών κάθε οργάνου, η φροντίδα του πιάνου γίνεται με προσοχή στη λεπτομέρεια.",
+     "en": "Proper tuning is the foundation of the quality and balance of the sound. With knowledge of the construction and particular characteristics of each instrument, the piano is cared for with attention to detail."
+    },
+    {
+     "k": "i2",
+     "type": "image",
+     "label": "Φωτογραφία · services-02-syntirisi.jpg",
+     "src": "photos/services/services-02-syntirisi.jpg",
+     "alt_el": "Τεχνικός ρυθμίζει τον μηχανισμό ενός πιάνου, βγαλμένο από το όργανο πάνω στον πάγκο εργασίας",
+     "alt_en": "A technician regulating a piano action, taken out of the instrument, on the workbench",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/services/services-02-syntirisi-480.webp 480w, {{A}}photos/services/services-02-syntirisi-800.webp 800w, {{A}}photos/services/services-02-syntirisi-1200.webp 1200w, {{A}}photos/services/services-02-syntirisi-1400.webp 1400w\" sizes=\"(max-width: 47.9375rem) 89vw, (max-width: 67.5rem) 37vw, 456px\"><img src=\"{{A}}photos/services/services-02-syntirisi.jpg\" alt=\"{{alt}}\" width=\"1400\" height=\"1438\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/services/services-02-syntirisi.jpg\" alt=\"{{alt}}\" width=\"1400\" height=\"1438\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 89vw, (max-width: 67.5rem) 37vw, 456px",
+     "width": 1400,
+     "height": 1438
+    },
+    {
+     "k": "t6",
+     "label": "Υπότιτλος · Συντήρηση & ρύθμιση",
+     "type": "text",
+     "el": "Συντήρηση & ρύθμιση",
+     "en": "Maintenance & regulation"
+    },
+    {
+     "k": "t7",
+     "label": "Κείμενο · Η συστηματική συντήρηση και η προσεγμένη…",
+     "type": "textarea",
+     "el": "Η συστηματική συντήρηση και η προσεγμένη ρύθμιση του μηχανισμού συμβάλλουν στη σωστή λειτουργία και την απόκριση του πιάνου. Κάθε παρέμβαση προσαρμόζεται στις ανάγκες και την κατάσταση του οργάνου.",
+     "en": "Systematic maintenance and careful regulation of the action contribute to the proper functioning and responsiveness of the piano. Every intervention is adapted to the needs and condition of the instrument."
+    },
+    {
+     "k": "i3",
+     "type": "image",
+     "label": "Φωτογραφία · services-03-episkeves.jpg",
+     "src": "photos/services/services-03-episkeves.jpg",
+     "alt_el": "Χέρια τεχνικού δουλεύουν με εργαλείο ανάμεσα στα σφυράκια του μηχανισμού ενός πιάνου",
+     "alt_en": "A technician’s hands working with a tool between the hammers of a piano action",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/services/services-03-episkeves-480.webp 480w, {{A}}photos/services/services-03-episkeves-800.webp 800w, {{A}}photos/services/services-03-episkeves-1200.webp 1200w\" sizes=\"(max-width: 47.9375rem) 89vw, (max-width: 67.5rem) 37vw, 374px\"><img src=\"{{A}}photos/services/services-03-episkeves.jpg\" alt=\"{{alt}}\" width=\"1200\" height=\"1800\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/services/services-03-episkeves.jpg\" alt=\"{{alt}}\" width=\"1200\" height=\"1800\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 89vw, (max-width: 67.5rem) 37vw, 374px",
+     "width": 1200,
+     "height": 1800
+    },
+    {
+     "k": "t8",
+     "label": "Υπότιτλος · Επισκευές πιάνων",
+     "type": "text",
+     "el": "Επισκευές πιάνων",
+     "en": "Piano repairs"
+    },
+    {
+     "k": "t9",
+     "label": "Κείμενο · Από μικρές δυσλειτουργίες έως πιο απαιτη…",
+     "type": "textarea",
+     "el": "Από μικρές δυσλειτουργίες έως πιο απαιτητικές τεχνικές εργασίες, η επισκευή ενός πιάνου απαιτεί εμπειρία και κατανόηση του μηχανισμού του. Στόχος είναι η αξιόπιστη λειτουργία και η διατήρηση των ιδιαίτερων χαρακτηριστικών του.",
+     "en": "From minor faults to more demanding technical work, repairing a piano requires experience and an understanding of its mechanism. The aim is reliable operation and the preservation of its particular character."
+    },
+    {
+     "k": "t10",
+     "label": "Κείμενο · Ενοικίαση, μεταφορά & εκτίμηση",
+     "type": "text",
+     "el": "Ενοικίαση, μεταφορά & εκτίμηση",
+     "en": "Rental, transport & appraisal"
+    },
+    {
+     "k": "t11",
+     "label": "Υπότιτλος · Ενοικίαση πιάνου",
+     "type": "text",
+     "el": "Ενοικίαση πιάνου",
+     "en": "Piano rental"
+    },
+    {
+     "k": "t12",
+     "label": "Στοιχείο λίστας · Η ενοικίαση προσφέρει μια ευέλικτη επιλο…",
+     "type": "textarea",
+     "el": "Η ενοικίαση προσφέρει μια ευέλικτη επιλογή για διαφορετικές μουσικές ανάγκες. Ο Οίκος Νικοτιάν παρέχει ενημέρωση και καθοδήγηση για την επιλογή κατάλληλου οργάνου, ανάλογα με τη χρήση και τη διαθεσιμότητα.",
+     "en": "Renting offers a flexible option for different musical needs. The Nikotian House provides information and guidance on choosing a suitable instrument, depending on its use and availability."
+    },
+    {
+     "k": "i4",
+     "type": "image",
+     "label": "Φωτογραφία · services-04-enoikiasi.jpg",
+     "src": "photos/services/services-04-enoikiasi.jpg",
+     "alt_el": "Πιάνο με ουρά στη μέση άδειας σκηνής αίθουσας συναυλιών, κάτω από τους προβολείς",
+     "alt_en": "A grand piano in the middle of an empty concert-hall stage, under the spotlights",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/services/services-04-enoikiasi-480.webp 480w, {{A}}photos/services/services-04-enoikiasi-800.webp 800w, {{A}}photos/services/services-04-enoikiasi-880.webp 880w\" sizes=\"(max-width: 47.9375rem) 98vw, (max-width: 67.5rem) 41vw, 412px\"><img src=\"{{A}}photos/services/services-04-enoikiasi.jpg\" alt=\"{{alt}}\" width=\"880\" height=\"600\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/services/services-04-enoikiasi.jpg\" alt=\"{{alt}}\" width=\"880\" height=\"600\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 98vw, (max-width: 67.5rem) 41vw, 412px",
+     "width": 880,
+     "height": 600
+    },
+    {
+     "k": "t13",
+     "label": "Υπότιτλος · Μεταφορά πιάνου",
+     "type": "text",
+     "el": "Μεταφορά πιάνου",
+     "en": "Piano transport"
+    },
+    {
+     "k": "t14",
+     "label": "Στοιχείο λίστας · Η μεταφορά ενός πιάνου απαιτεί ιδιαίτερη…",
+     "type": "textarea",
+     "el": "Η μεταφορά ενός πιάνου απαιτεί ιδιαίτερη προσοχή λόγω της κατασκευής, του βάρους και της ευαισθησίας του. Η κατάλληλη οργάνωση και ο προσεκτικός χειρισμός είναι απαραίτητα στοιχεία για την ασφαλή μετακίνησή του.",
+     "en": "Moving a piano calls for particular care because of its construction, its weight and its sensitivity. Proper organisation and careful handling are essential for moving it safely."
+    },
+    {
+     "k": "i5",
+     "type": "image",
+     "label": "Φωτογραφία · services-05-metafora.jpg",
+     "src": "photos/services/services-05-metafora.jpg",
+     "alt_el": "Πιάνο με ουρά τυλιγμένο σε προστατευτικό κάλυμμα, πάνω σε τροχήλατη βάση μεταφοράς, σε σαλόνι",
+     "alt_en": "A grand piano wrapped in a protective cover, on a wheeled transport board, in a living room",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/services/services-05-metafora-480.webp 480w, {{A}}photos/services/services-05-metafora-730.webp 730w\" sizes=\"(max-width: 47.9375rem) 90vw, (max-width: 67.5rem) 37vw, 377px\"><img src=\"{{A}}photos/services/services-05-metafora.jpg\" alt=\"{{alt}}\" width=\"730\" height=\"544\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/services/services-05-metafora.jpg\" alt=\"{{alt}}\" width=\"730\" height=\"544\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 90vw, (max-width: 67.5rem) 37vw, 377px",
+     "width": 730,
+     "height": 544
+    },
+    {
+     "k": "t15",
+     "label": "Υπότιτλος · Εκτίμηση πιάνου",
+     "type": "text",
+     "el": "Εκτίμηση πιάνου",
+     "en": "Piano appraisal"
+    },
+    {
+     "k": "t16",
+     "label": "Στοιχείο λίστας · Η εκτίμηση ενός πιάνου βασίζεται στην κα…",
+     "type": "textarea",
+     "el": "Η εκτίμηση ενός πιάνου βασίζεται στην κατασκευή, την κατάσταση, την ηλικία και τα τεχνικά χαρακτηριστικά του. Η εξειδικευμένη αξιολόγηση βοηθά στη διαμόρφωση μιας πιο ολοκληρωμένης εικόνας για το όργανο.",
+     "en": "Appraising a piano is based on its construction, condition, age and technical characteristics. A specialised assessment helps form a more complete picture of the instrument."
+    },
+    {
+     "k": "i6",
+     "type": "image",
+     "label": "Φωτογραφία · services-06-ektimisi.jpg",
+     "src": "photos/services/services-06-ektimisi.jpg",
+     "alt_el": "Κοντινό στη χυτοσιδηρή πλάκα ενός πιάνου με ουρά: το γράμμα του μοντέλου και ο αριθμός σειράς ανάμεσα στις χορδές",
+     "alt_en": "Close-up of the cast-iron plate of a grand piano: the model letter and serial number between the strings",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/services/services-06-ektimisi-480.webp 480w, {{A}}photos/services/services-06-ektimisi-664.webp 664w\" sizes=\"(max-width: 47.9375rem) 102vw, (max-width: 67.5rem) 42vw, 425px\"><img src=\"{{A}}photos/services/services-06-ektimisi.jpg\" alt=\"{{alt}}\" width=\"664\" height=\"439\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/services/services-06-ektimisi.jpg\" alt=\"{{alt}}\" width=\"664\" height=\"439\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 102vw, (max-width: 67.5rem) 42vw, 425px",
+     "width": 664,
+     "height": 439
+    }
+   ],
+   "fixed": []
+  },
+  {
+   "id": "services-3",
+   "title": "Υπηρεσίες · 03 Η τεχνογνωσία στην πράξη",
+   "template": "<section class=\"craft surface-dark\" id=\"texni\" aria-labelledby=\"craft-title\">\n      <div class=\"wrap craft__grid\">\n        <figure class=\"frame craft__media\" data-reveal>\n          {{img:i1}}\n        </figure>\n        <div class=\"craft__head\" data-reveal>\n          <p class=\"eyebrow eyebrow--light\">{{f:t1}}</p>\n          <h2 class=\"title title--stack title--light\" id=\"craft-title\">{{f:t2}}</h2>\n        </div>\n        <p class=\"t-body craft__body\" data-reveal style=\"--d: 120ms\">{{f:t3}}</p>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "i1",
+     "type": "image",
+     "label": "Φωτογραφία · services-07-technognosia.jpg",
+     "src": "photos/services/services-07-technognosia.jpg",
+     "alt_el": "Χέρια τεχνικού με κλειδί χορδίσματος πάνω στα κλειδιά τάσης ενός πιάνου με ουρά",
+     "alt_en": "A technician’s hands with a tuning hammer on the tuning pins of a grand piano",
+     "markup": "<picture><source type=\"image/webp\" srcset=\"{{A}}photos/services/services-07-technognosia-480.webp 480w, {{A}}photos/services/services-07-technognosia-800.webp 800w, {{A}}photos/services/services-07-technognosia-932.webp 932w\" sizes=\"(max-width: 47.9375rem) 100vw, (max-width: 67.5rem) 92vw, 795px\"><img src=\"{{A}}photos/services/services-07-technognosia.jpg\" alt=\"{{alt}}\" width=\"932\" height=\"940\" loading=\"lazy\"></picture>",
+     "img": "<img src=\"{{A}}photos/services/services-07-technognosia.jpg\" alt=\"{{alt}}\" width=\"932\" height=\"940\" loading=\"lazy\">",
+     "sizes": "(max-width: 47.9375rem) 100vw, (max-width: 67.5rem) 92vw, 795px",
+     "width": 932,
+     "height": 940
+    },
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Η τέχνη της λεπτομέρειας",
+     "type": "text",
+     "el": "Η τέχνη της λεπτομέρειας",
+     "en": "The art of detail"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος · Κάθε λεπτομέρεια έχει σημασία.",
+     "type": "text",
+     "el": "Κάθε λεπτομέρεια *έχει σημασία.*",
+     "en": "Every detail *matters.*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Πίσω από τον ήχο ενός πιάνου βρίσκεται έ…",
+     "type": "textarea",
+     "el": "Πίσω από τον ήχο ενός πιάνου βρίσκεται ένας πολύπλοκος μηχανισμός, όπου κάθε λεπτομέρεια επηρεάζει το τελικό αποτέλεσμα. Η τεχνική γνώση και η προσεκτική εργασία αποτελούν αναπόσπαστο μέρος της φιλοσοφίας του Οίκου Νικοτιάν.",
+     "en": "Behind the sound of a piano lies a complex mechanism in which every detail affects the final result. Technical knowledge and careful work are an integral part of the Nikotian House’s philosophy."
+    }
+   ],
+   "fixed": []
+  },
+  {
+   "id": "services-4",
+   "title": "Υπηρεσίες · 04 Επικοινωνία",
+   "template": "<section class=\"s-contact section\" id=\"epikoinonia\" aria-labelledby=\"s-contact-title\">\n      <div class=\"wrap s-contact__grid\">\n        <div class=\"s-contact__head\" data-reveal>\n          <p class=\"eyebrow\">{{f:t1}}</p>\n          <h2 class=\"title title--stack\" id=\"s-contact-title\">{{f:t2}}</h2>\n        </div>\n        <div class=\"s-contact__text\" data-reveal style=\"--d: 120ms\">\n          <p class=\"t-body\">{{f:t3}}</p>\n          <div class=\"actions s-contact__actions\">\n            <a class=\"btn btn--primary\" href=\"{{u:contact}}\">{{f:t4}}</a>\n            <a class=\"link-arrow\" href=\"tel:+302103808836\">{{f:t5}} <span class=\"link-arrow__icon\" aria-hidden=\"true\">→</span></a>\n          </div>\n        </div>\n      </div>\n    </section>",
+   "fields": [
+    {
+     "k": "t1",
+     "label": "Μικρή επικεφαλίδα · Επικοινωνία",
+     "type": "text",
+     "el": "Επικοινωνία",
+     "en": "Contact"
+    },
+    {
+     "k": "t2",
+     "label": "Τίτλος · Μιλήστε μας για το πιάνο σας.",
+     "type": "text",
+     "el": "Μιλήστε μας *για το πιάνο σας.*",
+     "en": "Talk to us *about your piano.*"
+    },
+    {
+     "k": "t3",
+     "label": "Κείμενο · Για πληροφορίες σχετικά με τις υπηρεσίες…",
+     "type": "textarea",
+     "el": "Για πληροφορίες σχετικά με τις υπηρεσίες του Οίκου, η ομάδα της Νικοτιάν είναι στη διάθεσή σας.",
+     "en": "For information about the House’s services, the Nikotian team is at your disposal."
+    },
+    {
+     "k": "t4",
+     "label": "Κουμπί · Επικοινωνήστε μαζί μας",
+     "type": "text",
+     "el": "Επικοινωνήστε μαζί μας",
+     "en": "Contact us"
+    },
+    {
+     "k": "t5",
+     "label": "Σύνδεσμος · Καλέστε μας στο 210 380 8836",
+     "type": "text",
+     "el": "Καλέστε μας στο 210 380 8836",
+     "en": "Call us on 210 380 8836"
+    }
+   ],
+   "fixed": []
+  }
+ ],
+ "preload": {
+  "html": "<link rel=\"preload\" as=\"image\" type=\"image/webp\" imagesrcset=\"{{A}}photos/services/services-hero-480.webp 480w, {{A}}photos/services/services-hero-800.webp 800w, {{A}}photos/services/services-hero-1200.webp 1200w, {{A}}photos/services/services-hero-1600.webp 1600w, {{A}}photos/services/services-hero-1700.webp 1700w\" imagesizes=\"(max-width: 47.9375rem) 160vw, (max-width: 67.5rem) 111vw, 1224px\" fetchpriority=\"high\">",
+  "section": "services-1",
+  "field": "i1"
+ }
+}
