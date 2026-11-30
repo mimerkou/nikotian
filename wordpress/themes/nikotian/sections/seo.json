@@ -166,7 +166,7 @@
    "og_title": "Πολιτική απορρήτου | Μουσικός Οίκος Νικοτιάν",
    "og_image": "assets/og/og-image.jpg",
    "og_image_alt": "Μουσικός Οίκος Νικοτιάν, από το 1929: «Μια ζωή αφιερωμένη στο πιάνο.» Πιάνο με ουρά με ανοιχτό καπάκι.",
-   "robots": "noindex",
+   "robots": "",
    "theme_color": "#F7F4EE"
   },
   "en": {
@@ -175,7 +175,7 @@
    "og_title": "Privacy policy | Nikotian Music House",
    "og_image": "assets/og/og-image-en.jpg",
    "og_image_alt": "Nikotian Music House, since 1929: “A life devoted to the piano.” A grand piano with its lid open.",
-   "robots": "noindex",
+   "robots": "",
    "theme_color": "#F7F4EE"
   }
  },
