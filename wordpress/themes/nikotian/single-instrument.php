@@ -22,19 +22,6 @@ $nk_key  = $nk_rec['collection'];
 $nk_c    = nk_collections()[ $nk_key ];
 $nk_i    = $nk_en ? 1 : 0;
 
-// Meta description: the main text (as js/product.js setMeta).
-$nk_lead = $nk_rec['lead'] ? $nk_rec['lead'] : $nk_rec['summary'];
-add_action( 'wp_head', static function () use ( $nk_lead ): void {
-	$d = trim( implode( ' ', $nk_lead ) );
-	if ( '' === $d ) {
-		return;
-	}
-	if ( mb_strlen( $d ) > 158 ) {
-		$d = preg_replace( '/\s+\S*$/u', '', mb_substr( $d, 0, 155 ) ) . '…';
-	}
-	printf( '<meta name="description" content="%s">' . "\n", esc_attr( $d ) );
-}, 2 );
-
 /* ---------- View (js/product.js view()) ---------- */
 $nk_collection = nk_collection_records( $nk_key, $nk_lang );
 $nk_brands     = array_unique( array_column( $nk_collection, 'manufacturerSlug' ) );

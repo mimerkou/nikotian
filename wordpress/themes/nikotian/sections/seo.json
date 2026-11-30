@@ -1,0 +1,222 @@
+{
+ "home": {
+  "el": {
+   "title": "Μουσικός Οίκος Νικοτιάν — Πιάνα στην Αθήνα από το 1929",
+   "description": "Μουσικός Οίκος Νικοτιάν, Σόλωνος 105, Αθήνα. Μια οικογενειακή ιστορία σχεδόν ενός αιώνα με το πιάνο στο επίκεντρο: καινούργια και μεταχειρισμένα πιάνα, χόρδισμα, συντήρηση και επισκευές.",
+   "og_title": "Μουσικός Οίκος Νικοτιάν — Πιάνα στην Αθήνα από το 1929",
+   "og_image": "assets/og/og-image.jpg",
+   "og_image_alt": "Μουσικός Οίκος Νικοτιάν, από το 1929: «Μια ζωή αφιερωμένη στο πιάνο.» Πιάνο με ουρά με ανοιχτό καπάκι.",
+   "robots": "",
+   "theme_color": "#182225"
+  },
+  "en": {
+   "title": "Nikotian Music House — Pianos in Athens since 1929",
+   "description": "Nikotian Music House, 105 Solonos Street, Athens. A family story of almost a century with the piano at its heart: new and pre-owned pianos, tuning, maintenance and repairs.",
+   "og_title": "Nikotian Music House — Pianos in Athens since 1929",
+   "og_image": "assets/og/og-image-en.jpg",
+   "og_image_alt": "Nikotian Music House, since 1929: “A life devoted to the piano.” A grand piano with its lid open.",
+   "robots": "",
+   "theme_color": "#182225"
+  }
+ },
+ "about": {
+  "el": {
+   "title": "Ο Οίκος — Η διαδρομή μας από το 1929 | Μουσικός Οίκος Νικοτιάν",
+   "description": "Η ιστορία του μουσικού οίκου Νικοτιάν: από την ίδρυση από τον Κάρλο Νικοτιάν στην οδό Ακαδημίας 63 το 1929, μέχρι τη σημερινή έκθεση στη Σόλωνος 105, στην Αθήνα.",
+   "og_title": "Ο Οίκος — Η διαδρομή μας από το 1929 | Μουσικός Οίκος Νικοτιάν",
+   "og_image": "assets/og/og-image.jpg",
+   "og_image_alt": "Μουσικός Οίκος Νικοτιάν, από το 1929: «Μια ζωή αφιερωμένη στο πιάνο.» Πιάνο με ουρά με ανοιχτό καπάκι.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  },
+  "en": {
+   "title": "The House — Our story since 1929 | Nikotian Music House",
+   "description": "The story of the Nikotian music house: from its founding by Carlo Nikotian at 63 Akadimias Street in 1929 to today's showroom at 105 Solonos Street, Athens.",
+   "og_title": "The House — Our story since 1929 | Nikotian Music House",
+   "og_image": "assets/og/og-image-en.jpg",
+   "og_image_alt": "Nikotian Music House, since 1929: “A life devoted to the piano.” A grand piano with its lid open.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  }
+ },
+ "services": {
+  "el": {
+   "title": "Υπηρεσίες — Χόρδισμα, συντήρηση και επισκευές πιάνων | Μουσικός Οίκος Νικοτιάν",
+   "description": "Οι υπηρεσίες του μουσικού οίκου Νικοτιάν στην Αθήνα: χόρδισμα, συντήρηση και ρύθμιση, επισκευές, ενοικίαση, μεταφορά και εκτίμηση πιάνου.",
+   "og_title": "Υπηρεσίες — Χόρδισμα, συντήρηση και επισκευές πιάνων | Μουσικός Οίκος Νικοτιάν",
+   "og_image": "assets/og/og-image.jpg",
+   "og_image_alt": "Μουσικός Οίκος Νικοτιάν, από το 1929: «Μια ζωή αφιερωμένη στο πιάνο.» Πιάνο με ουρά με ανοιχτό καπάκι.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  },
+  "en": {
+   "title": "Services — Piano tuning, maintenance and repairs | Nikotian Music House",
+   "description": "The services of the Nikotian music house in Athens: piano tuning, maintenance and regulation, repairs, rental, transport and appraisal.",
+   "og_title": "Services — Piano tuning, maintenance and repairs | Nikotian Music House",
+   "og_image": "assets/og/og-image-en.jpg",
+   "og_image_alt": "Nikotian Music House, since 1929: “A life devoted to the piano.” A grand piano with its lid open.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  }
+ },
+ "new-pianos": {
+  "el": {
+   "title": "Καινούργια πιάνα — Blüthner, Grotrian Steinweg, Petrof, Rönisch, Young Chang | Μουσικός Οίκος Νικοτιάν",
+   "description": "Η συλλογή καινούργιων ακουστικών πιάνων του μουσικού οίκου Νικοτιάν στην Αθήνα: όρθια πιάνα και πιάνα με ουρά από τους Blüthner, Grotrian Steinweg, Petrof, Rönisch και Young Chang.",
+   "og_title": "Καινούργια πιάνα — Blüthner, Grotrian Steinweg, Petrof, Rönisch, Young Chang | Μουσικός Οίκος Νικοτιάν",
+   "og_image": "assets/og/og-image.jpg",
+   "og_image_alt": "Μουσικός Οίκος Νικοτιάν, από το 1929: «Μια ζωή αφιερωμένη στο πιάνο.» Πιάνο με ουρά με ανοιχτό καπάκι.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  },
+  "en": {
+   "title": "New pianos — Blüthner, Grotrian Steinweg, Petrof, Rönisch, Young Chang | Nikotian Music House",
+   "description": "The new acoustic pianos of the Nikotian music house in Athens: upright and grand pianos by Blüthner, Grotrian Steinweg, Petrof, Rönisch and Young Chang.",
+   "og_title": "New pianos — Blüthner, Grotrian Steinweg, Petrof, Rönisch, Young Chang | Nikotian Music House",
+   "og_image": "assets/og/og-image-en.jpg",
+   "og_image_alt": "Nikotian Music House, since 1929: “A life devoted to the piano.” A grand piano with its lid open.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  }
+ },
+ "used-pianos": {
+  "el": {
+   "title": "Μεταχειρισμένα πιάνα — Yamaha, Young Chang, Kawai, Schimmel, Petrof κ.ά. | Μουσικός Οίκος Νικοτιάν",
+   "description": "Η συλλογή μεταχειρισμένων πιάνων του Μουσικού Οίκου Νικοτιάν στην Αθήνα: όρθια πιάνα και πιάνα με ουρά από Yamaha, Young Chang, Kawai, Schimmel, Petrof, Ibach, Sauter, Pleyel και άλλους κατασκευαστές. Δείτε τα και παίξτε τα στην έκθεση, Σόλωνος 105.",
+   "og_title": "Μεταχειρισμένα πιάνα — Yamaha, Young Chang, Kawai, Schimmel, Petrof κ.ά. | Μουσικός Οίκος Νικοτιάν",
+   "og_image": "assets/og/og-image.jpg",
+   "og_image_alt": "Μουσικός Οίκος Νικοτιάν, από το 1929: «Μια ζωή αφιερωμένη στο πιάνο.» Πιάνο με ουρά με ανοιχτό καπάκι.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  },
+  "en": {
+   "title": "Pre-owned pianos — Yamaha, Young Chang, Kawai, Schimmel, Petrof and more | Nikotian Music House",
+   "description": "The pre-owned pianos of the Nikotian Music House in Athens: upright and grand pianos by Yamaha, Young Chang, Kawai, Schimmel, Petrof, Ibach, Sauter, Pleyel and other makers. See them and play them at the showroom, 105 Solonos Street.",
+   "og_title": "Pre-owned pianos — Yamaha, Young Chang, Kawai, Schimmel, Petrof and more | Nikotian Music House",
+   "og_image": "assets/og/og-image-en.jpg",
+   "og_image_alt": "Nikotian Music House, since 1929: “A life devoted to the piano.” A grand piano with its lid open.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  }
+ },
+ "electric-pianos": {
+  "el": {
+   "title": "Ηλεκτρικά πιάνα — Dynatone SLP-175 | Μουσικός Οίκος Νικοτιάν",
+   "description": "Ηλεκτρικά πιάνα στον Μουσικό Οίκο Νικοτιάν στην Αθήνα: το Dynatone SLP-175, συμπαγές και κομψό ηλεκτρικό πιάνο για το σπίτι, με 23 ήχους, εγγραφή, διαχωρισμό πληκτρολογίου και μετρονόμο. Δείτε το από κοντά στην έκθεση, Σόλωνος 105.",
+   "og_title": "Ηλεκτρικά πιάνα — Dynatone SLP-175 | Μουσικός Οίκος Νικοτιάν",
+   "og_image": "assets/og/og-image.jpg",
+   "og_image_alt": "Μουσικός Οίκος Νικοτιάν, από το 1929: «Μια ζωή αφιερωμένη στο πιάνο.» Πιάνο με ουρά με ανοιχτό καπάκι.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  },
+  "en": {
+   "title": "Electric pianos — Dynatone SLP-175 | Nikotian Music House",
+   "description": "Electric pianos at the Nikotian Music House in Athens: the Dynatone SLP-175, a compact and elegant digital piano for the home, with 23 voices, recording, keyboard split and metronome. See it in person at the showroom, 105 Solonos Street.",
+   "og_title": "Electric pianos — Dynatone SLP-175 | Nikotian Music House",
+   "og_image": "assets/og/og-image-en.jpg",
+   "og_image_alt": "Nikotian Music House, since 1929: “A life devoted to the piano.” A grand piano with its lid open.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  }
+ },
+ "guitars": {
+  "el": {
+   "title": "Κλασικές κιθάρες — Juan Hernández, Azahar | Μουσικός Οίκος Νικοτιάν",
+   "description": "Κλασικές κιθάρες Juan Hernández και Azahar στον μουσικό οίκο Νικοτιάν, Σόλωνος 105, Αθήνα. Επιλεγμένα όργανα με διαφορετικό χαρακτήρα, για να τα γνωρίσετε από κοντά στην έκθεση.",
+   "og_title": "Κλασικές κιθάρες — Juan Hernández, Azahar | Μουσικός Οίκος Νικοτιάν",
+   "og_image": "assets/og/og-image.jpg",
+   "og_image_alt": "Μουσικός Οίκος Νικοτιάν, από το 1929: «Μια ζωή αφιερωμένη στο πιάνο.» Πιάνο με ουρά με ανοιχτό καπάκι.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  },
+  "en": {
+   "title": "Classical guitars — Juan Hernández, Azahar | Nikotian Music House",
+   "description": "Juan Hernández and Azahar classical guitars at the Nikotian music house, 105 Solonos Street, Athens. Selected instruments of different character, to get to know in person at the showroom.",
+   "og_title": "Classical guitars — Juan Hernández, Azahar | Nikotian Music House",
+   "og_image": "assets/og/og-image-en.jpg",
+   "og_image_alt": "Nikotian Music House, since 1929: “A life devoted to the piano.” A grand piano with its lid open.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  }
+ },
+ "contact": {
+  "el": {
+   "title": "Επικοινωνία — Έκθεση στη Σόλωνος 105, Αθήνα | Μουσικός Οίκος Νικοτιάν",
+   "description": "Επικοινωνήστε με τον μουσικό οίκο Νικοτιάν: έκθεση στη Σόλωνος 105, 106 78 Αθήνα, τηλέφωνα 210 380 8836 και 210 383 9623, knikotian@gmail.com, info@nikotian.gr.",
+   "og_title": "Επικοινωνία — Έκθεση στη Σόλωνος 105, Αθήνα | Μουσικός Οίκος Νικοτιάν",
+   "og_image": "assets/og/og-image.jpg",
+   "og_image_alt": "Μουσικός Οίκος Νικοτιάν, από το 1929: «Μια ζωή αφιερωμένη στο πιάνο.» Πιάνο με ουρά με ανοιχτό καπάκι.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  },
+  "en": {
+   "title": "Contact — Showroom at 105 Solonos Street, Athens | Nikotian Music House",
+   "description": "Contact the Nikotian music house: showroom at 105 Solonos Street, 106 78 Athens, telephone 210 380 8836 and 210 383 9623, knikotian@gmail.com, info@nikotian.gr.",
+   "og_title": "Contact — Showroom at 105 Solonos Street, Athens | Nikotian Music House",
+   "og_image": "assets/og/og-image-en.jpg",
+   "og_image_alt": "Nikotian Music House, since 1929: “A life devoted to the piano.” A grand piano with its lid open.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  }
+ },
+ "privacy": {
+  "el": {
+   "title": "Πολιτική απορρήτου | Μουσικός Οίκος Νικοτιάν",
+   "description": "Πώς ο Μουσικός Οίκος Νικοτιάν συλλέγει και χρησιμοποιεί τα προσωπικά δεδομένα όσων επικοινωνούν μαζί του μέσω της ιστοσελίδας.",
+   "og_title": "Πολιτική απορρήτου | Μουσικός Οίκος Νικοτιάν",
+   "og_image": "assets/og/og-image.jpg",
+   "og_image_alt": "Μουσικός Οίκος Νικοτιάν, από το 1929: «Μια ζωή αφιερωμένη στο πιάνο.» Πιάνο με ουρά με ανοιχτό καπάκι.",
+   "robots": "noindex",
+   "theme_color": "#F7F4EE"
+  },
+  "en": {
+   "title": "Privacy policy | Nikotian Music House",
+   "description": "How the Nikotian Music House collects and uses the personal data of those who contact it through the website.",
+   "og_title": "Privacy policy | Nikotian Music House",
+   "og_image": "assets/og/og-image-en.jpg",
+   "og_image_alt": "Nikotian Music House, since 1929: “A life devoted to the piano.” A grand piano with its lid open.",
+   "robots": "noindex",
+   "theme_color": "#F7F4EE"
+  }
+ },
+ "404": {
+  "el": {
+   "title": "Η σελίδα δεν βρέθηκε | Μουσικός Οίκος Νικοτιάν",
+   "description": "Η σελίδα που αναζητάτε δεν υπάρχει ή έχει μετακινηθεί.",
+   "og_title": "Η σελίδα δεν βρέθηκε | Μουσικός Οίκος Νικοτιάν",
+   "og_image": "assets/og/og-image.jpg",
+   "og_image_alt": "Μουσικός Οίκος Νικοτιάν, από το 1929: «Μια ζωή αφιερωμένη στο πιάνο.» Πιάνο με ουρά με ανοιχτό καπάκι.",
+   "robots": "noindex",
+   "theme_color": "#F7F4EE"
+  },
+  "en": {
+   "title": "Page not found | Nikotian Music House",
+   "description": "The page you are looking for does not exist or has moved.",
+   "og_title": "Page not found | Nikotian Music House",
+   "og_image": "assets/og/og-image-en.jpg",
+   "og_image_alt": "Nikotian Music House, since 1929: “A life devoted to the piano.” A grand piano with its lid open.",
+   "robots": "noindex",
+   "theme_color": "#F7F4EE"
+  }
+ },
+ "instrument": {
+  "el": {
+   "title": "Πιάνο | Μουσικός Οίκος Νικοτιάν",
+   "description": "Μουσικός Οίκος Νικοτιάν, Σόλωνος 105, Αθήνα: πιάνα από το 1929.",
+   "og_title": "Πιάνο | Μουσικός Οίκος Νικοτιάν",
+   "og_image": "assets/og/og-image.jpg",
+   "og_image_alt": "Μουσικός Οίκος Νικοτιάν, από το 1929: «Μια ζωή αφιερωμένη στο πιάνο.» Πιάνο με ουρά με ανοιχτό καπάκι.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  },
+  "en": {
+   "title": "Piano | Nikotian Music House",
+   "description": "Nikotian Music House, 105 Solonos Street, Athens: pianos since 1929.",
+   "og_title": "Piano | Nikotian Music House",
+   "og_image": "assets/og/og-image-en.jpg",
+   "og_image_alt": "Nikotian Music House, since 1929: “A life devoted to the piano.” A grand piano with its lid open.",
+   "robots": "",
+   "theme_color": "#F7F4EE"
+  }
+ }
+}

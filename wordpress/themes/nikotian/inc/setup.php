@@ -70,7 +70,7 @@ add_filter( 'show_admin_bar', static fn( $show ) => is_admin() ? $show : false )
 
 /* Theme-color, favicon (until a Site Icon is set in WordPress). */
 add_action( 'wp_head', static function (): void {
-	echo '<meta name="theme-color" content="#F7F4EE">' . "\n";
+	echo '<meta name="theme-color" content="' . esc_attr( (string) apply_filters( 'nk_theme_color', '#F7F4EE' ) ) . '">' . "\n";
 	if ( ! has_site_icon() ) {
 		printf( '<link rel="icon" href="%s" type="image/svg+xml">' . "\n", esc_url( NK_URI . '/assets/logo/nikotian-C-favicon.svg' ) );
 	}
