@@ -113,6 +113,7 @@ function nk_legacy_menu(): array {
 		'home'                                  => '',
 		'home-2'                                => '',
 		'home-3'                                => '',
+		'2-latest'                              => '', // old "latest items" page, still in Google
 		'nikotian-about-us'                     => 'about',
 		'nikotian-about-us-en'                  => 'about',
 		'nikotian-piano'                        => 'new-pianos',
